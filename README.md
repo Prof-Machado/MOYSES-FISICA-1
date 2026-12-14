@@ -1,0 +1,107 @@
+# **MOYSÉS · FÍSICA BÁSICA 1 · SOLUÇÕES**
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=30&duration=3000&color=0A66C2&center=true&vCenter=true&width=900&lines=F%C3%8DSICA+B%C3%81SICA+1+%C2%B7+MEC%C3%82NICA;Problemas+resolvidos+passo+a+passo;Python+%7C+gr%C3%A1fico+%7C+tabela+%7C+equa%C3%A7%C3%A3o"/>
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Moys%C3%A9s%20Nussenzveig-4%C2%AA%20ed.-004080?style=for-the-badge" />
+<img src="https://img.shields.io/badge/F%C3%ADsica%20B%C3%A1sica-Mec%C3%A2nica-0A66C2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Python-Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge" />
+</p>
+
+Soluções comentadas dos problemas de fim de capítulo de **H. Moysés Nussenzveig, *Curso de Física Básica 1 — Mecânica*, 4ª ed., Blucher**. Um problema por pasta, na ordem do livro.
+
+Cada solução resolve **só o que o problema pede**, por completo e passo a passo, com a ferramenta mais simples que dá conta.
+
+| O problema gera | A pasta mostra |
+|---|---|
+| uma curva | gráfico |
+| vários valores | tabela |
+| um valor | equação final com o resultado |
+
+Os enunciados estão em **paráfrase fiel** (todos os dados e todas as perguntas), sem reproduzir o texto do livro. Para o original, consulte o livro.
+
+Autora: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in/profmachado/)
+
+## Estrutura
+
+```
+moyses-fisica-1/
+├── README.md                 ← Este sumário
+├── LICENSE                   ← MIT
+└── capitulo-NN/              ← Um capítulo por pasta
+    ├── README.md             ← Índice do capítulo: tema, resposta e imagem de cada problema
+    └── problema-NN/          ← Um problema por pasta
+        ├── README.md         ← Enunciado, hipóteses, solução passo a passo e resultado
+        ├── solucao.py        ← Código que faz as contas e gera a imagem
+        └── resultado.png     ← Gráfico, tabela ou equação final
+```
+
+## Como rodar
+
+```bash
+pip install matplotlib numpy
+cd capitulo-01/problema-07
+python solucao.py
+```
+
+## Sumário
+<!-- SUMARIO -->
+### [CAPÍTULO 1 · INTRODUÇÃO](capitulo-01/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-01/problema-01/"><img src="capitulo-01/problema-01/resultado.png" width="200"><br><b>1.1</b> Fios de cabelo</a> | <a href="capitulo-01/problema-02/"><img src="capitulo-01/problema-02/resultado.png" width="200"><br><b>1.2</b> Folhas de uma árvore</a> | <a href="capitulo-01/problema-03/"><img src="capitulo-01/problema-03/resultado.png" width="200"><br><b>1.3</b> Dívida externa em notas de r$ 1,00</a> | <a href="capitulo-01/problema-04/"><img src="capitulo-01/problema-04/resultado.png" width="200"><br><b>1.4</b> Gotas de chuva em 1 km²</a> |
+| <a href="capitulo-01/problema-05/"><img src="capitulo-01/problema-05/resultado.png" width="200"><br><b>1.5</b> Grãos de areia e átomos num grão</a> | <a href="capitulo-01/problema-06/"><img src="capitulo-01/problema-06/resultado.png" width="200"><br><b>1.6</b> Oxigênio no elevador preso</a> | <a href="capitulo-01/problema-07/"><img src="capitulo-01/problema-07/resultado.png" width="200"><br><b>1.7</b> Luz do sol até a terra e plutão</a> | <a href="capitulo-01/problema-08/"><img src="capitulo-01/problema-08/resultado.png" width="200"><br><b>1.8</b> Matéria no universo</a> |
+| <a href="capitulo-01/problema-09/"><img src="capitulo-01/problema-09/resultado.png" width="200"><br><b>1.9</b> População da terra no ano 3000</a> | <a href="capitulo-01/problema-10/"><img src="capitulo-01/problema-10/resultado.png" width="200"><br><b>1.10</b> O último suspiro de júlio césar</a> | <a href="capitulo-01/problema-11/"><img src="capitulo-01/problema-11/resultado.png" width="200"><br><b>1.11</b> Diâmetro angular do sol</a> | <a href="capitulo-01/problema-12/"><img src="capitulo-01/problema-12/resultado.png" width="200"><br><b>1.12</b> O parsec</a> |
+| <a href="capitulo-01/problema-13/"><img src="capitulo-01/problema-13/resultado.png" width="200"><br><b>1.13</b> Urânio-238 desde a origem do universo</a> | <a href="capitulo-01/problema-14/"><img src="capitulo-01/problema-14/resultado.png" width="200"><br><b>1.14</b> Idade de uma rocha</a> | <a href="capitulo-01/problema-15/"><img src="capitulo-01/problema-15/resultado.png" width="200"><br><b>1.15</b> O método de aristarco</a> | <a href="capitulo-01/problema-16/"><img src="capitulo-01/problema-16/resultado.png" width="200"><br><b>1.16</b> O contador de areia de arquimedes</a> |
+
+### [CAPÍTULO 2 · MOVIMENTO UNIDIMENSIONAL](capitulo-02/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-02/problema-01/"><img src="capitulo-02/problema-01/resultado.png" width="200"><br><b>2.1</b> A lebre e a tartaruga</a> | <a href="capitulo-02/problema-02/"><img src="capitulo-02/problema-02/resultado.png" width="200"><br><b>2.2</b> Carro de corrida de 0 a 100 km/h</a> | <a href="capitulo-02/problema-03/"><img src="capitulo-02/problema-03/resultado.png" width="200"><br><b>2.3</b> Velocidade média em três trechos</a> | <a href="capitulo-02/problema-04/"><img src="capitulo-02/problema-04/resultado.png" width="200"><br><b>2.4</b> Decolagem do jato</a> |
+| <a href="capitulo-02/problema-05/"><img src="capitulo-02/problema-05/resultado.png" width="200"><br><b>2.5</b> Gráficos do velocímetro</a> | <a href="capitulo-02/problema-06/"><img src="capitulo-02/problema-06/resultado.png" width="200"><br><b>2.6</b> Aceleração crescente a = bt</a> | <a href="capitulo-02/problema-07/"><img src="capitulo-02/problema-07/resultado.png" width="200"><br><b>2.7</b> Distância de parada</a> | <a href="capitulo-02/problema-08/"><img src="capitulo-02/problema-08/resultado.png" width="200"><br><b>2.8</b> O sinal amarelo</a> |
+| <a href="capitulo-02/problema-09/"><img src="capitulo-02/problema-09/resultado.png" width="200"><br><b>2.9</b> Ultrapassagem segura</a> | <a href="capitulo-02/problema-10/"><img src="capitulo-02/problema-10/resultado.png" width="200"><br><b>2.10</b> O trem entre duas estações</a> | <a href="capitulo-02/problema-11/"><img src="capitulo-02/problema-11/resultado.png" width="200"><br><b>2.11</b> Malabarismo com duas bolas</a> | <a href="capitulo-02/problema-12/"><img src="capitulo-02/problema-12/resultado.png" width="200"><br><b>2.12</b> Medindo g com dois instantes</a> |
+| <a href="capitulo-02/problema-13/"><img src="capitulo-02/problema-13/resultado.png" width="200"><br><b>2.13</b> A bola de vôlei e a rede</a> | <a href="capitulo-02/problema-14/"><img src="capitulo-02/problema-14/resultado.png" width="200"><br><b>2.14</b> Profundidade do poço</a> | <a href="capitulo-02/problema-15/"><img src="capitulo-02/problema-15/resultado.png" width="200"><br><b>2.15</b> O vaso que cai do edifício</a> | <a href="capitulo-02/problema-16/"><img src="capitulo-02/problema-16/resultado.png" width="200"><br><b>2.16</b> O foguete meteorológico</a> |
+| <a href="capitulo-02/problema-17/"><img src="capitulo-02/problema-17/resultado.png" width="200"><br><b>2.17</b> Gráfico v × t da fig. 2.19</a> | <a href="capitulo-02/problema-18/"><img src="capitulo-02/problema-18/resultado.png" width="200"><br><b>2.18</b> Derivada da integral</a> |  |  |
+
+### [CAPÍTULO 3 · MOVIMENTO BIDIMENSIONAL](capitulo-03/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-03/problema-01/"><img src="capitulo-03/problema-01/resultado.png" width="200"><br><b>3.1</b> O caçador e o macaco</a> | <a href="capitulo-03/problema-02/"><img src="capitulo-03/problema-02/resultado.png" width="200"><br><b>3.2</b> Brasília, belém, manaus</a> | <a href="capitulo-03/problema-03/"><img src="capitulo-03/problema-03/resultado.png" width="200"><br><b>3.3</b> Limites da soma de dois vetores</a> | <a href="capitulo-03/problema-04/"><img src="capitulo-03/problema-04/resultado.png" width="200"><br><b>3.4</b> Ângulo entre a+b e a−b</a> |
+| <a href="capitulo-03/problema-05/"><img src="capitulo-03/problema-05/resultado.png" width="200"><br><b>3.5</b> São paulo, rio e belo horizonte</a> | <a href="capitulo-03/problema-06/"><img src="capitulo-03/problema-06/resultado.png" width="200"><br><b>3.6</b> O helicóptero</a> | <a href="capitulo-03/problema-07/"><img src="capitulo-03/problema-07/resultado.png" width="200"><br><b>3.7</b> Pedra arrastada pela enxurrada</a> | <a href="capitulo-03/problema-08/"><img src="capitulo-03/problema-08/resultado.png" width="200"><br><b>3.8</b> O jato da mangueira</a> |
+| <a href="capitulo-03/problema-09/"><img src="capitulo-03/problema-09/resultado.png" width="200"><br><b>3.9</b> Saque jornada nas estrelas</a> | <a href="capitulo-03/problema-10/"><img src="capitulo-03/problema-10/resultado.png" width="200"><br><b>3.10</b> O arremesso de basquete</a> | <a href="capitulo-03/problema-11/"><img src="capitulo-03/problema-11/resultado.png" width="200"><br><b>3.11</b> O resultado de galileu</a> | <a href="capitulo-03/problema-12/"><img src="capitulo-03/problema-12/resultado.png" width="200"><br><b>3.12</b> A parábola de segurança</a> |
+| <a href="capitulo-03/problema-13/"><img src="capitulo-03/problema-13/resultado.png" width="200"><br><b>3.13</b> O pênalti e o apanhador de bola</a> | <a href="capitulo-03/problema-14/"><img src="capitulo-03/problema-14/resultado.png" width="200"><br><b>3.14</b> O passe e a cabeçada</a> | <a href="capitulo-03/problema-15/"><img src="capitulo-03/problema-15/resultado.png" width="200"><br><b>3.15</b> Alcance igual a 4 alturas</a> | <a href="capitulo-03/problema-16/"><img src="capitulo-03/problema-16/resultado.png" width="200"><br><b>3.16</b> O canhão e a montanha</a> |
+| <a href="capitulo-03/problema-17/"><img src="capitulo-03/problema-17/resultado.png" width="200"><br><b>3.17</b> Pedra que cai do balão</a> | <a href="capitulo-03/problema-18/"><img src="capitulo-03/problema-18/resultado.png" width="200"><br><b>3.18</b> Os ponteiros do relógio</a> | <a href="capitulo-03/problema-19/"><img src="capitulo-03/problema-19/resultado.png" width="200"><br><b>3.19</b> Velocidade devida à terra</a> | <a href="capitulo-03/problema-20/"><img src="capitulo-03/problema-20/resultado.png" width="200"><br><b>3.20</b> A ultracentrífuga</a> |
+| <a href="capitulo-03/problema-21/"><img src="capitulo-03/problema-21/resultado.png" width="200"><br><b>3.21</b> Quando os ponteiros coincidem</a> | <a href="capitulo-03/problema-22/"><img src="capitulo-03/problema-22/resultado.png" width="200"><br><b>3.22</b> Rodas ligadas por correia</a> | <a href="capitulo-03/problema-23/"><img src="capitulo-03/problema-23/resultado.png" width="200"><br><b>3.23</b> Quanto tempo a roda girou</a> | <a href="capitulo-03/problema-24/"><img src="capitulo-03/problema-24/resultado.png" width="200"><br><b>3.24</b> O carro na pista circular</a> |
+| <a href="capitulo-03/problema-25/"><img src="capitulo-03/problema-25/resultado.png" width="200"><br><b>3.25</b> A fumaça do trem</a> | <a href="capitulo-03/problema-26/"><img src="capitulo-03/problema-26/resultado.png" width="200"><br><b>3.26</b> O bombardeiro e o carro</a> | <a href="capitulo-03/problema-27/"><img src="capitulo-03/problema-27/resultado.png" width="200"><br><b>3.27</b> Atravessando o rio</a> | <a href="capitulo-03/problema-28/"><img src="capitulo-03/problema-28/resultado.png" width="200"><br><b>3.28</b> Dois navios em ilhéus</a> |
+| <a href="capitulo-03/problema-29/"><img src="capitulo-03/problema-29/resultado.png" width="200"><br><b>3.29</b> Dois trens na estação</a> | <a href="capitulo-03/problema-30/"><img src="capitulo-03/problema-30/resultado.png" width="200"><br><b>3.30</b> Ida e volta com vento</a> |  |  |
+
+### [CAPÍTULO 4 · OS PRINCÍPIOS DA DINÂMICA](capitulo-04/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-04/problema-01/"><img src="capitulo-04/problema-01/resultado.png" width="200"><br><b>4.1</b> Três forças em equilíbrio</a> | <a href="capitulo-04/problema-02/"><img src="capitulo-04/problema-02/resultado.png" width="200"><br><b>4.2</b> O acrobata na corda bamba</a> | <a href="capitulo-04/problema-03/"><img src="capitulo-04/problema-03/resultado.png" width="200"><br><b>4.3</b> Cordas e viga</a> | <a href="capitulo-04/problema-04/"><img src="capitulo-04/problema-04/resultado.png" width="200"><br><b>4.4</b> Nó entre duas polias</a> |
+| <a href="capitulo-04/problema-05/"><img src="capitulo-04/problema-05/resultado.png" width="200"><br><b>4.5</b> Três fios no teto</a> | <a href="capitulo-04/problema-06/"><img src="capitulo-04/problema-06/resultado.png" width="200"><br><b>4.6</b> Bala que penetra na árvore</a> | <a href="capitulo-04/problema-07/"><img src="capitulo-04/problema-07/resultado.png" width="200"><br><b>4.7</b> O salto da pulga</a> | <a href="capitulo-04/problema-08/"><img src="capitulo-04/problema-08/resultado.png" width="200"><br><b>4.8</b> O martelo e o prego</a> |
+| <a href="capitulo-04/problema-09/"><img src="capitulo-04/problema-09/resultado.png" width="200"><br><b>4.9</b> Carro sem freio na ladeira</a> | <a href="capitulo-04/problema-10/"><img src="capitulo-04/problema-10/resultado.png" width="200"><br><b>4.10</b> Escorregadeira e piscina</a> | <a href="capitulo-04/problema-11/"><img src="capitulo-04/problema-11/resultado.png" width="200"><br><b>4.11</b> Bloco puxado por corda com massa</a> | <a href="capitulo-04/problema-12/"><img src="capitulo-04/problema-12/resultado.png" width="200"><br><b>4.12</b> Disco puxado por um peso</a> |
+| <a href="capitulo-04/problema-13/"><img src="capitulo-04/problema-13/resultado.png" width="200"><br><b>4.13</b> Pêndulo no dispositivo giratório</a> |  |  |  |
+
+<!-- REPOS -->
+---
+
+## Repositórios
+
+| Tema | Repositório | O que é |
+|---|---|---|
+| Site | [linkstree](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfólio · OEFCI, ISS, KUBRIK |
+| Física básica | **moyses-fisica-1** (este) | Soluções do Moysés, vol. 1 |
+| Posts do LinkedIn | [math-physics-code-plots](https://github.com/Prof-Machado/math-physics-code-plots) | Códigos curtos + gráfico · ter/qui |
+| Posts do LinkedIn | [math-physics-js-animations](https://github.com/Prof-Machado/math-physics-js-animations) | Animações HTML/CSS/JS · sáb |
+| Posts do LinkedIn | [physics-chemeng-simulations-tables](https://github.com/Prof-Machado/physics-chemeng-simulations-tables) | Simulações + tabela · dom |
+| Física e matemática computacional | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Métodos numéricos em Octave · UFPA |
+| Física e matemática computacional | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Funções em Wolfram Mathematica |
+| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Aulas e desafios Swift |
+| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | App de saúde · Swift, IA, IoT |

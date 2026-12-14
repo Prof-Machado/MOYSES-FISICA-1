@@ -1,0 +1,38 @@
+# **PROBLEMA 3.5 · SÃO PAULO, RIO E BELO HORIZONTE**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 5. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Latitudes e longitudes: São Paulo 23°33' S, 46°39' O; Rio de Janeiro 22°53' S, 43°17' O; Belo Horizonte 19°55' S, 43°56' O. A partir desses dados: (a) calcule as distâncias entre as três cidades; (b) num sistema de coordenadas com origem em São Paulo e eixo das abscissas na direção São Paulo–Rio de Janeiro, obtenha o vetor posição de Belo Horizonte.
+
+## Solução
+
+**Método.** As cidades estão próximas: usamos um plano tangente (projeção local), com $R = 6371$ km e a latitude média $\bar\varphi$:
+
+$$x = R\,\Delta\lambda\,\cos\bar\varphi\ \ (\text{leste}),\qquad y = R\,\Delta\varphi\ \ (\text{norte}),\qquad \text{ângulos em rad}$$
+
+**(a)** Distâncias = módulo das diferenças (tabela).
+
+**(b)** Gira-se o sistema para o eixo $x'$ apontar de SP para o RJ: se $\alpha$ é o ângulo de SP→RJ em relação ao leste,
+
+$$x' = x\cos\alpha + y\sin\alpha,\qquad y' = -x\sin\alpha + y\cos\alpha$$
+
+Resultado no código e na tabela.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+(a) SP-RJ = 355 km
+(a) SP-BH = 491 km
+(a) RJ-BH = 337 km
+(b) eixo SP->RJ a 12.1 graus do leste; r_BH = (358, 337) km, |r| = 491 km
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

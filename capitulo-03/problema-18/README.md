@@ -1,0 +1,33 @@
+# **PROBLEMA 3.18 · OS PONTEIROS DO RELÓGIO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 18. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Calcule a velocidade angular média de cada um dos três ponteiros de um relógio.
+
+## Solução
+
+$\omega = 2\pi/T$:
+
+| Ponteiro | Período | $\omega$ (rad/s) |
+|---|---|---|
+| segundos | 60 s | $1{,}05\times10^{-1}$ |
+| minutos | 3600 s | $1{,}75\times10^{-3}$ |
+| horas | 43 200 s | $1{,}45\times10^{-4}$ |
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+segundos: omega = 1.047e-01 rad/s
+minutos: omega = 1.745e-03 rad/s
+horas: omega = 1.454e-04 rad/s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

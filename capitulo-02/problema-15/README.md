@@ -1,0 +1,35 @@
+# **PROBLEMA 2.15 · O VASO QUE CAI DO EDIFÍCIO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 15. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Um vaso com plantas cai do alto de um edifício e passa pelo 3º andar, 20 m acima do chão, 0,5 s antes de se espatifar no chão. (a) Qual é a altura do edifício? (b) Com que velocidade (em m/s e em km/h) o vaso atinge o chão?
+
+## Solução
+
+**Velocidade no 3º andar.** Nos últimos 20 m, em 0,5 s:
+
+$$20 = v_1(0{,}5) + \tfrac12(9{,}8)(0{,}5)^2 \Rightarrow v_1 = \frac{20 - 1{,}225}{0{,}5} = 37{,}55\ \text{m/s}$$
+
+**(a)** O vaso partiu do repouso; até ganhar $v_1$ caiu $v_1^2/2g$:
+
+$$H = 20 + \frac{37{,}55^2}{2(9{,}8)} = 20 + 71{,}9 \approx 92\ \text{m}$$
+
+**(b)** $$v = v_1 + g(0{,}5) = 42{,}4\ \text{m/s} = 153\ \text{km/h}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+v no 3º andar = 37.55 m/s
+(a) H = 91.9 m
+(b) v = 42.4 m/s = 153 km/h
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

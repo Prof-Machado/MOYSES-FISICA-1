@@ -1,0 +1,30 @@
+# **PROBLEMA 3.19 · VELOCIDADE DEVIDA À TERRA**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 19. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Com que velocidade linear você está se movendo devido à rotação da Terra em torno do eixo? E devido à translação da Terra em torno do Sol (aproxime a órbita por um círculo)? Em cada caso, calcule a sua aceleração centrípeta em m/s² e expresse-a como percentual da aceleração da gravidade.
+
+## Solução
+
+**Hipótese:** você está em Belém (latitude 1,5° S, praticamente no equador): raio de giro $r = R_T\cos\varphi \approx 6{,}38\times10^{6}$ m. Dia sideral $T = 86\,164$ s.
+
+**Rotação:** $v = 2\pi r/T = 465$ m/s $= 1674$ km/h; $\ a = v^2/r = 3{,}4\times10^{-2}$ m/s² $= 0{,}34\%$ de $g$.
+
+**Translação:** $r = 1{,}496\times10^{11}$ m, $T = 1$ ano $= 3{,}156\times10^{7}$ s; $\ v = 2{,}98\times10^{4}$ m/s; $\ a = 5{,}9\times10^{-3}$ m/s² $= 0{,}06\%$ de $g$.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+Rotação (Belém): v = 464.9 m/s, a = 3.390e-02 m/s² = 0.346% de g
+Translação: v = 2.978e+04 m/s, a = 5.929e-03 m/s² = 0.061% de g
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

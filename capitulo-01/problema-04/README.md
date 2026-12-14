@@ -1,0 +1,38 @@
+# **PROBLEMA 1.4 · GOTAS DE CHUVA EM 1 KM²**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 4. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Estime o número médio de gotas de chuva que caem sobre uma área de 1 km² numa precipitação de 1 cm de chuva.
+
+## Solução
+
+**Hipótese:** gota típica de diâmetro $d \approx 2$ mm.
+
+**Volume de água**
+
+$$V = A\,h = 10^{6}\ \text{m}^2 \times 10^{-2}\ \text{m} = 10^{4}\ \text{m}^3$$
+
+**Volume de uma gota**
+
+$$v = \frac{\pi d^3}{6} = \frac{\pi (2\times10^{-3})^3}{6} \approx 4{,}2\times10^{-9}\ \text{m}^3$$
+
+**Número de gotas**
+
+$$N = \frac{V}{v} \approx 2{,}4\times10^{12}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+V = 1e+04 m³, gota v = 4.2e-09 m³
+N = 2.4e+12 gotas  ->  ordem de grandeza 10^12
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

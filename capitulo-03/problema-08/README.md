@@ -1,0 +1,32 @@
+# **PROBLEMA 3.8 · O JATO DA MANGUEIRA**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 8. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma mangueira, com o bico a 1,5 m do solo, é apontada para cima num ângulo de 30° com o chão. O jato atinge um canteiro a 15 m de distância. (a) Com que velocidade o jato sai da mangueira? (b) Que altura ele atinge?
+
+## Solução
+
+Trajetória a partir do bico ($y_0 = 1{,}5$ m), chegando ao chão em $x = 15$ m:
+
+$$0 = 1{,}5 + x\tan30^\circ - \frac{g\,x^2}{2v_0^2\cos^2 30^\circ}$$
+
+**(a)** $$v_0^2 = \frac{g\,x^2}{2\cos^2 30^\circ\,(1{,}5 + x\tan30^\circ)} = \frac{9{,}8\times225}{1{,}5\times10{,}16} = 144{,}7 \Rightarrow v_0 = 12{,}0\ \text{m/s}$$
+
+**(b)** $$H = 1{,}5 + \frac{(v_0\sin30^\circ)^2}{2g} = 1{,}5 + 1{,}85 = 3{,}35\ \text{m}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+(a) v0 = 12.03 m/s
+(b) H = 3.35 m
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,31 @@
+# **PROBLEMA 2.6 · ACELERAÇÃO CRESCENTE A = BT**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 6. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma partícula, inicialmente em repouso na origem, move-se durante 10 s em linha reta com aceleração crescente segundo a lei $a = bt$, com $b = 0{,}5\ \text{m/s}^3$. Trace os gráficos da velocidade $v$ e da posição $x$ em função do tempo. Qual é a expressão analítica de $v(t)$?
+
+## Solução
+
+Integrando com $v(0)=0$ e $x(0)=0$:
+
+$$v(t) = \int_0^t b\,t'\,dt' = \frac{b}{2}t^2 = 0{,}25\,t^2\ \ (\text{m/s}),\qquad
+x(t) = \int_0^t \frac{b}{2}t'^2\,dt' = \frac{b}{6}t^3$$
+
+Em $t = 10$ s: $v = 25$ m/s e $x = 83{,}3$ m.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+v(t) = (b/2) t² = 0,25 t²
+v(10) = 25 m/s, x(10) = 83.3 m
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

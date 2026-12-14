@@ -1,0 +1,31 @@
+# **PROBLEMA 4.1 · TRÊS FORÇAS EM EQUILÍBRIO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 1. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma partícula está em equilíbrio sob a ação de três forças $\mathbf F_1$, $\mathbf F_2$ e $\mathbf F_3$. Mostre que $\dfrac{|\mathbf F_1|}{\sin\theta_{23}} = \dfrac{|\mathbf F_2|}{\sin\theta_{31}} = \dfrac{|\mathbf F_3|}{\sin\theta_{12}}$, onde $\theta_{ij}$ é o ângulo entre $\mathbf F_i$ e $\mathbf F_j$.
+
+## Solução
+
+Equilíbrio: $\mathbf F_1 + \mathbf F_2 + \mathbf F_3 = 0$. Colocando os três vetores em sequência, eles fecham um **triângulo**.
+
+No triângulo, o ângulo interno entre os lados $\mathbf F_i$ e $\mathbf F_j$ é $180^\circ - \theta_{ij}$, e o lado $\mathbf F_1$ fica oposto ao ângulo entre $\mathbf F_2$ e $\mathbf F_3$. Pela lei dos senos:
+
+$$\frac{|\mathbf F_1|}{\sin(180^\circ-\theta_{23})} = \frac{|\mathbf F_2|}{\sin(180^\circ-\theta_{31})} = \frac{|\mathbf F_3|}{\sin(180^\circ-\theta_{12})}$$
+
+Como $\sin(180^\circ - x) = \sin x$, segue o resultado $\blacksquare$ (teorema de Lamy).
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+verificação com forças aleatórias: [48.753042 48.753042 48.753042]
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

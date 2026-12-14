@@ -1,0 +1,29 @@
+# **PROBLEMA 4.6 · BALA QUE PENETRA NA ÁRVORE**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 6. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma bala de fuzil de 20 g atinge uma árvore a 500 m/s e penetra nela 10 cm. Calcule a força média (em N e em kgf) exercida sobre a bala durante a penetração.
+
+## Solução
+
+Desaceleração média (uniforme) até parar em $d = 0{,}10$ m:
+
+$$a = \frac{v^2}{2d} = \frac{500^2}{0{,}20} = 1{,}25\times10^{6}\ \text{m/s}^2$$
+
+$$F = ma = 0{,}020\times1{,}25\times10^{6} = 2{,}5\times10^{4}\ \text{N} = \frac{2{,}5\times10^{4}}{9{,}8} \approx 2{,}6\times10^{3}\ \text{kgf}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+F = 25000 N = 2551 kgf
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,35 @@
+# **PROBLEMA 2.11 · MALABARISMO COM DUAS BOLAS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 11. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Você quer treinar para malabarista, mantendo duas bolas no ar e fazendo-as subir até uma altura máxima de 2 m. De quanto em quanto tempo e com que velocidade tem de mandar as bolas para cima?
+
+## Solução
+
+**Velocidade de lançamento** para subir $h = 2$ m:
+
+$$v_0 = \sqrt{2gh} = \sqrt{2(9{,}8)(2)} = 6{,}26\ \text{m/s}$$
+
+**Tempo de voo** de cada bola (subida + descida):
+
+$$T = \frac{2v_0}{g} = \frac{2(6{,}26)}{9{,}8} = 1{,}28\ \text{s}$$
+
+Com duas bolas sempre no ar, uma é lançada quando a outra está no topo, ou seja, a cada meio voo:
+
+$$\Delta t = \frac{T}{2} = 0{,}64\ \text{s}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+v0 = 6.26 m/s, voo = 1.28 s, intervalo = 0.64 s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,33 @@
+# **PROBLEMA 3.2 · BRASÍLIA, BELÉM, MANAUS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 2. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Um jato voa para o norte, de Brasília a Belém (1630 km), em 2 h 10 min. De lá segue para oeste e chega a Manaus, a 1290 km de Belém, após 1 h 50 min de voo. (a) Qual é o vetor deslocamento total? (b) Qual é o vetor velocidade média no trajeto Brasília–Belém? (c) Qual é o vetor velocidade média no trajeto Brasília–Manaus?
+
+## Solução
+
+Eixos: $x$ para leste, $y$ para norte.
+
+**(a)** $\vec d = (-1290,\ 1630)$ km, $|\vec d| = \sqrt{1290^2+1630^2} = 2079$ km, direção $\arctan(1290/1630) = 38{,}4^\circ$ a oeste do norte.
+
+**(b)** $\vec v = \dfrac{1630\ \text{km}}{2{,}167\ \text{h}}\,\hat y = 752\ \text{km/h}$ para o norte.
+
+**(c)** tempo total 4 h: $\vec v = \dfrac{\vec d}{4\ \text{h}} = (-322{,}5,\ 407{,}5)$ km/h, $|\vec v| = 520$ km/h a 38,4° a oeste do norte.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+(a) |d| = 2079 km, 38.4 graus a oeste do norte
+(b) v = 752 km/h para o norte
+(c) v = (-322.5, 407.5) km/h, |v| = 520 km/h
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,29 @@
+# **PROBLEMA 3.4 · ÂNGULO ENTRE A+B E A−B**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 4. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+As magnitudes de $\mathbf a$ e $\mathbf b$ são iguais. Qual é o ângulo entre $\mathbf a + \mathbf b$ e $\mathbf a - \mathbf b$?
+
+## Solução
+
+$$(\mathbf a+\mathbf b)\cdot(\mathbf a-\mathbf b) = a^2 - b^2 = 0 \quad(a = b)$$
+
+O produto escalar é nulo: o ângulo é $90^\circ$ (as diagonais de um losango são perpendiculares).
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+ângulo = 90.0000 graus
+ângulo = 90.0000 graus
+ângulo = 90.0000 graus
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

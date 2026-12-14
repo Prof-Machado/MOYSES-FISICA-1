@@ -1,0 +1,35 @@
+# **PROBLEMA 1.1 · FIOS DE CABELO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 1. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Estime o número de fios de cabelo que você tem na cabeça. (Problemas de estimativa: buscar a **ordem de grandeza** típica e explicar o raciocínio.)
+
+## Solução
+
+**Hipóteses**
+
+| Grandeza | Valor | Raciocínio |
+|---|---|---|
+| Área do couro cabeludo | $A \approx 630\ \text{cm}^2$ | cabeça ≈ esfera de raio 10 cm; o cabelo cobre ≈ metade dela: $\tfrac12\,4\pi(10)^2 \approx 630\ \text{cm}^2$ |
+| Densidade de fios | $n \approx 200\ \text{fios/cm}^2$ | valor típico medido em dermatologia (150–250 fios/cm²) |
+
+**Cálculo**
+
+$$N = n\,A = 200 \times 630 \approx 1{,}3\times10^{5}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+Área do couro cabeludo: 628 cm²
+N = 1.3e+05 fios  ->  ordem de grandeza 10^5
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
