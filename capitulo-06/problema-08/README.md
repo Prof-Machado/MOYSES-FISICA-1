@@ -1,0 +1,34 @@
+# **PROBLEMA 6.8 · POTENCIAL CÚBICO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 8. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma partícula move-se ao longo de $x$ sob a força $F(x) = -kx + Kx^2$, com $k = 200$ N/m e $K = 300$ N/m². (a) Calcule a energia potencial $U(x)$, com $U(0) = 0$, e faça o gráfico de $U(x)$ para $-0{,}5\ \text{m} < x < 1$ m. (b) Ache as posições de equilíbrio e discuta sua estabilidade. (c) Para que valores de $x$ e da energia total $E$ a partícula pode ter movimento oscilatório? (d) Discuta qualitativamente o movimento nas demais regiões do eixo $x$. (Dado: $\int_0^x x'^n dx' = x^{n+1}/(n+1)$.)
+
+## Solução
+
+**(a)** $U(x) = -\displaystyle\int_0^x F\,dx' = \frac k2x^2 - \frac K3x^3 = 100x^2 - 100x^3$ (J, com $x$ em m). Gráfico abaixo.
+
+**(b)** $F = 0$: $\ x = 0$ (mínimo de $U$: **estável**) e $x = k/K = 2/3$ m (máximo de $U$, $U = 14{,}8$ J: **instável**).
+
+**(c)** Oscilação no poço em torno de $x = 0$: $\ 0 < E < 14{,}8$ J, com $x$ entre os pontos de retorno, dentro de $-\tfrac13\ \text{m} < x < \tfrac23\ \text{m}$ (em $x = -1/3$ m também $U = 14{,}8$ J).
+
+**(d)**
+- $x > 2/3$ m: $U$ cai sem limite; a partícula é empurrada para $+x$ e vai embora, acelerando.
+- $E > 14{,}8$ J: a partícula vinda da esquerda volta no ponto de retorno ($x < -1/3$ m), passa por cima do máximo e escapa para $+\infty$.
+- $E = 14{,}8$ J: aproxima-se de $x = 2/3$ m sem nunca chegar (equilíbrio instável).
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+U(2/3) = 14.81 J; U(-1/3) = 14.81 J
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

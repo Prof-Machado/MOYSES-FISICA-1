@@ -100,6 +100,15 @@ python solucao.py
 | <a href="capitulo-05/problema-17/"><img src="capitulo-05/problema-17/resultado.png" width="200"><br><b>5.17</b> Curva sem derrapar</a> | <a href="capitulo-05/problema-18/"><img src="capitulo-05/problema-18/resultado.png" width="200"><br><b>5.18</b> Sobrelevação do trilho</a> | <a href="capitulo-05/problema-19/"><img src="capitulo-05/problema-19/resultado.png" width="200"><br><b>5.19</b> Bolinha presa a dois fios</a> | <a href="capitulo-05/problema-20/"><img src="capitulo-05/problema-20/resultado.png" width="200"><br><b>5.20</b> Elétrons entre placas defletoras</a> |
 | <a href="capitulo-05/problema-21/"><img src="capitulo-05/problema-21/resultado.png" width="200"><br><b>5.21</b> Elétron no campo da terra</a> | <a href="capitulo-05/problema-22/"><img src="capitulo-05/problema-22/resultado.png" width="200"><br><b>5.22</b> Prótons no campo magnético</a> |  |  |
 
+### [CAPÍTULO 6 · TRABALHO E ENERGIA MECÂNICA](capitulo-06/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-06/problema-01/"><img src="capitulo-06/problema-01/resultado.png" width="200"><br><b>6.1</b> Martelo e prego pela energia</a> | <a href="capitulo-06/problema-02/"><img src="capitulo-06/problema-02/resultado.png" width="200"><br><b>6.2</b> O suporte retirado</a> | <a href="capitulo-06/problema-03/"><img src="capitulo-06/problema-03/resultado.png" width="200"><br><b>6.3</b> Partícula no trilho</a> | <a href="capitulo-06/problema-04/"><img src="capitulo-06/problema-04/resultado.png" width="200"><br><b>6.4</b> Polia móvel e polia fixa</a> |
+| <a href="capitulo-06/problema-05/"><img src="capitulo-06/problema-05/resultado.png" width="200"><br><b>6.5</b> O estilingue</a> | <a href="capitulo-06/problema-06/"><img src="capitulo-06/problema-06/resultado.png" width="200"><br><b>6.6</b> O pão na balança</a> | <a href="capitulo-06/problema-07/"><img src="capitulo-06/problema-07/resultado.png" width="200"><br><b>6.7</b> Força dada por um gráfico</a> | <a href="capitulo-06/problema-08/"><img src="capitulo-06/problema-08/resultado.png" width="200"><br><b>6.8</b> Potencial cúbico</a> |
+| <a href="capitulo-06/problema-09/"><img src="capitulo-06/problema-09/resultado.png" width="200"><br><b>6.9</b> Duas lâminas e uma mola</a> | <a href="capitulo-06/problema-10/"><img src="capitulo-06/problema-10/resultado.png" width="200"><br><b>6.10</b> O cabo que escorrega da polia</a> | <a href="capitulo-06/problema-11/"><img src="capitulo-06/problema-11/resultado.png" width="200"><br><b>6.11</b> O poço de potencial</a> | <a href="capitulo-06/problema-12/"><img src="capitulo-06/problema-12/resultado.png" width="200"><br><b>6.12</b> Carrinho freado na areia</a> |
+| <a href="capitulo-06/problema-13/"><img src="capitulo-06/problema-13/resultado.png" width="200"><br><b>6.13</b> Bloco contra a mola</a> | <a href="capitulo-06/problema-14/"><img src="capitulo-06/problema-14/resultado.png" width="200"><br><b>6.14</b> O pêndulo a meia velocidade</a> |  |  |
+
 <!-- REPOS -->
 ---
 
