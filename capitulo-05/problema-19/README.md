@@ -1,0 +1,34 @@
+# **PROBLEMA 5.19 · BOLINHA PRESA A DOIS FIOS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 19. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+No sistema da figura, a bolinha de massa $m$ está presa por dois fios de massa desprezível ao eixo vertical AB e gira com velocidade angular $\omega$ em torno dele. O fio superior faz 60° com o eixo em A; o inferior faz 30° com o eixo em B; $AB = l$. Calcule as tensões nos fios superior e inferior. Para que valor de $\omega$ o fio inferior ficaria frouxo?
+
+## Solução
+
+No triângulo A–B–bolinha os ângulos são 60°, 30° e 90°: fio superior $= l\cos60^\circ = l/2$, raio da órbita $r = (l/2)\sin60^\circ = \sqrt3\,l/4$.
+
+$$\text{vertical: } T_1\cos60^\circ - T_2\cos30^\circ = mg$$
+$$\text{radial: } T_1\sin60^\circ + T_2\sin30^\circ = m\omega^2\frac{\sqrt3\,l}{4}$$
+
+Resolvendo:
+
+$$T_1 = \frac{mg}{2} + \frac{3m\omega^2 l}{8},\qquad T_2 = \frac{\sqrt3\,m}{8}\left(\omega^2 l - 4g\right)$$
+
+O fio inferior fica frouxo ($T_2 \le 0$) quando $\ \omega \le 2\sqrt{g/l}$.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+omega crítico = 6.261 rad/s (l = 1 m); conferência em omega = 7: T1 = 23.275, T2 = 2.122
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

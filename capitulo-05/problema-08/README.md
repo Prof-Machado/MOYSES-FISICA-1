@@ -1,0 +1,33 @@
+# **PROBLEMA 5.8 · ASSOCIAÇÃO DE MOLAS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 8. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Na figura, as molas $M_1$ e $M_2$ têm massa desprezível, o mesmo comprimento relaxado $l_0$ e constantes $k_1$ e $k_2$. Mostre que o par pode ser substituído por uma mola única equivalente, de constante $k$, e calcule $k$ nos casos (a), molas em série, e (b), molas lado a lado ligadas à mesma ponta.
+
+## Solução
+
+**(a) Série.** Molas sem massa: a mesma força $F$ atravessa as duas. Os alongamentos se somam:
+
+$$x = \frac{F}{k_1} + \frac{F}{k_2} = \frac Fk \Rightarrow \frac1k = \frac1{k_1} + \frac1{k_2},\quad k = \frac{k_1k_2}{k_1+k_2}$$
+
+**(b) Paralelo.** Mesmo alongamento $x$; as forças se somam:
+
+$$F = k_1x + k_2x = kx \Rightarrow k = k_1 + k_2$$
+
+Nos dois casos $F$ é proporcional ao alongamento total: o par equivale a uma mola única.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+série: F/x = 75.0 = k1k2/(k1+k2) = 75.0; paralelo: F/x = 400.0 = k1+k2 = 400.0
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

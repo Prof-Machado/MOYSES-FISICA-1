@@ -1,0 +1,33 @@
+# **PROBLEMA 5.10 · TRÊS MASSAS E TRÊS POLIAS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 10. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+No sistema da figura, $m_1 = 1$ kg, $m_2 = 3$ kg e $m_3 = 2$ kg; polias e cordas têm massa desprezível. Uma única corda vai de $m_1$, passa por uma polia fixa, desce, passa por baixo da polia móvel que sustenta $m_3$, sobe, passa por outra polia fixa e desce até $m_2$. Calcule as acelerações $a_1$, $a_2$ e $a_3$ e a tensão $T$ da corda.
+
+## Solução
+
+Acelerações positivas para cima. Uma só corda, uma só tensão $T$; a polia móvel recebe $2T$:
+
+$$T - m_1g = m_1a_1,\qquad T - m_2g = m_2a_2,\qquad 2T - m_3g = m_3a_3$$
+
+Comprimento da corda constante: $\ a_1 + a_2 + 2a_3 = 0$. Substituindo $a_i$:
+
+$$T\left(\frac1{m_1} + \frac1{m_2} + \frac4{m_3}\right) = 4g \Rightarrow T = \frac{4g}{1 + \frac13 + 2} = 1{,}2\,g = 11{,}8\ \text{N}$$
+
+$$a_1 = 0{,}2g = 1{,}96\ \text{m/s}^2\ (\uparrow),\quad a_2 = -0{,}6g = 5{,}88\ \text{m/s}^2\ (\downarrow),\quad a_3 = 0{,}2g = 1{,}96\ \text{m/s}^2\ (\uparrow)$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+a1 = 1.96, a2 = -5.88, a3 = 1.96 m/s² (+ para cima); T = 11.76 N
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

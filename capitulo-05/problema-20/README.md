@@ -1,0 +1,29 @@
+# **PROBLEMA 5.20 · ELÉTRONS ENTRE PLACAS DEFLETORAS**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 20. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Um feixe de elétrons de velocidade $3\times10^{6}$ m/s penetra horizontalmente na região entre duas placas defletoras de 2 cm de extensão, onde há um campo elétrico vertical de 1 kV/m. Calcule o ângulo de deflexão e a magnitude da velocidade do feixe ao sair da região entre as placas.
+
+## Solução
+
+$$t = \frac{0{,}02}{3\times10^{6}} = 6{,}67\times10^{-9}\ \text{s},\qquad a = \frac{eE}{m_e} = \frac{1{,}60\times10^{-19}\times10^{3}}{9{,}11\times10^{-31}} = 1{,}76\times10^{14}\ \text{m/s}^2$$
+
+$$v_y = at = 1{,}17\times10^{6}\ \text{m/s},\qquad \tan\theta = \frac{1{,}17}{3} \Rightarrow \theta = 21{,}3^\circ$$
+
+$$v = \sqrt{3^2 + 1{,}17^2}\times10^{6} = 3{,}2\times10^{6}\ \text{m/s}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+t = 6.667e-09 s, vy = 1.172e+06 m/s, theta = 21.3 graus, v = 3.221e+06 m/s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,31 @@
+# **PROBLEMA 5.9 · MÁQUINA DE ATWOOD**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 9. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+No sistema da figura (máquina de Atwood), mostre que a aceleração $a$ da massa $M$ e a tensão $T$ da corda (desprezando as massas da corda e da polia) são $a = \left(\dfrac{M-m}{M+m}\right)g$ e $T = \dfrac{2mM}{M+m}\,g$.
+
+## Solução
+
+Corda inextensível: $M$ desce com aceleração $a$ e $m$ sobe com $a$. Polia e corda ideais: mesma $T$ nos dois lados.
+
+$$M:\ Mg - T = Ma \qquad m:\ T - mg = ma$$
+
+Somando: $(M-m)g = (M+m)a \Rightarrow a = \dfrac{M-m}{M+m}\,g$
+
+Substituindo: $T = m(g + a) = mg\,\dfrac{2M}{M+m} = \dfrac{2mM}{M+m}\,g\ \ \blacksquare$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+a = 1.960, T = 23.520; conferência: Mg - T = 5.880 = Ma = 5.880
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

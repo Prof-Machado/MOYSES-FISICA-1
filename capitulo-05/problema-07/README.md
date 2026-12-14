@@ -1,0 +1,31 @@
+# **PROBLEMA 5.7 · BLOCO NA RAMPA COM ATRITO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 7. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Um bloco é lançado para cima, a 5 m/s, sobre uma rampa de 45°. O coeficiente de atrito cinético entre bloco e rampa é 0,3. (a) Qual é a distância máxima percorrida pelo bloco ao longo da rampa? (b) Quanto tempo ele leva para subir? (c) Quanto tempo leva para descer? (d) Com que velocidade chega ao pé da rampa?
+
+## Solução
+
+**Subida** (atrito para baixo): $a_s = g(\sin45^\circ + \mu\cos45^\circ) = 9{,}01$ m/s²
+
+(a) $d = v_0^2/2a_s = 1{,}39$ m $\qquad$ (b) $t_s = v_0/a_s = 0{,}56$ s
+
+**Descida** (atrito para cima): $a_d = g(\sin45^\circ - \mu\cos45^\circ) = 4{,}85$ m/s² (como $\tan45^\circ > 0{,}3$, o bloco desce)
+
+(c) $t_d = \sqrt{2d/a_d} = 0{,}76$ s $\qquad$ (d) $v = a_d t_d = 3{,}7$ m/s
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+a_sub = 9.009, a_desc = 4.851; d = 1.388 m, ts = 0.555 s, td = 0.756 s, v = 3.67 m/s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
