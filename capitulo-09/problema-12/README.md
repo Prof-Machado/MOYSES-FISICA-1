@@ -1,0 +1,35 @@
+# **PROBLEMA 9.12 · DEFLEXÃO DE 60° NO CM**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 12. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma partícula de velocidade $v_0$ colide elasticamente com outra idêntica em repouso. No referencial do CM, sua direção é desviada de 60°. Calcule os ângulos de deflexão em relação à direção incidente e as velocidades das duas partículas após a colisão, no referencial do laboratório.
+
+## Solução
+
+No CM ($V = v_0/2$) cada partícula tem velocidade $v_0/2$; depois do choque elas giram de 60° e mantêm o módulo.
+
+**Incidente:** $\ \mathbf v_1 = \tfrac{v_0}{2}(1 + \cos60°,\ \sin60°)$
+
+$$\theta_1 = 30°,\qquad v_1 = v_0\cos30° = \frac{\sqrt3}{2}v_0$$
+
+**Alvo:** $\ \mathbf v_2 = \tfrac{v_0}{2}(1 - \cos60°,\ -\sin60°)$
+
+$$\theta_2 = -60°,\qquad v_2 = v_0\sin30° = \frac{v_0}{2}$$
+
+As duas saem a 90° uma da outra, como sempre para massas iguais.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+theta1 = 30.0, v1 = 0.8660; theta2 = -60.0, v2 = 0.5000
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

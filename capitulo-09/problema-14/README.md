@@ -1,0 +1,39 @@
+# **PROBLEMA 9.14 · DEFLEXÃO DE 90° NO LABORATÓRIO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 14. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Uma partícula de massa $m$ e velocidade inicial $\mathbf u$ colide elasticamente com outra de massa $M$, em repouso. Após a colisão, $m$ foi defletida de 90° e sua velocidade caiu para $u/\sqrt3$. A partícula $M$ sai com velocidade $v$ numa direção que faz ângulo $\theta$ com $\mathbf u$. (a) Determine $\theta$. (b) Calcule $\lambda = M/m$ e $v$. (c) Determine, no referencial do CM, os ângulos $\theta_m'$ e $\theta_M'$ entre as direções finais de $m$ e de $M$ e a direção de $\mathbf u$.
+
+## Solução
+
+**(a)** Momento: $\ mu = Mv\cos\theta$ e $\ 0 = \dfrac{mu}{\sqrt3} - Mv\sin\theta$:
+
+$$\tan\theta = \frac{1}{\sqrt3} \Rightarrow \theta = 30°\ \ \text{(do lado oposto ao de } m)$$
+
+**(b)** Energia: $\ Mv^2 = mu^2 - \dfrac{mu^2}{3} = \dfrac{2}{3}mu^2$; e $Mv = \dfrac{mu}{\cos30°} = \dfrac{2mu}{\sqrt3}$. Dividindo:
+
+$$v = \frac{u}{\sqrt3},\qquad \lambda = \frac{M}{m} = 2$$
+
+**(c)** $V_{CM} = u/3$ na direção de $\mathbf u$. No CM:
+
+$m$: $\left(-\tfrac{u}{3},\ \tfrac{u}{\sqrt3}\right) \Rightarrow \theta_m' = 120°$
+
+$M$: $\left(\tfrac{u}{2} - \tfrac{u}{3},\ -\tfrac{u}{2\sqrt3}\right) \Rightarrow \theta_M' = 300°\ (= -60°)$
+
+opostos, como deve ser no CM.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+theta = 30.0; lambda = 2.000; v = 0.5774 u; theta_m' = 120.0; theta_M' = 300.0
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

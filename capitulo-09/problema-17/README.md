@@ -1,0 +1,43 @@
+# **PROBLEMA 9.17 · A REAÇÃO d + d → p + t**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 17. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Na reação $d + d \to p + t$, cujo fator $Q$ é 4 MeV (Seç. 9.7), um feixe de dêuterons de 3 MeV incide sobre um alvo com dêuterons em repouso. Tome $m_p = 1$ u.m.a., $m_d = 2$ u.m.a. e $m_t = 3$ u.m.a. (a) Qual é a energia (em MeV) dos prótons que emergem a 45° da direção de incidência? (b) Qual é a energia dos trítons associados a esses prótons? (c) Em que direção emergem esses trítons?
+
+## Solução
+
+Com $p^2 = 2mE$ (massas em u.m.a., energias em MeV):
+
+**Energia:** $\ E_p + E_t = 3 + 4 = 7$ MeV. **Momento:** $\ \mathbf p_t = \mathbf p_d - \mathbf p_p$:
+
+$$2m_tE_t = 2m_dE_d + 2m_pE_p - 2\sqrt{2m_dE_d}\sqrt{2m_pE_p}\cos45°$$
+
+Com $E_d = 3$: $\ 2\sqrt{12}\,\sqrt{2E_p}\,\tfrac{\sqrt2}{2} = 4\sqrt3\,\sqrt{E_p}$, e
+
+$$6(7 - E_p) = 12 + 2E_p - 4\sqrt3\,\sqrt{E_p}$$
+
+que se reduz a $\ 8E_p - 4\sqrt3\,\sqrt{E_p} - 30 = 0$:
+
+**(a)** $\sqrt{E_p} = 2{,}417 \Rightarrow E_p = 5{,}84$ MeV
+
+**(b)** $E_t = 7 - 5{,}84 = 1{,}16$ MeV
+
+**(c)** $\mathbf p_t = (\sqrt{12} - \sqrt{2E_p}\cos45°;\ -\sqrt{2E_p}\sin45°) = (1{,}05;\ -2{,}42)$: o tríton sai a **66,6°** do outro lado da direção de incidência.
+
+> **Resposta do livro:** (a) 4,85 MeV; (b) 2,15 MeV; −37,8°. Esses valores não satisfazem a conservação do momento com os dados do enunciado (o ângulo −37,8° é o mesmo da resposta do Problema 16); o código desta pasta confere as duas leis de conservação para os valores acima.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+Ep = 5.843 MeV; Et = 1.157 MeV; |pt|² /2mt = 1.157; ângulo = -66.6 graus
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
