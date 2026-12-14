@@ -1,0 +1,29 @@
+# **PROBLEMA 10.11 · DUAS ESFERAS DE CHUMBO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 11. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Calcule, em kgf, a força de atração gravitacional entre duas esferas idênticas de chumbo de 50 cm de raio, encostadas uma na outra. A densidade do chumbo é 11,3 g/cm³.
+
+## Solução
+
+$m = 11\,300\times\tfrac{4}{3}\pi(0{,}5)^3 = 5{,}92\times10^{3}$ kg; centros a 1 m:
+
+$$F = \frac{Gm^2}{(1\ \text{m})^2} = 6{,}67\times10^{-11}\times(5{,}92\times10^{3})^2 = 2{,}33\times10^{-3}\ \text{N} = 2{,}38\times10^{-4}\ \text{kgf}$$
+
+Uns 0,24 gf: imperceptível no dia a dia.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+m = 5916.7 kg; F = 2.335e-03 N = 2.383e-04 kgf
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

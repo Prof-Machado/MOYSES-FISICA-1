@@ -1,0 +1,33 @@
+# **PROBLEMA 10.2 · ÓRBITA RASANTE E DENSIDADE**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 2. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Considere um satélite em órbita circular rente à superfície de um planeta. (a) Mostre que o período $T$ só depende da densidade média $\rho$ do planeta, e não de sua massa total. (b) Calcule $T$ para a Terra, com $\rho = 5{,}52$ g/cm³, desprezando a atmosfera. (c) Calcule a velocidade do satélite nessa órbita.
+
+## Solução
+
+**(a)** $\ \dfrac{GM}{R^2} = \dfrac{4\pi^2}{T^2}R$ com $M = \tfrac{4}{3}\pi R^3\rho$:
+
+$$T^2 = \frac{4\pi^2R^3}{G\cdot\tfrac{4}{3}\pi R^3\rho} = \frac{3\pi}{G\rho}$$
+
+**(b)** $$T = \sqrt{\frac{3\pi}{6{,}67\times10^{-11}\times5520}} = 5{,}06\times10^{3}\ \text{s} = 84{,}3\ \text{min}$$
+
+**(c)** $$v = \frac{2\pi R}{T} = \frac{2\pi\times6{,}37\times10^{6}}{5059} = 7{,}9\ \text{km/s}$$
+
+> **Resposta do livro:** o enunciado do livro imprime a densidade como "5,52 kg/m³"; o valor da Terra é 5,52 g/cm³ = 5520 kg/m³, que dá os 84,3 min da resposta do livro.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+T = 5059 s = 84.3 min; v = 7.91 km/s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
