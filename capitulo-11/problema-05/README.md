@@ -1,0 +1,35 @@
+# **PROBLEMA 11.5 · O ÁTOMO DE BOHR**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 5. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+No modelo de Bohr do hidrogênio, o elétron (carga $-e$, $e = 1{,}60\times10^{-19}$ C, massa $m = 9{,}11\times10^{-31}$ kg) descreve órbitas circulares em torno do próton (carga $e$, massa $1840\,m$), tratado como centro de forças fixo; a única força é a atração coulombiana. A hipótese de Bohr é que o momento angular só pode valer $l_n = n\hbar$ ($n = 1, 2, 3, \ldots$), com $\hbar = 1{,}05\times10^{-34}$ J·s. (a) Calcule o raio $r_1$ da órbita com $n = 1$ e exprima $r_n$ em função de $r_1$. (b) Calcule, em eV, a energia $E_1$ e exprima $E_n$ em função de $E_1$. (c) Calcule $v_1/c$.
+
+## Solução
+
+Com $k = 1/4\pi\varepsilon_0 = 8{,}99\times10^{9}$ N·m²/C²:
+
+$$\frac{mv^2}{r} = \frac{ke^2}{r^2},\qquad mvr = n\hbar$$
+
+**(a)** $$r_n = \frac{n^2\hbar^2}{mke^2} = n^2r_1,\qquad r_1 = 0{,}53\times10^{-10}\ \text{m}$$
+
+**(b)** $E = -\dfrac{ke^2}{2r}$ (Problema 10.3):
+
+$$E_n = -\frac{mk^2e^4}{2n^2\hbar^2} = \frac{E_1}{n^2},\qquad E_1 = -13{,}7\ \text{eV} \approx -13{,}6\ \text{eV}$$
+
+**(c)** $$\frac{v_1}{c} = \frac{ke^2}{\hbar c} = 7{,}3\times10^{-3} \approx \frac{1}{137}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+r1 = 5.258e-11 m; E1 = -13.68 eV; v1/c = 7.306e-03 = 1/137
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
