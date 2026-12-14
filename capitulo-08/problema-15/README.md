@@ -1,0 +1,31 @@
+# **PROBLEMA 8.15 · O EMPUXO DO AVIÃO A JATO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 15. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Um avião a jato viaja a 900 km/h. Em cada segundo, penetram nos jatos 150 m³ de ar que, após a combustão, são ejetados com velocidade de 600 m/s em relação ao avião. Tome a densidade do ar como 1,3 kg/m³. (a) Calcule o empuxo sobre o avião em N e em kgf. (b) Calcule a potência dos jatos, em W e em hp.
+
+## Solução
+
+Vazão de massa: $\ \dot m = 150\times1{,}3 = 195$ kg/s. No referencial do avião, o ar entra a $v = 250$ m/s e sai a $u = 600$ m/s:
+
+**(a)** $$F = \dot m\,(u - v) = 195\times350 = 6{,}83\times10^{4}\ \text{N} = 6{,}96\times10^{3}\ \text{kgf}$$
+
+**(b)** $$\mathcal P = Fv = 6{,}83\times10^{4}\times250 = 1{,}71\times10^{7}\ \text{W} \approx 2{,}29\times10^{4}\ \text{hp}$$
+
+> **Resposta do livro:** (b) 1,71 × 10⁷ W = 2.290 hp; a conversão correta (1 hp = 746 W) dá cerca de 22 900 hp.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+(a) F = 68250 N = 6964 kgf; (b) P = 1.706e+07 W = 22872 hp
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

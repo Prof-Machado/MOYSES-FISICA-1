@@ -15,5 +15,5 @@ def cartao(linhas, arquivo="resultado.png"):
 k1, k2, F = 100.0, 300.0, 6.0
 x_serie = F / k1 + F / k2; x_par = F / (k1 + k2)
 print(f"série: F/x = {F/x_serie:.1f} = k1k2/(k1+k2) = {k1*k2/(k1+k2):.1f}; paralelo: F/x = {F/x_par:.1f} = k1+k2 = {k1+k2:.1f}")
-cartao([r"(a) série: $\dfrac{1}{k} = \dfrac{1}{k_1} + \dfrac{1}{k_2}$",
-        r"(b) paralelo: $k = k_1 + k_2$"])
+cartao([r"(a) série: $\dfrac{1}{k} = \dfrac{1}{k_1} + \dfrac{1}{k_2}$, comprimento relaxado $2l_0$",
+        r"(b) paralelo: $k = k_1 + k_2$, comprimento relaxado $l_0$"])

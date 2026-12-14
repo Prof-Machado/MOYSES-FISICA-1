@@ -16,7 +16,7 @@
 | [7.10](problema-10/) | Bolinhas no triângulo | $l_{eq} = l_0 + \sqrt3\,mg/k$; oscila entre $l_0$ e $l_0 + 2\sqrt3\,mg/k$ | <img src="problema-10/resultado.png" width="220"> |
 | [7.11](problema-11/) | Escapar da terra | $GMm/R = mgR$ | <img src="problema-11/resultado.png" width="220"> |
 | [7.12](problema-12/) | Escape da lua | $2{,}4$ km/s | <img src="problema-12/resultado.png" width="220"> |
-| [7.13](problema-13/) | O satélite síncrono | $4{,}2\times10^{4}$ km $= 6{,}6\,R_T$; $10{,}8$ km/s | <img src="problema-13/resultado.png" width="220"> |
+| [7.13](problema-13/) | O satélite síncrono | $4{,}2\times10^{4}$ km $= 6{,}6\,R_T$; $10{,}3$ km/s | <img src="problema-13/resultado.png" width="220"> |
 | [7.14](problema-14/) | Trabalhos virtuais | $m_1l_1 = m_2l_2$; $m_1\sin\theta_1 = m_2\sin\theta_2$ | <img src="problema-14/resultado.png" width="220"> |
 | [7.15](problema-15/) | O vagão no plano inclinado | $s_2 = 2s_1$, $v_2 = 2v_1$; $s_1 = 1{,}15$ m | <img src="problema-15/resultado.png" width="220"> |
 | [7.16](problema-16/) | Carro em potência máxima | $v = \sqrt{v_0^2 + 2P_MT/m}$ | <img src="problema-16/resultado.png" width="220"> |

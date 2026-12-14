@@ -20,6 +20,8 @@ $$x' = x\cos\alpha + y\sin\alpha,\qquad y' = -x\sin\alpha + y\cos\alpha$$
 
 Resultado no código e na tabela.
 
+> **Resposta do livro:** O livro dá SP–Rio 381 km, Rio–BH 337 km, SP–BH 504 km e BH a 504 km, 42° acima da direção SP→Rio. A distância real SP–Rio em linha reta é ≈ 360 km, próxima do valor obtido aqui.
+
 ## Resultado
 
 ![Resultado](resultado.png)

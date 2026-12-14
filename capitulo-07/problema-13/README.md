@@ -12,16 +12,18 @@ Um satélite síncrono da Terra tem período de revolução de 24 h, de modo que
 
 $$r = \left(\frac{GMT^2}{4\pi^2}\right)^{1/3} = 4{,}22\times10^{4}\ \text{km} = 6{,}6\,R_T$$
 
-**(b)** O corpo deve chegar a $r$ com a energia da órbita circular, $E = -GMm/2r$:
+**(b)** Velocidade mínima para o corpo chegar à distância $r$ (onde para, $v = 0$):
 
-$$\tfrac12mv^2 - \frac{GMm}{R} = -\frac{GMm}{2r} \Rightarrow v = \sqrt{2GM\left(\frac1R - \frac1{2r}\right)} = 10{,}8\ \text{km/s}$$
+$$\tfrac12mv^2 - \frac{GMm}{R} = -\frac{GMm}{r} \Rightarrow v = \sqrt{2GM\left(\frac1R - \frac1r\right)} = 10{,}3\ \text{km/s}$$
+
+(Para chegar lá já com a velocidade da órbita circular seriam necessários 10,8 km/s.)
 
 ## Resultado
 
 ![Resultado](resultado.png)
 
 ```text
-(a) r = 42240 km = 6.63 R_T; (b) v = 10.76 km/s
+(a) r = 42240 km = 6.63 R_T; (b) v = 10.31 km/s (com velocidade orbital: 10.76 km/s)
 ```
 
 ## Como rodar

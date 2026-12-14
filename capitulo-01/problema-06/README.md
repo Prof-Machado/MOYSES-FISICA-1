@@ -29,6 +29,8 @@ $$q = 0{,}5\ \text{L}\times15\ \text{min}^{-1}\times0{,}21\times0{,}15 \approx 0
 
 $$t = \frac{210\ \text{L}}{10\times0{,}24\ \text{L/min}} \approx 89\ \text{min} \approx 1{,}5\ \text{h}$$
 
+> **Resposta do livro:** O livro dá “da ordem de 30 min”. A estimativa depende das hipóteses (volume da cabine, lotação, ritmo respiratório); com uma cabine menor e mais gente o tempo cai para essa ordem.
+
 ## Resultado
 
 ![Resultado](resultado.png)

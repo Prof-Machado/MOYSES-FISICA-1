@@ -11,7 +11,7 @@
 | [5.5](problema-05/) | Subida e descida com resistência do ar | a subida demora **menos** | <img src="problema-05/resultado.png" width="220"> |
 | [5.6](problema-06/) | Duas molas e um peso | $k \approx 7{,}7\times10^{2}$ N/m | <img src="problema-06/resultado.png" width="220"> |
 | [5.7](problema-07/) | Bloco na rampa com atrito | $1{,}39$ m; $0{,}56$ s; $0{,}76$ s; $3{,}7$ m/s | <img src="problema-07/resultado.png" width="220"> |
-| [5.8](problema-08/) | Associação de molas | (a) $k = k_1k_2/(k_1+k_2)$; (b) $k = k_1 + k_2$ | <img src="problema-08/resultado.png" width="220"> |
+| [5.8](problema-08/) | Associação de molas | (a) $k = k_1k_2/(k_1+k_2)$, relaxada $2l_0$; (b) $k = k_1 + k_2$ | <img src="problema-08/resultado.png" width="220"> |
 | [5.9](problema-09/) | Máquina de atwood | $a = \frac{M-m}{M+m}g$; $T = \frac{2mM}{M+m}g$ | <img src="problema-09/resultado.png" width="220"> |
 | [5.10](problema-10/) | Três massas e três polias | $a_1 = 1{,}96\uparrow$; $a_2 = 5{,}88\downarrow$; $a_3 = 1{,}96\uparrow$ m/s²; $T = 11{,}8$ N | <img src="problema-10/resultado.png" width="220"> |
 | [5.11](problema-11/) | O pintor na plataforma | $T_1 = 1470$ N; $T_2 = T_3 = 735$ N; $245$ N | <img src="problema-11/resultado.png" width="220"> |
@@ -24,5 +24,5 @@
 | [5.18](problema-18/) | Sobrelevação do trilho | $h \approx 7{,}1$ cm | <img src="problema-18/resultado.png" width="220"> |
 | [5.19](problema-19/) | Bolinha presa a dois fios | $T_{sup} = \frac{mg}{2} + \frac{3m\omega^2l}{8}$; frouxo se $\omega < 2\sqrt{g/l}$ | <img src="problema-19/resultado.png" width="220"> |
 | [5.20](problema-20/) | Elétrons entre placas defletoras | $21{,}3^\circ$; $3{,}2\times10^{6}$ m/s | <img src="problema-20/resultado.png" width="220"> |
-| [5.21](problema-21/) | Elétron no campo da terra | $f = 1{,}4$ MHz; $r = 1{,}07$ m | <img src="problema-21/resultado.png" width="220"> |
+| [5.21](problema-21/) | Elétron no campo da terra | $\omega_c = 8{,}8\times10^{6}$ rad/s ($1{,}4$ MHz); $r = 1{,}07$ m | <img src="problema-21/resultado.png" width="220"> |
 | [5.22](problema-22/) | Prótons no campo magnético | $12{,}7$ cm para $-y$ | <img src="problema-22/resultado.png" width="220"> |

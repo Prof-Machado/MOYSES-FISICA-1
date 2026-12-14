@@ -16,6 +16,8 @@ Eixos: $x$ para leste, $y$ para norte.
 
 **(c)** tempo total 4 h: $\vec v = \dfrac{\vec d}{4\ \text{h}} = (-322{,}5,\ 407{,}5)$ km/h, $|\vec v| = 520$ km/h a 38,4° a oeste do norte.
 
+> **Resposta do livro:** O livro dá 730 km/h e 508 km/h em (b) e (c); com os tempos do enunciado (2 h 10 min e 4 h) as contas dão 752 km/h e 520 km/h.
+
 ## Resultado
 
 ![Resultado](resultado.png)

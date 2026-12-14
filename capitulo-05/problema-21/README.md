@@ -10,7 +10,7 @@ Qual é a frequência de cíclotron de um elétron no campo magnético da Terra,
 
 $B = 0{,}5$ G $= 5\times10^{-5}$ T.
 
-$$f = \frac{eB}{2\pi m_e} = \frac{1{,}60\times10^{-19}\times5\times10^{-5}}{2\pi\times9{,}11\times10^{-31}} = 1{,}4\times10^{6}\ \text{Hz}$$
+$$\omega_c = \frac{eB}{m_e} = \frac{1{,}60\times10^{-19}\times5\times10^{-5}}{9{,}11\times10^{-31}} = 8{,}8\times10^{6}\ \text{rad/s},\qquad f = \frac{\omega_c}{2\pi} = 1{,}4\times10^{6}\ \text{Hz}$$
 
 $$v = \sqrt{\frac{2eV}{m_e}} = 9{,}4\times10^{6}\ \text{m/s},\qquad r = \frac{m_ev}{eB} = 1{,}07\ \text{m}$$
 
@@ -19,7 +19,7 @@ $$v = \sqrt{\frac{2eV}{m_e}} = 9{,}4\times10^{6}\ \text{m/s},\qquad r = \frac{m_
 ![Resultado](resultado.png)
 
 ```text
-f = 1.400e+06 Hz, v = 9.377e+06 m/s, r = 1.066 m
+omega = 8.794e+06 rad/s, f = 1.400e+06 Hz, v = 9.377e+06 m/s, r = 1.066 m
 ```
 
 ## Como rodar

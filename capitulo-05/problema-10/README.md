@@ -18,6 +18,8 @@ $$T\left(\frac1{m_1} + \frac1{m_2} + \frac4{m_3}\right) = 4g \Rightarrow T = \fr
 
 $$a_1 = 0{,}2g = 1{,}96\ \text{m/s}^2\ (\uparrow),\quad a_2 = -0{,}6g = 5{,}88\ \text{m/s}^2\ (\downarrow),\quad a_3 = 0{,}2g = 1{,}96\ \text{m/s}^2\ (\uparrow)$$
 
+> **Resposta do livro:** O livro dá $a_1 = -\tfrac{7}{17}g$, $a_2 = \tfrac{1}{17}g$, $a_3 = \tfrac{5}{17}g$, $T = \tfrac{24}{17}g$, que corresponde a pendurar $m_2 = 3$ kg na polia móvel. Com $m_3$ na polia móvel, como na figura, o resultado é o desta solução (o mesmo do prof. Cohen, UFAM).
+
 ## Resultado
 
 ![Resultado](resultado.png)

@@ -15,6 +15,6 @@ def cartao(linhas, arquivo="resultado.png"):
 from math import pi, sqrt
 e, me, B = 1.602e-19, 9.109e-31, 5e-5
 f = e * B / (2 * pi * me); v = sqrt(2 * e * 250 / me); r = me * v / (e * B)
-print(f"f = {f:.3e} Hz, v = {v:.3e} m/s, r = {r:.3f} m")
-cartao([r"$f = eB/2\pi m_e = 1{,}4\times10^{6}\ \mathrm{Hz}$",
+print(f"omega = {2*pi*f:.3e} rad/s, f = {f:.3e} Hz, v = {v:.3e} m/s, r = {r:.3f} m")
+cartao([r"$\omega_c = eB/m_e = 8{,}8\times10^{6}\ \mathrm{rad/s}\quad(f = 1{,}4\ \mathrm{MHz})$",
         r"$v = \sqrt{2eV/m_e} = 9{,}4\times10^{6}\ \mathrm{m/s},\quad r = m_e v/eB = 1{,}07\ \mathrm{m}$"])

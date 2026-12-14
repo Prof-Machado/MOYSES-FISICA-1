@@ -14,6 +14,8 @@ $$v_y = at = 1{,}17\times10^{6}\ \text{m/s},\qquad \tan\theta = \frac{1{,}17}{3}
 
 $$v = \sqrt{3^2 + 1{,}17^2}\times10^{6} = 3{,}2\times10^{6}\ \text{m/s}$$
 
+> **Resposta do livro:** O livro dá 44,4° e $4{,}2\times10^{6}$ m/s, valores que correspondem a um campo cerca de 2,5 vezes maior; com 1 kV/m e 2 cm resulta o valor acima.
+
 ## Resultado
 
 ![Resultado](resultado.png)

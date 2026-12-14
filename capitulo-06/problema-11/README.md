@@ -16,6 +16,8 @@ Nas bordas $U$ sobe até $V_1 > E$: a partícula não passa (pontos de retorno) 
 
 $$\tau = \frac{2l}{v} = l\sqrt{\frac{2m}{E - V_0}}$$
 
+> **Resposta do livro:** No livro a resposta aparece como $T = 2l/\sqrt{2m(E-V_0)}$, que não tem dimensão de tempo; a forma correta é $2l\big/\sqrt{2(E-V_0)/m}$, igual à desta solução.
+
 ## Resultado
 
 ![Resultado](resultado.png)

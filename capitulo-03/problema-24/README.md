@@ -20,6 +20,8 @@ $$\vec v_0 = (16{,}7;\ 0),\qquad \vec v_1 = 66{,}7(\cos\varphi;\ \sin\varphi) = 
 
 $$\bar{\vec a} = \frac{\vec v_1 - \vec v_0}{10} = (2{,}82;\ 4{,}94)\ \text{m/s}^2,\quad |\bar{\vec a}| = 5{,}68\ \text{m/s}^2,\ 60{,}3^\circ\ \text{ao norte do leste}$$
 
+> **Resposta do livro:** O livro dá 417 m em (a), que é a distância percorrida em 10 s; o enunciado pede o intervalo de 0 a 1 s.
+
 ## Resultado
 
 ![Resultado](resultado.png)

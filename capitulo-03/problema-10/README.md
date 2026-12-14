@@ -18,6 +18,8 @@ $$\theta_1 = \arctan 0{,}885 = 41{,}5^\circ,\qquad \theta_2 = \arctan 2{,}448 = 
 
 Os dois ângulos funcionam e chegam ao aro descendo (gráfico).
 
+> **Resposta do livro:** O livro dá só 67,8°: o arremesso alto, em que a bola entra no aro descendo de forma mais inclinada.
+
 ## Resultado
 
 ![Resultado](resultado.png)

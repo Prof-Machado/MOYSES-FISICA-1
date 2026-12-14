@@ -18,6 +18,8 @@ Entre esses ângulos a bola passa sobre a trave e cai a uma distância $A_m\sin2
 
 **(b)** Nenhuma bola vai além do alcance máximo: os espectadores devem ficar a mais de $A_m \approx 23$ m do ponto do pênalti (≈ 14 m atrás do gol).
 
+> **Resposta do livro:** O livro dá (a) 9,56 m, medido a partir do ponto do pênalti (0,56 m atrás da trave), e (b) 18,7 m.
+
 ## Resultado
 
 ![Resultado](resultado.png)

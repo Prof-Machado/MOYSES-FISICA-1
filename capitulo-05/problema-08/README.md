@@ -12,7 +12,9 @@ Na figura, as molas $M_1$ e $M_2$ têm massa desprezível, o mesmo comprimento r
 
 $$x = \frac{F}{k_1} + \frac{F}{k_2} = \frac Fk \Rightarrow \frac1k = \frac1{k_1} + \frac1{k_2},\quad k = \frac{k_1k_2}{k_1+k_2}$$
 
-**(b) Paralelo.** Mesmo alongamento $x$; as forças se somam:
+A mola equivalente tem comprimento relaxado $2l_0$ (as duas em fila).
+
+**(b) Paralelo.** Mesmo alongamento $x$; as forças se somam (comprimento relaxado $l_0$):
 
 $$F = k_1x + k_2x = kx \Rightarrow k = k_1 + k_2$$
 
