@@ -1,0 +1,29 @@
+# **PROBLEMA 7.4 · DIAGONAIS DO CUBO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 4. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Calcule o ângulo entre duas diagonais internas (que passam por dentro) de um cubo, usando o produto escalar de vetores.
+
+## Solução
+
+Cubo de aresta $a$ com um vértice na origem. Duas diagonais internas: $\mathbf d_1 = a(1, 1, 1)$ e $\mathbf d_2 = a(1, 1, -1)$ (de $(0,0,a)$ a $(a,a,0)$).
+
+$$\cos\varphi = \frac{\mathbf d_1\cdot\mathbf d_2}{|\mathbf d_1||\mathbf d_2|} = \frac{a^2(1 + 1 - 1)}{3a^2} = \frac13 \Rightarrow \varphi = 70{,}5^\circ$$
+
+(o suplementar, 109,5°, é o mesmo par de retas.)
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+cos = 0.3333; ângulo = 70.53 graus
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

@@ -1,0 +1,27 @@
+# **PROBLEMA 7.12 · ESCAPE DA LUA**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 12. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Calcule a velocidade de escape de um corpo a partir da superfície da Lua.
+
+## Solução
+
+$M_L = 7{,}35\times10^{22}$ kg, $R_L = 1{,}738\times10^{6}$ m:
+
+$$v_e = \sqrt{\frac{2GM_L}{R_L}} = \sqrt{\frac{2(6{,}67\times10^{-11})(7{,}35\times10^{22})}{1{,}738\times10^{6}}} = 2{,}4\times10^{3}\ \text{m/s}$$
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+v_e = 2376 m/s
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```

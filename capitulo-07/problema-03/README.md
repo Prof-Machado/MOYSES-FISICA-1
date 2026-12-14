@@ -1,0 +1,27 @@
+# **PROBLEMA 7.3 · SOMA E DIFERENÇA DE MESMO MÓDULO**
+
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 3. Enunciado em paráfrase fiel.
+
+## Enunciado
+
+Dois vetores $\mathbf a$ e $\mathbf b$ são tais que $|\mathbf a + \mathbf b| = |\mathbf a - \mathbf b|$. Qual é o ângulo entre $\mathbf a$ e $\mathbf b$?
+
+## Solução
+
+$$|\mathbf a+\mathbf b|^2 - |\mathbf a-\mathbf b|^2 = 4\,\mathbf a\cdot\mathbf b = 0$$
+
+$\mathbf a \cdot \mathbf b = 0$: o ângulo é $90^\circ$.
+
+## Resultado
+
+![Resultado](resultado.png)
+
+```text
+|a+b| = 3.1623, |a-b| = 3.1623, a.b = 0.0
+```
+
+## Como rodar
+
+```bash
+python solucao.py
+```
