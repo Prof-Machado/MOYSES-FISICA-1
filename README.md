@@ -27,7 +27,7 @@ Autora: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in
 ## Estrutura
 
 ```
-moyses-fisica-1/
+MOYSES-FISICA-1/
 ├── README.md                 ← Este sumário
 ├── LICENSE                   ← MIT
 └── capitulo-NN/              ← Um capítulo por pasta
@@ -185,11 +185,11 @@ python solucao.py
 
 | Tema | Repositório | O que é |
 |---|---|---|
-| Site | [linkstree](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfólio · OEFCI, ISS, KUBRIK |
-| Física básica | **moyses-fisica-1** (este) | Soluções do Moysés, vol. 1 |
-| Posts do LinkedIn | [math-physics-code-plots](https://github.com/Prof-Machado/math-physics-code-plots) | Códigos curtos + gráfico · ter/qui |
-| Posts do LinkedIn | [math-physics-js-animations](https://github.com/Prof-Machado/math-physics-js-animations) | Animações HTML/CSS/JS · sáb |
-| Posts do LinkedIn | [physics-chemeng-simulations-tables](https://github.com/Prof-Machado/physics-chemeng-simulations-tables) | Simulações + tabela · dom |
+| Site | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfólio · OEFCI, ISS, KUBRIK |
+| Física básica | **MOYSES-FISICA-1** (este) | Soluções do Moysés, vol. 1 |
+| Posts do LinkedIn | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Códigos curtos + gráfico · ter/qui |
+| Posts do LinkedIn | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | Animações HTML/CSS/JS · sáb |
+| Posts do LinkedIn | [PHYSICS-CHEMENG-SIMULATIONS-TABLES](https://github.com/Prof-Machado/PHYSICS-CHEMENG-SIMULATIONS-TABLES) | Simulações + tabela · dom |
 | Física e matemática computacional | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Métodos numéricos em Octave · UFPA |
 | Física e matemática computacional | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Funções em Wolfram Mathematica |
 | HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Aulas e desafios Swift |
