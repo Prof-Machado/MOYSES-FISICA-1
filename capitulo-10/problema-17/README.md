@@ -1,6 +1,6 @@
 # **PROBLEMA 10.17 · ATRAÇÃO DE UM ANEL**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 17.
 
 ## Enunciado
 

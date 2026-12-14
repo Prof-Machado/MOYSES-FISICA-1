@@ -1,6 +1,6 @@
 # **PROBLEMA 6.11 · O POÇO DE POTENCIAL**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 11.
 
 ## Enunciado
 

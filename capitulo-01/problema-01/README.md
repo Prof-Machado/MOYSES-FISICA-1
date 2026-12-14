@@ -1,6 +1,6 @@
 # **PROBLEMA 1.1 · FIOS DE CABELO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 1. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 1.
 
 ## Enunciado
 

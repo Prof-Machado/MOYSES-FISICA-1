@@ -1,6 +1,6 @@
 # **PROBLEMA 13.8 · O DESVIO DO FIO DE PRUMO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 8. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 8.
 
 ## Enunciado
 

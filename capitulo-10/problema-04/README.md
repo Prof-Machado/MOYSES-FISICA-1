@@ -1,6 +1,6 @@
 # **PROBLEMA 10.4 · ESCAPE A PARTIR DA ÓRBITA RASANTE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 4. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 4.
 
 ## Enunciado
 

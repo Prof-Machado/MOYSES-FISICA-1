@@ -1,6 +1,6 @@
 # **PROBLEMA 8.20 · A INÉRCIA DA ENERGIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 20. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 20.
 
 ## Enunciado
 

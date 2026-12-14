@@ -1,6 +1,6 @@
 # **PROBLEMA 9.10 · O CREME DE LEITE NA BALANÇA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 10.
 
 ## Enunciado
 

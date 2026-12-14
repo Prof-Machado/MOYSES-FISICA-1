@@ -1,6 +1,6 @@
 # **PROBLEMA 12.17 · A BOLA DE BOLICHE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 17.
 
 ## Enunciado
 

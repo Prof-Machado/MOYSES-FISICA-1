@@ -10,17 +10,9 @@
 <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge" />
 </p>
 
-Soluções comentadas dos problemas de fim de capítulo de **H. Moysés Nussenzveig, *Curso de Física Básica 1 — Mecânica*, 4ª ed., Blucher**. Um problema por pasta, na ordem do livro.
+Soluções dos problemas propostos no **Curso de Física Básica 1 — Mecânica** (H. Moysés Nussenzveig, 4ª ed., Blucher), organizadas por capítulo. Cada problema tem enunciado, solução, código em Python e o resultado em gráfico, tabela ou equação.
 
-Cada solução resolve **só o que o problema pede**, por completo e passo a passo, com a ferramenta mais simples que dá conta.
-
-| O problema gera | A pasta mostra |
-|---|---|
-| uma curva | gráfico |
-| vários valores | tabela |
-| um valor | equação final com o resultado |
-
-Os enunciados estão em **paráfrase fiel** (todos os dados e todas as perguntas), sem reproduzir o texto do livro. Para o original, consulte o livro.
+Os enunciados estão resumidos; o texto original está no livro.
 
 Autora: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in/profmachado/)
 
@@ -183,14 +175,14 @@ python solucao.py
 
 ## Repositórios
 
-| Tema | Repositório | O que é |
+| Área | Repositório | Descrição |
 |---|---|---|
-| Site | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfólio · OEFCI, ISS, KUBRIK |
-| Física básica | **MOYSES-FISICA-1** (este) | Soluções do Moysés, vol. 1 |
-| Posts do LinkedIn | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Códigos curtos + gráfico · ter/qui |
-| Posts do LinkedIn | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | Animações HTML/CSS/JS · sáb |
-| Posts do LinkedIn | [PHYSICS-CHEMENG-SIMULATIONS-TABLES](https://github.com/Prof-Machado/PHYSICS-CHEMENG-SIMULATIONS-TABLES) | Simulações + tabela · dom |
-| Física e matemática computacional | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Métodos numéricos em Octave · UFPA |
-| Física e matemática computacional | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Funções em Wolfram Mathematica |
-| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Aulas e desafios Swift |
-| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | App de saúde · Swift, IA, IoT |
+| Site e portfólio | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | Site pessoal com os projetos OEFCI, ISS e KUBRIK |
+| Física básica | **MOYSES-FISICA-1** (este) | Soluções do Curso de Física Básica 1 (Mecânica) |
+| Física e matemática | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Problemas resolvidos com código e gráfico |
+| Física e matemática | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | Animações em HTML, CSS e JavaScript |
+| Física e engenharia química | [PHYSICS-CHEMENG-SIMULATIONS-TABLES](https://github.com/Prof-Machado/PHYSICS-CHEMENG-SIMULATIONS-TABLES) | Simulações com animação e tabela de resultados |
+| Física computacional | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Métodos numéricos em Octave |
+| Física computacional | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Funções em Wolfram Mathematica |
+| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Aulas e desafios em Swift |
+| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | Aplicativo de saúde em Swift |

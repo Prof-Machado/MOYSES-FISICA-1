@@ -1,6 +1,6 @@
 # **PROBLEMA 3.28 · DOIS NAVIOS EM ILHÉUS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 28. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 28.
 
 ## Enunciado
 

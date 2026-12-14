@@ -1,6 +1,6 @@
 # **PROBLEMA 1.16 · O CONTADOR DE AREIA DE ARQUIMEDES**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 16. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 16.
 
 ## Enunciado
 

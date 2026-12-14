@@ -1,6 +1,6 @@
 # **PROBLEMA 13.3 · A BOLA NO CAMINHÃO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 3.
 
 ## Enunciado
 

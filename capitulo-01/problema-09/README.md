@@ -1,6 +1,6 @@
 # **PROBLEMA 1.9 · POPULAÇÃO DA TERRA NO ANO 3000**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 9.
 
 ## Enunciado
 

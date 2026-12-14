@@ -1,6 +1,6 @@
 # **PROBLEMA 11.3 · MOMENTO ANGULAR DE DUAS PARTÍCULAS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 3.
 
 ## Enunciado
 

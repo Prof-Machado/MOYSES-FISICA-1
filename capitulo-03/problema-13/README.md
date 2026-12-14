@@ -1,6 +1,6 @@
 # **PROBLEMA 3.13 · O PÊNALTI E O APANHADOR DE BOLA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 13. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 13.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 8.2 · O RECUO DO RIFLE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 2.
 
 ## Enunciado
 

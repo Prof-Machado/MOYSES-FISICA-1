@@ -1,6 +1,6 @@
 # **PROBLEMA 9.14 · DEFLEXÃO DE 90° NO LABORATÓRIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 14. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 14.
 
 ## Enunciado
 

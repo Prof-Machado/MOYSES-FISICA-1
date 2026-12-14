@@ -1,6 +1,6 @@
 # **PROBLEMA 1.4 · GOTAS DE CHUVA EM 1 KM²**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 4. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 4.
 
 ## Enunciado
 

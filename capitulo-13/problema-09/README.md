@@ -1,6 +1,6 @@
 # **PROBLEMA 13.9 · CORIOLIS NUMA MASSA DE AR**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 9.
 
 ## Enunciado
 

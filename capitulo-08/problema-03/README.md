@@ -1,6 +1,6 @@
 # **PROBLEMA 8.3 · O RECUO DO CANHÃO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 3.
 
 ## Enunciado
 

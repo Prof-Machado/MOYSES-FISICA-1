@@ -1,6 +1,6 @@
 # **PROBLEMA 9.2 · O MODELO CORPUSCULAR DA LUZ**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 2.
 
 ## Enunciado
 

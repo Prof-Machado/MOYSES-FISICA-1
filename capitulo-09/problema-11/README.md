@@ -1,6 +1,6 @@
 # **PROBLEMA 9.11 · CAMINHÃO CONTRA CARRO NO CRUZAMENTO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 11.
 
 ## Enunciado
 

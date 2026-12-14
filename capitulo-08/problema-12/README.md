@@ -1,6 +1,6 @@
 # **PROBLEMA 8.12 · CM DO DISCO FURADO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 12.
 
 ## Enunciado
 

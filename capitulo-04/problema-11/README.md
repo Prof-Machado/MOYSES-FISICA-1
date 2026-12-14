@@ -1,6 +1,6 @@
 # **PROBLEMA 4.11 · BLOCO PUXADO POR CORDA COM MASSA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 11.
 
 ## Enunciado
 

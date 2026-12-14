@@ -1,6 +1,6 @@
 # **PROBLEMA 4.9 · CARRO SEM FREIO NA LADEIRA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 9.
 
 ## Enunciado
 

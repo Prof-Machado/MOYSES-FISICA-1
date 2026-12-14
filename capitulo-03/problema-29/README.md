@@ -1,6 +1,6 @@
 # **PROBLEMA 3.29 · DOIS TRENS NA ESTAÇÃO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 29. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 29.
 
 ## Enunciado
 

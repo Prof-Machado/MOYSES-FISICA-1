@@ -1,6 +1,6 @@
 # **PROBLEMA 7.12 · ESCAPE DA LUA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 12.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 5.6 · DUAS MOLAS E UM PESO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 6.
 
 ## Enunciado
 

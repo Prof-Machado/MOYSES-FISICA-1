@@ -1,6 +1,6 @@
 # **PROBLEMA 3.3 · LIMITES DA SOMA DE DOIS VETORES**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 3.
 
 ## Enunciado
 

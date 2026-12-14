@@ -1,6 +1,6 @@
 # **PROBLEMA 5.2 · ONDE A LUA EQUILIBRA A TERRA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 2.
 
 ## Enunciado
 

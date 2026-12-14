@@ -1,6 +1,6 @@
 # **PROBLEMA 3.6 · O HELICÓPTERO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 6.
 
 ## Enunciado
 

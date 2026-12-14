@@ -1,6 +1,6 @@
 # **PROBLEMA 10.3 · ENERGIA NA ÓRBITA CIRCULAR**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 3.
 
 ## Enunciado
 

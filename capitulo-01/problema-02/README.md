@@ -1,6 +1,6 @@
 # **PROBLEMA 1.2 · FOLHAS DE UMA ÁRVORE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 2.
 
 ## Enunciado
 

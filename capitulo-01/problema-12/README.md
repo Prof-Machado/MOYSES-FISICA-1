@@ -1,6 +1,6 @@
 # **PROBLEMA 1.12 · O PARSEC**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 12.
 
 ## Enunciado
 

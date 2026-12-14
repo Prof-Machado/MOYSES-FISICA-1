@@ -1,6 +1,6 @@
 # **PROBLEMA 12.21 · A ESCADA NA PAREDE LISA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 21. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 21.
 
 ## Enunciado
 

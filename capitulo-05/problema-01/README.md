@@ -1,6 +1,6 @@
 # **PROBLEMA 5.1 · O PULO NA LUA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 1. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 1.
 
 ## Enunciado
 

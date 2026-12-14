@@ -1,6 +1,6 @@
 # **PROBLEMA 3.17 · PEDRA QUE CAI DO BALÃO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 17.
 
 ## Enunciado
 

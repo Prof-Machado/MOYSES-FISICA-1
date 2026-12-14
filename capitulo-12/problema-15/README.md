@@ -1,6 +1,6 @@
 # **PROBLEMA 12.15 · BOLA ROLANDO SOBRE O DOMO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 15. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 15.
 
 ## Enunciado
 

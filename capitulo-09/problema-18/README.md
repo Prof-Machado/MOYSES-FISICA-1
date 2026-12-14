@@ -1,6 +1,6 @@
 # **PROBLEMA 9.18 · IDENTIFICANDO O NÚCLEO ALVO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 18. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 18.
 
 ## Enunciado
 

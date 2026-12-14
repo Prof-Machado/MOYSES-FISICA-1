@@ -1,6 +1,6 @@
 # **PROBLEMA 2.15 · O VASO QUE CAI DO EDIFÍCIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 15. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 15.
 
 ## Enunciado
 

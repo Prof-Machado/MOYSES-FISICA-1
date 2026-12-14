@@ -1,6 +1,6 @@
 # **PROBLEMA 9.15 · A DESCOBERTA DO NÊUTRON**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 15. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 15.
 
 ## Enunciado
 

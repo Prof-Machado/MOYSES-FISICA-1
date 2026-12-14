@@ -1,6 +1,6 @@
 # **PROBLEMA 13.7 · A SUPERFÍCIE DA ÁGUA NO BALDE GIRANTE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 7. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 7.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 7.20 · O LOOPING**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 20. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 20.
 
 ## Enunciado
 

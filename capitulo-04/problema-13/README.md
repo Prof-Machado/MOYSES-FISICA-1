@@ -1,6 +1,6 @@
 # **PROBLEMA 4.13 · PÊNDULO NO DISPOSITIVO GIRATÓRIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 13. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 13.
 
 ## Enunciado
 

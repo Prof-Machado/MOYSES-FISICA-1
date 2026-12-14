@@ -1,6 +1,6 @@
 # **PROBLEMA 12.20 · O TAMBOR E O DEGRAU**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 20. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 20.
 
 ## Enunciado
 

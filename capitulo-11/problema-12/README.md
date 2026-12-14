@@ -1,6 +1,6 @@
 # **PROBLEMA 11.12 · O PÊNDULO CÔNICO PUXADO PELO ORIFÍCIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 12.
 
 ## Enunciado
 

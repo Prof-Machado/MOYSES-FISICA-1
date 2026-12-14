@@ -1,6 +1,6 @@
 # **PROBLEMA 2.10 · O TREM ENTRE DUAS ESTAÇÕES**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 10.
 
 ## Enunciado
 

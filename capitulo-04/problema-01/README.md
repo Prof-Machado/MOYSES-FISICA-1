@@ -1,6 +1,6 @@
 # **PROBLEMA 4.1 · TRÊS FORÇAS EM EQUILÍBRIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 1. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 1.
 
 ## Enunciado
 

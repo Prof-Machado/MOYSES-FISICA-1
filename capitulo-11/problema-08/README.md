@@ -1,6 +1,6 @@
 # **PROBLEMA 11.8 · A 3ª LEI DE KEPLER E MERCÚRIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 8. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 8.
 
 ## Enunciado
 

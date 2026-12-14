@@ -1,6 +1,6 @@
 # **PROBLEMA 2.14 · PROFUNDIDADE DO POÇO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 14. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 14.
 
 ## Enunciado
 

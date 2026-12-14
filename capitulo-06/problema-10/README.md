@@ -1,6 +1,6 @@
 # **PROBLEMA 6.10 · O CABO QUE ESCORREGA DA POLIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 10.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 5.7 · BLOCO NA RAMPA COM ATRITO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 7. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 7.
 
 ## Enunciado
 

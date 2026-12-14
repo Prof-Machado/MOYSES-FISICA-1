@@ -1,6 +1,6 @@
 # **PROBLEMA 2.11 · MALABARISMO COM DUAS BOLAS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 11.
 
 ## Enunciado
 

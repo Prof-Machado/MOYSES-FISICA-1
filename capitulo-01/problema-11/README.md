@@ -1,6 +1,6 @@
 # **PROBLEMA 1.11 · DIÂMETRO ANGULAR DO SOL**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 11.
 
 ## Enunciado
 

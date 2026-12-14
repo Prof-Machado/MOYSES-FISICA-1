@@ -1,6 +1,6 @@
 # **PROBLEMA 5.11 · O PINTOR NA PLATAFORMA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 11.
 
 ## Enunciado
 

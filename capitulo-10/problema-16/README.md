@@ -1,6 +1,6 @@
 # **PROBLEMA 10.16 · ATRAÇÃO DE UM FIO RETILÍNEO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 16. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 16.
 
 ## Enunciado
 

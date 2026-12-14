@@ -1,6 +1,6 @@
 # **PROBLEMA 12.16 · O IOIÔ PUXADO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 16. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 16.
 
 ## Enunciado
 

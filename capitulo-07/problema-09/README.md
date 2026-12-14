@@ -1,6 +1,6 @@
 # **PROBLEMA 7.9 · OSCILADOR ISOTRÓPICO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 9.
 
 ## Enunciado
 

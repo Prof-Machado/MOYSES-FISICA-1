@@ -1,6 +1,6 @@
 # **PROBLEMA 7.17 · BLOCO, RAMPA E MOLA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 17.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 4.5 · TRÊS FIOS NO TETO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 5. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 5.
 
 ## Enunciado
 

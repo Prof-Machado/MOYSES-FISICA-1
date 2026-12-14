@@ -1,6 +1,6 @@
 # **PROBLEMA 13.6 · O BLOCO NA CUNHA ACELERADA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 6.
 
 ## Enunciado
 

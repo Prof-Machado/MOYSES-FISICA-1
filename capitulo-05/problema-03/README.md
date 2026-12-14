@@ -1,6 +1,6 @@
 # **PROBLEMA 5.3 · ÁTOMO DE HIDROGÊNIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 3.
 
 ## Enunciado
 

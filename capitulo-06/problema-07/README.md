@@ -1,6 +1,6 @@
 # **PROBLEMA 6.7 · FORÇA DADA POR UM GRÁFICO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 7. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 7.
 
 ## Enunciado
 

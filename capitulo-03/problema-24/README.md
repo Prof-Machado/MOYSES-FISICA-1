@@ -1,6 +1,6 @@
 # **PROBLEMA 3.24 · O CARRO NA PISTA CIRCULAR**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 24. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 24.
 
 ## Enunciado
 

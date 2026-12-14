@@ -1,6 +1,6 @@
 # **PROBLEMA 7.10 · BOLINHAS NO TRIÂNGULO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 10.
 
 ## Enunciado
 

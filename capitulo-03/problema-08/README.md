@@ -1,6 +1,6 @@
 # **PROBLEMA 3.8 · O JATO DA MANGUEIRA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 8. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 8.
 
 ## Enunciado
 

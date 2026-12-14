@@ -1,6 +1,6 @@
 # **PROBLEMA 5.18 · SOBRELEVAÇÃO DO TRILHO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 18. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 18.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 4.4 · NÓ ENTRE DUAS POLIAS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 4. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 4.
 
 ## Enunciado
 

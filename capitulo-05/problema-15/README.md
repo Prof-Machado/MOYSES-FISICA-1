@@ -1,6 +1,6 @@
 # **PROBLEMA 5.15 · EQUILÍBRIO NO PLANO DE 45°**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 15. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 15.
 
 ## Enunciado
 

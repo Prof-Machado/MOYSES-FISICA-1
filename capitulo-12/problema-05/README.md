@@ -1,6 +1,6 @@
 # **PROBLEMA 12.5 · CONE EM TORNO DO EIXO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 5. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 5.
 
 ## Enunciado
 

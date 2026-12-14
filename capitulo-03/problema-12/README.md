@@ -1,6 +1,6 @@
 # **PROBLEMA 3.12 · A PARÁBOLA DE SEGURANÇA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 12.
 
 ## Enunciado
 

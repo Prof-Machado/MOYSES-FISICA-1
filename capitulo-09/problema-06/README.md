@@ -1,6 +1,6 @@
 # **PROBLEMA 9.6 · TRANSFERÊNCIA DE ENERGIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 6.
 
 ## Enunciado
 

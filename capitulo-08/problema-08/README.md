@@ -1,6 +1,6 @@
 # **PROBLEMA 8.8 · O ROJÃO QUE EXPLODE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 8. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 8.
 
 ## Enunciado
 

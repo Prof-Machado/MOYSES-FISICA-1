@@ -1,6 +1,6 @@
 # **PROBLEMA 3.21 · QUANDO OS PONTEIROS COINCIDEM**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 21. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 21.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 12.12 · DISCO NO PLANO PUXADO POR FITA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 12.
 
 ## Enunciado
 

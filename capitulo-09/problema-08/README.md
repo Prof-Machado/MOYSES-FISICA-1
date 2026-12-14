@@ -1,6 +1,6 @@
 # **PROBLEMA 9.8 · A BALA QUE ATRAVESSA O PÊNDULO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 8. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 8.
 
 ## Enunciado
 

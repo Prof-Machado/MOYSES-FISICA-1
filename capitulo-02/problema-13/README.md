@@ -1,6 +1,6 @@
 # **PROBLEMA 2.13 · A BOLA DE VÔLEI E A REDE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 13. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 13.
 
 ## Enunciado
 

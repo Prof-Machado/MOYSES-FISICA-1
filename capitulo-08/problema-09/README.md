@@ -1,6 +1,6 @@
 # **PROBLEMA 8.9 · A MINA DE TRÊS FRAGMENTOS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 9.
 
 ## Enunciado
 

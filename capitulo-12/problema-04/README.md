@@ -1,6 +1,6 @@
 # **PROBLEMA 12.4 · CUBO EM TORNO DE UM DIÂMETRO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 4. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 4.
 
 ## Enunciado
 

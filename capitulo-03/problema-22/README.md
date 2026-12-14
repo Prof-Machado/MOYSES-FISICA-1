@@ -1,6 +1,6 @@
 # **PROBLEMA 3.22 · RODAS LIGADAS POR CORREIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 22. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 22.
 
 ## Enunciado
 

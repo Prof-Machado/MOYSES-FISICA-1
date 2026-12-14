@@ -1,6 +1,6 @@
 # **PROBLEMA 13.1 · O CAÇADOR E O MACACO, VISTO PELO MACACO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 1. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 1.
 
 ## Enunciado
 

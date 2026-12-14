@@ -1,6 +1,6 @@
 # **PROBLEMA 10.2 · ÓRBITA RASANTE E DENSIDADE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 10, Problema 2.
 
 ## Enunciado
 

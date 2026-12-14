@@ -1,6 +1,6 @@
 # **PROBLEMA 5.12 · BLOCOS EM DOIS PLANOS INCLINADOS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 12.
 
 ## Enunciado
 

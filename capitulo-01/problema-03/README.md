@@ -1,6 +1,6 @@
 # **PROBLEMA 1.3 · DÍVIDA EXTERNA EM NOTAS DE R$ 1,00**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 3. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 3.
 
 ## Enunciado
 

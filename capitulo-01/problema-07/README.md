@@ -1,6 +1,6 @@
 # **PROBLEMA 1.7 · LUZ DO SOL ATÉ A TERRA E PLUTÃO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 7. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 7.
 
 ## Enunciado
 

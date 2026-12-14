@@ -1,6 +1,6 @@
 # **PROBLEMA 1.6 · OXIGÊNIO NO ELEVADOR PRESO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 6.
 
 ## Enunciado
 

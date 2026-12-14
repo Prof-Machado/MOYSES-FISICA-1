@@ -1,6 +1,6 @@
 # **PROBLEMA 3.11 · O RESULTADO DE GALILEU**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 11. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 11.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 3.27 · ATRAVESSANDO O RIO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 27. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 27.
 
 ## Enunciado
 

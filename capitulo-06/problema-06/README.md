@@ -1,6 +1,6 @@
 # **PROBLEMA 6.6 · O PÃO NA BALANÇA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 6.
 
 ## Enunciado
 

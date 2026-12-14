@@ -1,6 +1,6 @@
 # **PROBLEMA 9.20 · O MODELO DE NEWTON PARA A RESISTÊNCIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 20. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 9, Problema 20.
 
 ## Enunciado
 

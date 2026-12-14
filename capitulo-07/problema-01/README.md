@@ -1,6 +1,6 @@
 # **PROBLEMA 7.1 · TRABALHO PARA ARRASTAR O BLOCO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 1. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 7, Problema 1.
 
 ## Enunciado
 

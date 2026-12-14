@@ -1,6 +1,6 @@
 # **PROBLEMA 1.13 · URÂNIO-238 DESDE A ORIGEM DO UNIVERSO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 13. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 13.
 
 ## Enunciado
 

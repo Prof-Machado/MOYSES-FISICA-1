@@ -1,6 +1,6 @@
 # **PROBLEMA 4.10 · ESCORREGADEIRA E PISCINA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 10.
 
 ## Enunciado
 

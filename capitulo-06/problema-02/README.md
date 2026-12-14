@@ -1,6 +1,6 @@
 # **PROBLEMA 6.2 · O SUPORTE RETIRADO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 2.
 
 ## Enunciado
 

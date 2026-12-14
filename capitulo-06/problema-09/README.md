@@ -1,6 +1,6 @@
 # **PROBLEMA 6.9 · DUAS LÂMINAS E UMA MOLA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 9. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 6, Problema 9.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 13.4 · BALANÇA NO ELEVADOR**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 4. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 13, Problema 4.
 
 ## Enunciado
 

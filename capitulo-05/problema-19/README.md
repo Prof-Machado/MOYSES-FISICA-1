@@ -1,6 +1,6 @@
 # **PROBLEMA 5.19 · BOLINHA PRESA A DOIS FIOS**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 19. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 19.
 
 ## Enunciado
 

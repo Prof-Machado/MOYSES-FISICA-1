@@ -1,6 +1,6 @@
 # **PROBLEMA 4.12 · DISCO PUXADO POR UM PESO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 12.
 
 ## Enunciado
 

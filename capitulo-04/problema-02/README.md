@@ -1,6 +1,6 @@
 # **PROBLEMA 4.2 · O ACROBATA NA CORDA BAMBA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 2. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 2.
 
 ## Enunciado
 

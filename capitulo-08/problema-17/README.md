@@ -1,6 +1,6 @@
 # **PROBLEMA 8.17 · A SERPENTE ENCANTADA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 8, Problema 17.
 
 ## Enunciado
 

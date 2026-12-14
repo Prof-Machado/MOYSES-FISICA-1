@@ -1,6 +1,6 @@
 # **PROBLEMA 5.13 · BLOCO NA PRANCHA INCLINADA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 13. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 5, Problema 13.
 
 ## Enunciado
 

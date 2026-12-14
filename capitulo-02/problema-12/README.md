@@ -1,6 +1,6 @@
 # **PROBLEMA 2.12 · MEDINDO G COM DOIS INSTANTES**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 12. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 12.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 4.6 · BALA QUE PENETRA NA ÁRVORE**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 6. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 4, Problema 6.
 
 ## Enunciado
 

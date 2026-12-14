@@ -1,6 +1,6 @@
 # **PROBLEMA 12.10 · PLANO INCLINADO COM POLIA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 10. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 12, Problema 10.
 
 ## Enunciado
 

@@ -1,6 +1,6 @@
 # **PROBLEMA 11.15 · IMPULSO NUMA ARMAÇÃO QUADRADA**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 15. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 11, Problema 15.
 
 ## Enunciado
 

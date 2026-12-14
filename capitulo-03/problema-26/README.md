@@ -1,6 +1,6 @@
 # **PROBLEMA 3.26 · O BOMBARDEIRO E O CARRO**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 26. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 3, Problema 26.
 
 ## Enunciado
 

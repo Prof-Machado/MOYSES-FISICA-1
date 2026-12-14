@@ -1,6 +1,6 @@
 # **PROBLEMA 2.17 · GRÁFICO V × T DA FIG. 2.19**
 
-> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 17. Enunciado em paráfrase fiel.
+> Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 2, Problema 17.
 
 ## Enunciado
 
