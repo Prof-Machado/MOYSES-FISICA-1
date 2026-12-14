@@ -170,6 +170,14 @@ python solucao.py
 | <a href="capitulo-12/problema-17/"><img src="capitulo-12/problema-17/resultado.png" width="200"><br><b>12.17</b> A bola de boliche</a> | <a href="capitulo-12/problema-18/"><img src="capitulo-12/problema-18/resultado.png" width="200"><br><b>12.18</b> A precessão do giroscópio</a> | <a href="capitulo-12/problema-19/"><img src="capitulo-12/problema-19/resultado.png" width="200"><br><b>12.19</b> O pião cônico</a> | <a href="capitulo-12/problema-20/"><img src="capitulo-12/problema-20/resultado.png" width="200"><br><b>12.20</b> O tambor e o degrau</a> |
 | <a href="capitulo-12/problema-21/"><img src="capitulo-12/problema-21/resultado.png" width="200"><br><b>12.21</b> A escada na parede lisa</a> | <a href="capitulo-12/problema-22/"><img src="capitulo-12/problema-22/resultado.png" width="200"><br><b>12.22</b> Até onde sobe o homem na escada</a> | <a href="capitulo-12/problema-23/"><img src="capitulo-12/problema-23/resultado.png" width="200"><br><b>12.23</b> A pilha de blocos</a> |  |
 
+### [CAPÍTULO 13 · FORÇAS DE INÉRCIA](capitulo-13/)
+
+| | | | |
+|:-:|:-:|:-:|:-:|
+| <a href="capitulo-13/problema-01/"><img src="capitulo-13/problema-01/resultado.png" width="200"><br><b>13.1</b> O caçador e o macaco, visto pelo macaco</a> | <a href="capitulo-13/problema-02/"><img src="capitulo-13/problema-02/resultado.png" width="200"><br><b>13.2</b> Bloco e mola no carrinho acelerado</a> | <a href="capitulo-13/problema-03/"><img src="capitulo-13/problema-03/resultado.png" width="200"><br><b>13.3</b> A bola no caminhão</a> | <a href="capitulo-13/problema-04/"><img src="capitulo-13/problema-04/resultado.png" width="200"><br><b>13.4</b> Balança no elevador</a> |
+| <a href="capitulo-13/problema-05/"><img src="capitulo-13/problema-05/resultado.png" width="200"><br><b>13.5</b> O caixote na carroceria</a> | <a href="capitulo-13/problema-06/"><img src="capitulo-13/problema-06/resultado.png" width="200"><br><b>13.6</b> O bloco na cunha acelerada</a> | <a href="capitulo-13/problema-07/"><img src="capitulo-13/problema-07/resultado.png" width="200"><br><b>13.7</b> A superfície da água no balde girante</a> | <a href="capitulo-13/problema-08/"><img src="capitulo-13/problema-08/resultado.png" width="200"><br><b>13.8</b> O desvio do fio de prumo</a> |
+| <a href="capitulo-13/problema-09/"><img src="capitulo-13/problema-09/resultado.png" width="200"><br><b>13.9</b> Coriolis numa massa de ar</a> | <a href="capitulo-13/problema-10/"><img src="capitulo-13/problema-10/resultado.png" width="200"><br><b>13.10</b> Deflexão gravitacional da luz</a> | <a href="capitulo-13/problema-11/"><img src="capitulo-13/problema-11/resultado.png" width="200"><br><b>13.11</b> Princípio de mach: estimativa de γ</a> |  |
+
 <!-- REPOS -->
 ---
 
