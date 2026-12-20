@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 1 · Problema 1.16}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Em seu tratado conhecido como "O Contador de Areia", Arquimedes desenvolveu uma notação própria para representar números extremamente grandes e, com ela, estimou quantos grãos de areia caberiam dentro do "Universo" tal como concebido em sua época — uma esfera cujo raio era a distância da Terra ao Sol. Em notação moderna, o valor por ele obtido seria inferior a $10^{51}$. Verifique se essa estimativa de Arquimedes está correta.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Volume do "Universo" de Arquimedes.} Toma-se o raio dessa esfera como $R = 1\ \text{UA} = \SI{1.5e11}{m}$, de modo que
+  \[
+  V = \frac{4}{3}\pi R^3 = \frac{4}{3}\pi\,(\SI{1.5e11}{m})^3 \approx \SI{1.4e34}{m^3}.
+  \]
+
+  \item \textbf{Modelo do grão de areia.} Cada grão é aproximado por um cubo de aresta $d$, com volume $d^3$; o número de grãos que caberia no volume $V$, sem espaços vazios entre eles, é
+  \[
+  N = \frac{V}{d^3}.
+  \]
+
+  \item \textbf{Cálculo para três tamanhos de grão.}
+  \begin{center}
+  \begin{tabular}{lcc}
+  \hline
+  Diâmetro do grão $d$ & $N = V/d^3$ & $N < 10^{51}$? \\
+  \hline
+  $\SI{1}{mm}$ & $\approx \num{1.4e43}$ & sim \\
+  $\SI{0.1}{mm}$ & $\approx \num{1.4e46}$ & sim \\
+  $\SI{0.01}{mm}$ (pó finíssimo) & $\approx \num{1.4e49}$ & sim \\
+  \hline
+  \end{tabular}
+  \end{center}
+
+  \item \textbf{Conclusão.} Mesmo adotando grãos extremamente finos, da ordem de $\SI{10}{\micro\meter}$ de aresta, o número de grãos necessários permanece abaixo de $10^{51}$ nos três casos considerados. Logo, a cota superior estabelecida por Arquimedes está correta e, de fato, bastante folgada frente às estimativas aqui obtidas.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{N < 10^{51}\ \text{para os três tamanhos de grão considerados (}d = 1,\ 0{,}1\text{ e }0{,}01\ \text{mm)}}
+\]
+
+\end{document}
