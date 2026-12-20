@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 2 · Problema 2.12}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Existe um método experimental para determinar a aceleração da gravidade sem conhecer a velocidade de lançamento: lança-se uma pequena esfera verticalmente para cima dentro de um tubo em vácuo, e cronometram-se com precisão os dois instantes, $t_1$ e $t_2$, em que ela cruza (subindo e depois descendo) uma altura fixa e conhecida $z$, medidos a partir do instante do lançamento. Demonstre que, nessas condições, $g = \dfrac{2z}{t_1\,t_2}$.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Equação horária da altura.} Em queda livre, partindo da origem com velocidade inicial $v_0$ para cima,
+  \[
+  z(t) = v_0\,t - \frac12\,g\,t^2.
+  \]
+  Os instantes em que a esfera cruza a altura fixa $z$ são as soluções de $z(t)=z$, ou seja, as raízes da equação do segundo grau em $t$:
+  \[
+  \frac12\,g\,t^2 - v_0\,t + z = 0.
+  \]
+
+  \item \textbf{Identificação das raízes.} Essa equação quadrática tem exatamente duas raízes reais e positivas, $t_1$ (passagem subindo) e $t_2$ (passagem descendo), desde que $z$ seja menor que a altura máxima atingida.
+
+  \item \textbf{Produto das raízes.} Para uma equação do tipo $A\,t^2+B\,t+C=0$, o produto das raízes vale $C/A$. Aqui, $A=g/2$, $B=-v_0$ e $C=z$, logo:
+  \[
+  t_1\,t_2 = \frac{z}{g/2} = \frac{2z}{g}.
+  \]
+
+  \item \textbf{Isolando $g$.} Note que o resultado não depende de $v_0$ — exatamente a vantagem do método, pois dispensa conhecer a velocidade de lançamento:
+  \[
+  g = \frac{2z}{t_1\,t_2}.
+  \]
+
+  \item \textbf{Verificação numérica.} Para $g=9{,}8\ \text{m/s}^2$, $v_0=12$ m/s e $z=5$ m, resolvendo a equação quadrática obtém-se $t_1\approx 0{,}5324$ s e $t_2\approx 1{,}9166$ s, e de fato
+  \[
+  \frac{2(5)}{(0{,}5324)(1{,}9166)} \approx 9{,}80\ \text{m/s}^2 = g.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{g = \frac{2z}{t_1\,t_2}}
+\]
+
+\end{document}

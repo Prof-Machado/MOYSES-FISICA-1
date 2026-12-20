@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 2 · Problema 2.8}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Em um cruzamento com $15$ m de largura, o farol amarelo permanece aceso por $3$ s. Um carro, cuja aceleração máxima é $3\ \text{m/s}^2$ e que pode ser freado a $5\ \text{m/s}^2$, está a $30$ m do início do cruzamento no instante em que o sinal fica amarelo (despreze o tempo de reação). \textbf{(a)} Qual a menor velocidade que o carro deve ter nesse instante para conseguir atravessar completamente o cruzamento, acelerando ao máximo, antes que o sinal feche? \textbf{(b)} Qual a maior velocidade que ainda permite ao carro parar com segurança antes de entrar no cruzamento, freando ao máximo?
+
+\section*{Solução}
+\begin{enumerate}
+  \item[\textbf{(a)}] \textbf{Atravessar ainda no amarelo.} O carro precisa percorrer a soma da distância até o cruzamento e a largura dele, $30+15=45$ m, em no máximo $3$ s, acelerando ao máximo ($a=3\ \text{m/s}^2$) a partir da velocidade inicial $v_0$ que buscamos:
+  \[
+  45 = v_0\,(3) + \frac12(3)(3)^2.
+  \]
+  Isolando $v_0$:
+  \[
+  v_0 = \frac{45 - \frac12(3)(9)}{3} = \frac{45-13{,}5}{3} = \SI{10.5}{m/s} \approx \SI{37.8}{km/h}.
+  \]
+  Essa é a velocidade mínima exigida: com ela (ou mais, acelerando), o carro consegue sair do cruzamento antes do sinal fechar.
+
+  \item[\textbf{(b)}] \textbf{Parar antes do cruzamento.} Freando com desaceleração $a=5\ \text{m/s}^2$ a partir de uma velocidade $v_0$, a distância de frenagem até parar é $v_0^2/(2a)$, que não pode exceder os $30$ m disponíveis até o início do cruzamento:
+  \[
+  v_0^2 = 2(5)(30) = 300 \quad\Longrightarrow\quad v_0 = \sqrt{300} \approx \SI{17.3}{m/s} \approx \SI{62.4}{km/h}.
+  \]
+  Essa é a velocidade máxima que ainda permite parar com segurança.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v_{\text{mín}} \approx \SI{10.5}{m/s} = \SI{37.8}{km/h}, \qquad v_{\text{máx}} \approx \SI{17.3}{m/s} = \SI{62.4}{km/h}}
+\]
+
+\end{document}

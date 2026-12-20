@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 2 · Problema 2.3}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um motorista viaja $10$ km a $40$ km/h, em seguida mais $10$ km a $80$ km/h e, por fim, outros $10$ km a $30$ km/h. Calcule a velocidade média de todo o percurso e compare-a com a simples média aritmética das três velocidades usadas.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Definição de velocidade média.} Para um percurso dividido em trechos, a velocidade média não é a média aritmética das velocidades parciais, e sim a razão entre a distância total e o tempo total gasto:
+  \[
+  \bar v = \frac{\sum_i d_i}{\sum_i t_i}, \qquad t_i = \frac{d_i}{v_i}.
+  \]
+
+  \item \textbf{Tempo de cada trecho.} Com $d_1=d_2=d_3=10$ km e $v_1=40$, $v_2=80$, $v_3=30$ km/h:
+  \[
+  t_1 = \frac{10}{40} = 0{,}250\ \text{h}, \quad
+  t_2 = \frac{10}{80} = 0{,}125\ \text{h}, \quad
+  t_3 = \frac{10}{30} \approx 0{,}333\ \text{h}.
+  \]
+
+  \item \textbf{Tempo total e velocidade média.}
+  \[
+  t_{\text{total}} = t_1+t_2+t_3 \approx \SI{0.708}{h}.
+  \]
+  \[
+  \bar v = \frac{30\ \text{km}}{0{,}708\ \text{h}} \approx \SI{42.4}{km/h}.
+  \]
+
+  \item \textbf{Comparação com a média aritmética.}
+  \[
+  \langle v \rangle = \frac{40+80+30}{3} = 50\ \text{km/h}.
+  \]
+  A velocidade média real ($42{,}4$ km/h) é menor que a média aritmética ($50$ km/h), pois os trechos percorridos mais lentamente consomem mais tempo e, por isso, têm peso maior no cálculo da velocidade média.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\bar v \approx \SI{42.4}{km/h} \quad < \quad \langle v \rangle = \SI{50}{km/h}}
+\]
+
+\end{document}

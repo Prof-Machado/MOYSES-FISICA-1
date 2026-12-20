@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 2 · Problema 2.18}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Considere uma função definida por uma integral com limite inferior fixo $a$ e limite superior variável $x$,
+\[
+F(x) = \int_a^x f(x')\,dx'.
+\]
+Demonstre que $dF/dx = f(x)$, mostrando assim que a integração é a operação inversa da derivação. Sugestão: explore a interpretação geométrica da integral como área sob a curva.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Interpretação geométrica de $F(x)$.} Pela definição de integral definida, $F(x)$ representa a área sob o gráfico de $f$ entre os pontos $a$ e $x$.
+
+  \item \textbf{Variação de $F$ ao incrementar $x$.} Se $x$ aumenta de um pequeno valor $\Delta x$, a nova área $F(x+\Delta x)$ difere de $F(x)$ apenas pela faixa estreita de largura $\Delta x$ compreendida entre $x$ e $x+\Delta x$:
+  \[
+  F(x+\Delta x) - F(x) = \int_x^{x+\Delta x} f(x')\,dx'.
+  \]
+
+  \item \textbf{Aproximação da faixa estreita.} Para $\Delta x$ pequeno, essa faixa é aproximadamente um retângulo de largura $\Delta x$ e altura $f(x)$ (o valor de $f$ no início do intervalo), já que $f$ varia pouco ao longo de um intervalo estreito:
+  \[
+  F(x+\Delta x) - F(x) \approx f(x)\,\Delta x,
+  \]
+  com um erro de ordem $(\Delta x)^2$, proveniente da diferença entre a área exata e a do retângulo (o "triangulozinho" no topo da faixa).
+
+  \item \textbf{Passagem ao limite.} Dividindo por $\Delta x$ e tomando o limite $\Delta x \to 0$, o termo de erro, sendo de ordem $\Delta x$, desaparece:
+  \[
+  \frac{dF}{dx} = \lim_{\Delta x \to 0} \frac{F(x+\Delta x)-F(x)}{\Delta x} = f(x).
+  \]
+  Isso comprova que $F$ é uma primitiva de $f$, ou seja, a integração desfaz a derivação.
+
+  \item \textbf{Verificação numérica.} Tomando como exemplo $f(u) = 1+0{,}5u+0{,}3\sin(2u)$ e o ponto $x=2{,}5$ (onde $f(x)\approx1{,}96232$), calculando numericamente o quociente $[F(x+h)-F(x)]/h$ para valores decrescentes de $h$:
+  \[
+  \begin{array}{ll}
+  h=0{,}1: & [F(x+h)-F(x)]/h \approx 1{,}99772;\\
+  h=0{,}01: & [F(x+h)-F(x)]/h \approx 1{,}96569;\\
+  h=0{,}001: & [F(x+h)-F(x)]/h \approx 1{,}96266.
+  \end{array}
+  \]
+  O quociente converge para $f(x)\approx1{,}96232$ à medida que $h\to0$, confirmando a demonstração analítica.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\frac{dF}{dx} = f(x)}
+\]
+
+\end{document}
