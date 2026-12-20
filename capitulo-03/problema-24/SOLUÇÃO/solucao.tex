@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 3 · Problema 3.24}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um carro de corrida percorre, em sentido anti-horário, uma pista circular de $1$ km de diâmetro. No instante $t=0$, o carro cruza a extremidade sul da pista a $60$ km/h, e a partir daí o piloto acelera de modo uniforme ao longo da pista, atingindo $240$ km/h decorridos $10$ s. Determine: \textbf{(a)} a distância percorrida pelo carro entre $t=0$ e $t=1$ s; \textbf{(b)} o vetor aceleração média do carro entre $t=0$ e $t=10$ s.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Dados convertidos.} $v_0 = 60$ km/h $\approx16{,}67$ m/s, $v_1=240$ km/h $\approx66{,}67$ m/s, raio da pista $R=500$ m. A aceleração tangencial (constante, pois a velocidade escalar aumenta uniformemente) é
+  \[
+  a_t = \frac{v_1-v_0}{10} = \SI{5}{m/s^2}.
+  \]
+
+  \item[\textbf{(a)}] \textbf{Distância percorrida em 1 s.} Como o movimento ao longo da pista é uniformemente acelerado,
+  \[
+  s(1) = v_0(1) + \frac12 a_t(1)^2 = 16{,}67 + 2{,}5 \approx \SI{19.2}{m}.
+  \]
+
+  \item \textbf{Distância total em 10 s e ângulo percorrido.} Pela mesma fórmula,
+  \[
+  s(10) = v_0(10) + \frac12 a_t(10)^2 = 166{,}7 + 250 = \SI{416.7}{m},
+  \]
+  o que corresponde a um ângulo percorrido ao longo da pista circular de
+  \[
+  \varphi = \frac{s(10)}{R} = \frac{416{,}7}{500} \approx 0{,}833\ \text{rad} \approx 47{,}7^\circ.
+  \]
+
+  \item[\textbf{(b)}] \textbf{Vetores velocidade inicial e final.} Tomando $x$ para leste e $y$ para norte, e lembrando que, na extremidade sul da pista, um carro percorrendo-a no sentido anti-horário se move inicialmente para leste,
+  \[
+  \vec v_0 = (16{,}67,\ 0)\ \text{m/s}.
+  \]
+  Após percorrer o ângulo $\varphi$ ao longo da pista (sentido anti-horário a partir do sul), a direção da velocidade gira do mesmo ângulo $\varphi$ em relação ao leste:
+  \[
+  \vec v_1 = v_1(\cos\varphi,\ \sin\varphi) \approx (44{,}8,\ 49{,}4)\ \text{m/s}.
+  \]
+
+  \item \textbf{Aceleração vetorial média.} Por definição,
+  \[
+  \bar{\vec a} = \frac{\vec v_1-\vec v_0}{10} \approx \frac{(44{,}8-16{,}7,\ 49{,}4-0)}{10} \approx (2{,}82,\ 4{,}94)\ \text{m/s}^2,
+  \]
+  com módulo e direção
+  \[
+  |\bar{\vec a}| \approx \SI{5.68}{m/s^2}, \qquad \text{a } 60{,}3^\circ\ \text{ao norte do leste}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{s(1) \approx \SI{19.2}{m}, \qquad \bar{\vec a} \approx (2{,}82;\ 4{,}94)\ \mathrm{m/s^2}, \quad |\bar{\vec a}| \approx \SI{5.68}{m/s^2}\ (60{,}3^\circ\ \text{ao N do L})}
+\]
+
+\end{document}

@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 3 · Problema 3.2}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Partindo de Brasília, um avião voa rumo norte até Belém, cobrindo $1630$ km em $2$ h $10$ min. Em seguida, segue para oeste até Manaus, a $1290$ km de Belém, gastando mais $1$ h $50$ min de voo. Pede-se: \textbf{(a)} o vetor deslocamento total, de Brasília até Manaus; \textbf{(b)} o vetor velocidade média no trecho Brasília–Belém; \textbf{(c)} o vetor velocidade média considerando a viagem completa, de Brasília até Manaus.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Sistema de eixos.} Escolhendo $x$ apontando para leste e $y$ apontando para norte, o primeiro trecho (Brasília $\to$ Belém) é um deslocamento puramente ao norte, e o segundo (Belém $\to$ Manaus) puramente a oeste:
+  \[
+  \vec d_1 = (0,\ 1630)\ \text{km}, \qquad \vec d_2 = (-1290,\ 0)\ \text{km}.
+  \]
+
+  \item[\textbf{(a)}] \textbf{Deslocamento total.} Somando os dois trechos,
+  \[
+  \vec d = \vec d_1 + \vec d_2 = (-1290,\ 1630)\ \text{km},
+  \]
+  cujo módulo e direção são
+  \[
+  |\vec d| = \sqrt{1290^2 + 1630^2} \approx \SI{2079}{km},
+  \qquad
+  \alpha = \arctan\frac{1290}{1630} \approx 38{,}4^\circ\ \text{a oeste do norte}.
+  \]
+
+  \item[\textbf{(b)}] \textbf{Velocidade média Brasília–Belém.} O tempo desse trecho é $2$ h $10$ min $= 2{,}167$ h, e o deslocamento é puramente ao norte:
+  \[
+  \vec v_{BB} = \frac{\vec d_1}{2{,}167\ \text{h}} = \frac{1630}{2{,}167}\,\hat y \approx \SI{752}{km/h}\ \text{para o norte}.
+  \]
+
+  \item[\textbf{(c)}] \textbf{Velocidade média Brasília–Manaus.} O tempo total da viagem é $2$ h $10$ min $+ 1$ h $50$ min $= 4$ h, logo
+  \[
+  \vec v_{BM} = \frac{\vec d}{4\ \text{h}} = \left(\frac{-1290}{4},\ \frac{1630}{4}\right) = (-322{,}5,\ 407{,}5)\ \text{km/h},
+  \]
+  com módulo
+  \[
+  |\vec v_{BM}| = \frac{|\vec d|}{4} \approx \SI{520}{km/h},\quad\text{na mesma direção do deslocamento, } 38{,}4^\circ\ \text{a oeste do norte}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{|\vec d| \approx \SI{2079}{km}\ (38{,}4^\circ\ \text{a O do N}), \quad \vec v_{BB} \approx \SI{752}{km/h}\ \text{(N)}, \quad \vec v_{BM} \approx \SI{520}{km/h}\ (38{,}4^\circ\ \text{a O do N})}
+\]
+
+\end{document}

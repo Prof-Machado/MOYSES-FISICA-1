@@ -1,0 +1,48 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 3 · Problema 3.22}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Duas rodas, uma de raio $30$ cm e outra de raio $20$ cm, são conectadas por uma correia inextensível e sem folga, de modo que não ocorre deslizamento entre a correia e nenhuma das rodas. A roda maior parte do repouso com aceleração angular constante e, após $1$ minuto, atinge sua velocidade angular de regime, tendo efetuado, nesse intervalo, um total de $540$ rotações. Determine a velocidade angular de regime da roda menor e a velocidade linear da correia nesse regime.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Relação entre ângulo percorrido e velocidade final, em aceleração uniforme a partir do repouso.} Para um movimento de rotação uniformemente acelerado a partir do repouso, o ângulo total percorrido $\theta$ num intervalo de tempo $t$ relaciona-se com a velocidade angular final $\omega_1$ por
+  \[
+  \theta = \frac12\,\omega_1\,t.
+  \]
+
+  \item \textbf{Velocidade angular de regime da roda maior.} Com $\theta = 540$ rotações $=540\times2\pi$ rad e $t=60$ s,
+  \[
+  \omega_1 = \frac{2\theta}{t} = \frac{2(540)(2\pi)}{60} \approx \SI{113.1}{rad/s}\ (\approx 1080\ \text{rpm}).
+  \]
+
+  \item \textbf{Velocidade linear da correia.} Como a correia não desliza sobre a roda maior (de raio $R_1=0{,}30$ m), sua velocidade linear é igual à velocidade tangencial dos pontos da borda dessa roda:
+  \[
+  v = \omega_1\,R_1 = 113{,}1\times0{,}30 \approx \SI{33.9}{m/s}.
+  \]
+
+  \item \textbf{Velocidade angular da roda menor.} Pela mesma condição de não deslizamento, a correia também se move com a velocidade tangencial da roda menor (de raio $R_2=0{,}20$ m), de modo que
+  \[
+  \omega_2 = \frac{v}{R_2} = \frac{33{,}9}{0{,}20} \approx \SI{170}{rad/s}\ (\approx 1620\ \text{rpm}).
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v \approx \SI{33.9}{m/s}, \qquad \omega_2 \approx \SI{170}{rad/s}\ (1620\ \mathrm{rpm})}
+\]
+
+\end{document}
