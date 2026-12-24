@@ -1,0 +1,52 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 10 · Problema 10.1}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+A missão Apolo 8, em 1968, entrou numa órbita lunar circular com altitude de $113$ km sobre a superfície da Lua, completando cada volta em $1$ h $59$ min. Com o raio lunar de $1738$ km, determine a massa do nosso satélite natural.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Raio da órbita.} O satélite voa a $113$ km acima da superfície lunar, logo o raio orbital medido a partir do centro da Lua é
+  \[
+  r = R_L + h = 1738 + 113 = 1851\ \text{km} = 1{,}851\times10^{6}\ \text{m}.
+  \]
+
+  \item \textbf{Período em segundos.}
+  \[
+  T = 1\,\text{h}\,59\,\text{min} = 119\ \text{min} = 119\times60 = 7140\ \text{s}.
+  \]
+
+  \item \textbf{3ª lei de Kepler.} Para uma órbita circular de raio $r$ em torno de um corpo de massa $M_L$, a gravitação fornece a força centrípeta:
+  \[
+  \frac{GM_Lm}{r^2} = m\frac{4\pi^2r}{T^2} \quad\Longrightarrow\quad M_L = \frac{4\pi^2r^3}{GT^2}.
+  \]
+
+  \item \textbf{Substituição numérica.} Com $G = 6{,}67\times10^{-11}\ \text{N·m}^2/\text{kg}^2$:
+  \[
+  M_L = \frac{4\pi^2\,(1{,}851\times10^{6})^3}{6{,}67\times10^{-11}\times(7140)^2}.
+  \]
+  Calculando o numerador, $4\pi^2r^3 \approx 2{,}500\times10^{20}$, e o denominador, $GT^2 \approx 3{,}400\times10^{-3}$, obtém-se
+  \[
+  M_L \approx 7{,}35\times10^{22}\ \text{kg}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{M_L \approx 7{,}35\times10^{22}\ \text{kg}}
+\]
+
+\end{document}
