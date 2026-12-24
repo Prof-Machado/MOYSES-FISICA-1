@@ -27,7 +27,10 @@ MOYSES-FISICA-1/
     └── problema-NN/          ← Um problema por pasta
         ├── README.md         ← Enunciado, hipóteses, solução passo a passo e resultado
         ├── solucao.py        ← Código que faz as contas e gera a imagem
-        └── resultado.png     ← Gráfico, tabela ou equação final
+        ├── resultado.png     ← Gráfico, tabela ou equação final
+        └── SOLUÇÃO/          ← Dossiê da solução em LaTeX
+            ├── solucao.tex
+            └── solucao.pdf
 ```
 
 ## Como rodar
