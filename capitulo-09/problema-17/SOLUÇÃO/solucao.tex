@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 9 · Problema 9.17}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Considere a reação nuclear $d+d\to p+t$, cujo fator $Q$ (Seç. 9.7) vale $4$ MeV. Um feixe de dêuterons com energia cinética de $3$ MeV incide sobre um alvo de dêuterons em repouso. Adote $m_p=1$ u.m.a., $m_d=2$ u.m.a. e $m_t=3$ u.m.a. (a) Determine, em MeV, a energia cinética dos prótons produzidos que emergem a $45^\circ$ da direção de incidência. (b) Determine a energia cinética dos trítons associados a esses prótons. (c) Em que direção, relativa à de incidência, emergem esses trítons?
+
+\section*{Solução}
+Usa-se $p^2=2mE$ (massas em u.m.a., energias em MeV, momentos nas unidades correspondentes).
+
+\begin{enumerate}
+  \item \textbf{Conservação de energia.} A energia cinética total disponível após a reação é a soma da energia incidente com o $Q$ liberado:
+  \[
+  E_p+E_t = E_d+Q = 3+4 = 7\ \text{MeV}.
+  \]
+
+  \item \textbf{Conservação do momento.} Com o eixo $x$ ao longo do feixe incidente e o próton emergindo a $45^\circ$, a conservação vetorial do momento dá $\mathbf p_t = \mathbf p_d-\mathbf p_p$, cujo módulo ao quadrado é
+  \[
+  p_t^2 = p_d^2+p_p^2-2\,p_d\,p_p\cos45^\circ.
+  \]
+  Substituindo $p_d^2=2m_dE_d=12$, $p_p^2=2m_pE_p=2E_p$ e $p_t^2=2m_tE_t=6E_t$:
+  \[
+  6E_t = 12+2E_p-2\sqrt{12}\sqrt{2E_p}\,\frac{\sqrt2}{2} = 12+2E_p-4\sqrt3\sqrt{E_p}.
+  \]
+
+  \item \textbf{Eliminando $E_t$.} Usando $E_t=7-E_p$ (do item 1):
+  \[
+  6(7-E_p) = 12+2E_p-4\sqrt3\sqrt{E_p} \ \Longrightarrow\ 42-6E_p = 12+2E_p-4\sqrt3\sqrt{E_p},
+  \]
+  que se rearranja em
+  \[
+  8E_p - 4\sqrt3\,\sqrt{E_p} - 30 = 0.
+  \]
+  Fazendo $s=\sqrt{E_p}$, tem-se a quadrática $8s^2-4\sqrt3\,s-30=0$, cuja raiz positiva é
+  \[
+  s = \frac{4\sqrt3+\sqrt{48+960}}{16} \approx 2{,}417 \ \Longrightarrow\ E_p = s^2 \approx 5{,}84\ \text{MeV}.
+  \]
+
+  \item \textbf{(a) Energia dos prótons.}
+  \[
+  E_p \approx 5{,}84\ \text{MeV}.
+  \]
+
+  \item \textbf{(b) Energia dos trítons associados.}
+  \[
+  E_t = 7-E_p \approx 7-5{,}84 = 1{,}16\ \text{MeV}.
+  \]
+
+  \item \textbf{(c) Direção dos trítons.} Com $p_d=\sqrt{12}\approx3{,}46$ e $p_p=\sqrt{2E_p}\approx3{,}42$:
+  \[
+  \mathbf p_t = \big(p_d-p_p\cos45^\circ,\ -p_p\sin45^\circ\big) \approx (1{,}05,\ -2{,}42).
+  \]
+  O ângulo com a direção de incidência é
+  \[
+  \varphi = \arctan\!\left(\frac{-2{,}42}{1{,}05}\right) \approx -66{,}6^\circ,
+  \]
+  isto é, o tríton emerge a $66{,}6^\circ$ da direção de incidência, do lado oposto ao do próton.
+\end{enumerate}
+
+\textbf{Nota sobre a resposta de referência.} A solução costumeiramente citada para este problema no livro é $E_p\approx4{,}85$ MeV, $E_t\approx2{,}15$ MeV e $\varphi\approx-37{,}8^\circ$ (este último valor coincide, de forma suspeita, com o ângulo de recuo do Problema 9.16). Esses três números, no entanto, não satisfazem simultaneamente a conservação de energia ($E_p+E_t=7$ MeV) e de momento com os dados deste enunciado: substituindo-os nas equações acima, o momento transversal não fecha. Os valores obtidos nesta solução ($E_p\approx5{,}84$ MeV, $E_t\approx1{,}16$ MeV, $\varphi\approx-66{,}6^\circ$) foram verificados diretamente nas duas leis de conservação e são os consistentes com o enunciado.
+
+\section*{Resultado}
+\[
+\boxed{E_p \approx 5{,}84\ \text{MeV}, \qquad E_t \approx 1{,}16\ \text{MeV}, \qquad \varphi \approx -66{,}6^\circ}
+\]
+
+\end{document}

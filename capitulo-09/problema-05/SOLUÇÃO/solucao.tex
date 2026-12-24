@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 9 · Problema 9.5}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Com velocidade $v$, uma partícula de massa $m$ avança em direção a outras duas, idênticas entre si, de massa $m'$ cada, que estão alinhadas com a primeira, separadas uma da outra e inicialmente paradas. Toda colisão entre elas é elástica. (a) Mostre que, se $m\le m'$, ocorrem exatamente duas colisões, e obtenha as velocidades finais das três partículas. (b) Mostre que, se $m>m'$, ocorrem três colisões, e obtenha as velocidades finais. (c) No caso (a), confira que a velocidade final da primeira e da terceira partícula coincide com a que se obteria caso a partícula do meio simplesmente não existisse.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Primeira colisão.} A partícula $m$, com velocidade $v$, colide elasticamente com a primeira $m'$ parada. Pelas fórmulas usuais de colisão elástica unidimensional,
+  \[
+  v_1 = \frac{m-m'}{m+m'}v, \qquad u = \frac{2m}{m+m'}v,
+  \]
+  onde $v_1$ é a velocidade de $m$ logo após o choque e $u$ é a velocidade com que a primeira $m'$ sai lançada contra a segunda.
+
+  \item \textbf{Segunda colisão.} A primeira $m'$ (com velocidade $u$) colide elasticamente com a segunda $m'$, parada --- massas iguais trocam velocidades integralmente: a partícula do meio para completamente, e a última sai com velocidade $u$.
+
+  \item \textbf{(a) Caso $m\le m'$.} Aqui $v_1\le 0$: a primeira partícula ($m$) recua ou, no limite $m=m'$, para. Como ela não avança mais, não alcança a partícula do meio (que já está parada), e o processo termina em apenas duas colisões, com
+  \[
+  v_1 = \frac{m-m'}{m+m'}v,\qquad v_2 = 0,\qquad v_3 = \frac{2m}{m+m'}v.
+  \]
+
+  \item \textbf{(b) Caso $m>m'$.} Agora $v_1>0$: a primeira partícula continua avançando e alcança de novo a do meio (que está parada), produzindo uma terceira colisão, elástica, entre $m$ (com velocidade $v_1$) e $m'$ parada:
+  \[
+  v_1^{\text{(final)}} = \left(\frac{m-m'}{m+m'}\right)^2v,\qquad v_2^{\text{(final)}} = \frac{2m(m-m')}{(m+m')^2}v,\qquad v_3 = \frac{2m}{m+m'}v.
+  \]
+  Verifica-se que $v_1^{\text{(final)}} < v_2^{\text{(final)}} < v_3$ para $m>m'$, de modo que as partículas se afastam em ordem crescente de velocidade e não há mais colisões.
+
+  \item \textbf{(c) Equivalência com a ausência da partícula do meio.} No caso (a), as expressões finais de $v_1$ e $v_3$, obtidas acima, são exatamente as mesmas que resultariam de um choque elástico direto entre $m$ e $m'$ (sem a partícula intermediária): a partícula do meio, nesse regime, apenas \emph{repassa} integralmente a velocidade que recebe, sem alterar o resultado final para as outras duas.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{
+\begin{array}{ll}
+m\le m': & v_1=\dfrac{m-m'}{m+m'}v,\ \ v_2=0,\ \ v_3=\dfrac{2m}{m+m'}v\quad(\text{2 colisões})\\[10pt]
+m>m': & v_1=\left(\dfrac{m-m'}{m+m'}\right)^2v,\ \ v_2=\dfrac{2m(m-m')}{(m+m')^2}v,\ \ v_3=\dfrac{2m}{m+m'}v\quad(\text{3 colisões})
+\end{array}}
+\]
+
+\end{document}

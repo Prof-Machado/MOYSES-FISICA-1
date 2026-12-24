@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 9 · Problema 9.15}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Em 1932, James Chadwick identificou o nêutron a partir da seguinte observação experimental: bombardeado por partículas alfa, o berílio emitia partículas neutras de massa e velocidade então desconhecidas. Ao colidirem elasticamente com prótons em repouso, essas partículas neutras faziam os prótons recuarem com velocidade máxima de $3{,}3\times10^7$ m/s; já ao colidirem com núcleos de nitrogênio em repouso (massa aproximadamente $14$ vezes a do próton), a velocidade máxima de recuo observada era de $4{,}7\times10^6$ m/s, com incerteza de $\pm10\%$. A partir desses dois dados, o que se pode concluir sobre (a) a razão entre a massa da partícula neutra e a massa do próton; (b) a velocidade dessas partículas neutras?
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Recuo máximo num choque elástico.} Numa colisão elástica frontal (a que produz o recuo máximo) de uma partícula de massa $m$ e velocidade $v$ contra um alvo de massa $M$ em repouso, a velocidade de recuo do alvo é
+  \[
+  V_{\text{alvo}} = \frac{2m}{m+M}v.
+  \]
+  Aplicando essa fórmula tanto ao próton ($M=m_p$) quanto ao nitrogênio ($M=14m_p$), e dividindo uma expressão pela outra (a velocidade $v$ da partícula neutra se cancela), com $x\equiv m/m_p$:
+  \[
+  \frac{V_p}{V_N} = \frac{(2m)/(m+m_p)}{(2m)/(m+14m_p)} = \frac{m+14m_p}{m+m_p} = \frac{x+14}{x+1}.
+  \]
+
+  \item \textbf{(a) Razão de massas.} Com os valores centrais, $V_p/V_N = 3{,}3\times10^7/4{,}7\times10^6 \approx 7{,}02$. Isolando $x$:
+  \[
+  x(V_p/V_N - 1) = 14-V_p/V_N \ \Longrightarrow\ x = \frac{14-V_p/V_N}{V_p/V_N-1} \approx \frac{14-7{,}02}{7{,}02-1} \approx 1{,}16.
+  \]
+  Repetindo o cálculo para $V_N$ variando $\pm10\%$ (que é a incerteza citada), $x$ varia de cerca de $0{,}91$ a $1{,}42$. O resultado, dentro da incerteza experimental, é
+  \[
+  \frac{m}{m_p} \approx 1{,}2\ \pm\ 0{,}3.
+  \]
+
+  \item \textbf{(b) Velocidade da partícula neutra.} Da relação do recuo do próton, $V_p = \dfrac{2m}{m+m_p}v = \dfrac{2x}{x+1}v$, isola-se
+  \[
+  v = V_p\,\frac{x+1}{2x}.
+  \]
+  Com o valor central $x\approx1{,}16$:
+  \[
+  v \approx 3{,}3\times10^7\times\frac{1{,}16+1}{2\times1{,}16} \approx 3{,}1\times10^7\ \text{m/s},
+  \]
+  variando entre cerca de $2{,}8\times10^7$ e $3{,}5\times10^7$ m/s conforme a incerteza em $V_N$.
+\end{enumerate}
+
+\textbf{Conclusão física.} A massa da partícula neutra é próxima à do próton (razão da ordem de $1$), e sua velocidade é da ordem de $3\times10^7$ m/s --- compatível com a identificação dessas partículas como \textbf{nêutrons}.
+
+\section*{Resultado}
+\[
+\boxed{\dfrac{m}{m_p} \approx 1{,}2\ \pm\ 0{,}3 \qquad\qquad v \approx 3{,}1\times10^{7}\ \text{m/s}}
+\]
+
+\end{document}

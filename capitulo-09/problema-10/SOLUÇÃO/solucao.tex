@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 9 · Problema 9.10}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Atendendo a uma encomenda de creme de leite fresco na quantidade de $200$ g, um balconista coloca sobre uma balança de mola o recipiente ainda vazio, zera a leitura e começa a despejar o creme a partir de uma altura de $75$ cm acima do recipiente. Passados $2$ s, com o visor da balança indicando exatamente $200$ g, ele retira rapidamente o recipiente de cima dela. Qual é a quantidade de creme que o cliente efetivamente recebe?
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Velocidade de chegada do filete.} Caindo de $h=0{,}75$ m, o creme atinge o recipiente com velocidade
+  \[
+  v = \sqrt{2gh} = \sqrt{2\times9{,}8\times0{,}75} \approx 3{,}83\ \text{m/s}.
+  \]
+
+  \item \textbf{Leitura da balança durante o despejo.} Enquanto o creme cai, a balança não registra apenas o peso do creme já acumulado no recipiente, $mg$: ela também sente a força necessária para \emph{frear} o filete que chega continuamente com velocidade $v$. Se $\dot m$ é a vazão mássica (constante), essa força extra vale $\dot m\,v$ (variação de momento por unidade de tempo do filete que para). Assim, em massa equivalente,
+  \[
+  \text{leitura (em massa)} = m + \frac{\dot m\,v}{g}.
+  \]
+
+  \item \textbf{Relação entre $m$ e $\dot m$.} Contando o tempo $t=2$ s a partir do instante em que o creme começa a cair no recipiente, a massa já depositada é $m=\dot m\,t$. Substituindo na leitura, que o balconista vê marcar $200$ g em $t=2$ s:
+  \[
+  \dot m\,t + \frac{\dot m\,v}{g} = 200\ \text{g} \ \Longrightarrow\ \dot m\left(t+\frac{v}{g}\right) = 200\ \text{g}.
+  \]
+  Logo,
+  \[
+  \dot m = \frac{200}{2 + 3{,}83/9{,}8} \approx \frac{200}{2{,}39} \approx 83{,}6\ \text{g/s}.
+  \]
+
+  \item \textbf{Massa realmente depositada.} A quantidade de creme de fato dentro do recipiente no instante em que ele é retirado (e, portanto, a quantidade que o cliente leva) é
+  \[
+  m = \dot m\,t \approx 83{,}6\times2 \approx 167\ \text{g}.
+  \]
+\end{enumerate}
+
+O cliente recebe, portanto, cerca de $33$ g a menos do que pediu: a balança foi enganada pela força de impacto do filete em queda, que soma à leitura um "excesso" equivalente a $200-167\approx33$ g.
+
+\section*{Resultado}
+\[
+\boxed{m \approx 167\ \text{g}\ \text{(cerca de 33 g a menos do que os 200 g pedidos)}}
+\]
+
+\end{document}

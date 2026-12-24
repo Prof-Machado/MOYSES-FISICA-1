@@ -1,0 +1,53 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 9 · Problema 9.19}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Sobre um colchão de ar praticamente sem atrito, uma peça circular (disco) de raio $a$, deslocando-se com velocidade $v$, colide com outra peça idêntica que está em repouso; o parâmetro de choque (distância perpendicular entre a reta de movimento do primeiro disco e o centro do segundo) vale $b$ --- ver figura e Seç. 9.6. (a) Trabalhando no referencial do centro de massa, e levando em conta que, no instante da colisão, a força de contato aponta ao longo do segmento que liga os centros $O$ e $O'$ dos dois discos, calcule, nesse mesmo referencial, o ângulo de desvio sofrido pelos momentos de ambos os discos. (b) Determine, agora no referencial do laboratório, as direções e os módulos das velocidades finais dos dois discos.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Geometria do contato.} No instante do choque, os centros $O$ e $O'$ dos dois discos (de raio $a$ cada) estão separados pela distância $OO'=2a$. Se $\alpha$ é o ângulo entre a direção de $\mathbf v$ e a reta $OO'$, então, pela definição do parâmetro de choque $b$ (a distância perpendicular entre a trajetória original do disco incidente e o centro do disco parado),
+  \[
+  \sin\alpha = \frac{b}{2a}.
+  \]
+
+  \item \textbf{(a) Desvio do momento no CM.} No referencial do CM, cada disco chega com momento de mesmo módulo e sentidos opostos. A força de contato, elástica e dirigida ao longo de $OO'$, inverte a componente do momento \emph{ao longo} dessa reta e preserva a componente perpendicular a ela --- exatamente como na reflexão especular estudada no Problema 9.2. O efeito líquido é que o vetor momento (de cada disco) é \emph{refletido} em torno da reta $OO'$, resultando num desvio angular
+  \[
+  \chi = \pi - 2\alpha, \qquad\text{ou seja,}\qquad \cos\frac{\chi}{2} = \sin\alpha = \frac{b}{2a}.
+  \]
+
+  \item \textbf{(b) Ângulos e velocidades no laboratório.} Como os discos têm massas iguais, um resultado geral de colisões elásticas (Problema 9.12) garante que, no laboratório, o disco incidente é desviado de $\theta_1=\chi/2$ e o disco atingido emerge a $\theta_2=\pi/2-\theta_1$, com os módulos
+  \[
+  v_1 = v\cos\theta_1, \qquad v_2 = v\sin\theta_1.
+  \]
+  Substituindo $\theta_1 = \chi/2 = \pi/2-\alpha$:
+  \[
+  \theta_1 = \frac{\pi}{2}-\alpha, \qquad v_1 = v\cos\theta_1 = v\sin\alpha = v\,\frac{b}{2a};
+  \]
+  \[
+  \theta_2 = \alpha, \qquad v_2 = v\sin\theta_1 = v\cos\alpha = v\sqrt{1-\frac{b^2}{4a^2}}.
+  \]
+  Note que o disco atingido ($\theta_2=\alpha$) sai exatamente ao longo da reta que une os centros no instante do choque --- como é natural, pois a força de contato (e portanto o impulso que ele recebe) tem essa direção.
+\end{enumerate}
+
+\textbf{Nota sobre a convenção angular.} Em algumas apresentações aparece a forma $\sin(\theta_1/2) = b/2a$; isso, porém, daria desvio nulo no choque frontal ($b=0$), quando na verdade os discos trocam completamente de velocidade no CM (ricochete de $180^\circ$, como no Problema 9.3). A expressão correta é a do cosseno de $\chi/2$ obtida acima, que reproduz $\chi=\pi$ quando $b=0$.
+
+\section*{Resultado}
+\[
+\boxed{\cos\frac{\chi}{2} = \frac{b}{2a},\qquad \theta_1 = \frac{\pi}{2}-\alpha,\ \ v_1=v\,\frac{b}{2a},\qquad \theta_2=\alpha,\ \ v_2=v\sqrt{1-\frac{b^2}{4a^2}}}
+\]
+
+\end{document}
