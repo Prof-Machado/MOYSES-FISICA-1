@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 5 · Problema 5.4}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Duas pequenas esferas de isopor, cada uma com massa de $0{,}5$ g, pendem de fios de $30$ cm amarrados num mesmo ponto de suspensão. Transfere-se a mesma quantidade de carga elétrica para cada esfera, e os fios se separam até estabilizar com um ângulo de $60^\circ$ entre eles. Determine o valor dessa carga.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Geometria do sistema.} Por simetria, cada fio faz $30^\circ$ com a vertical quando o ângulo total entre eles é $60^\circ$. A distância $r$ entre as duas esferas, vértices de um triângulo isósceles de lados $L = 0{,}30$ m e ângulo de abertura $60^\circ$, é
+  \[
+  r = 2L\sin30^\circ = 2(0{,}30)(0{,}5) = 0{,}30\ \text{m}.
+  \]
+
+  \item \textbf{Equilíbrio de uma esfera.} Sobre cada esfera atuam o peso $mg$ (para baixo), a tração $T$ do fio e a força elétrica de repulsão $F_e$ (horizontal, afastando-a da outra esfera). Decompondo nas direções vertical e horizontal:
+  \[
+  T\cos30^\circ = mg, \qquad T\sin30^\circ = F_e.
+  \]
+  Dividindo a segunda equação pela primeira, a tração é eliminada:
+  \[
+  F_e = mg\tan30^\circ.
+  \]
+
+  \item \textbf{Substituição numérica de $F_e$.} Com $m = 0{,}5\times10^{-3}$ kg e $g = 9{,}8$ m/s²,
+  \[
+  F_e = (5\times10^{-4})(9{,}8)(0{,}577) \approx 2{,}83\times10^{-3}\ \text{N}.
+  \]
+
+  \item \textbf{Lei de Coulomb e isolamento da carga.} A força elétrica entre as duas cargas iguais $q$ separadas por $r$ é dada pela lei de Coulomb,
+  \[
+  F_e = \frac{kq^2}{r^2} \quad\Longrightarrow\quad q = r\sqrt{\frac{F_e}{k}}.
+  \]
+
+  \item \textbf{Substituição numérica de $q$.} Com $r = 0{,}30$ m e $k = 8{,}99\times10^9\ \text{N}\cdot\text{m}^2/\text{C}^2$,
+  \[
+  q = 0{,}30\sqrt{\frac{2{,}83\times10^{-3}}{8{,}99\times10^{9}}} \approx 1{,}7\times10^{-7}\ \text{C}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{q \approx 1{,}7\times10^{-7}\ \text{C}}
+\]
+
+\end{document}

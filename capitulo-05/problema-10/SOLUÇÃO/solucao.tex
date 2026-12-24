@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 5 · Problema 5.10}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um sistema é montado com $m_1 = 1$ kg, $m_2 = 3$ kg e $m_3 = 2$ kg, duas polias fixas e uma polia móvel, todas de massa desprezível, assim como a corda, também sem massa. Uma única corda parte de $m_1$, sobe e passa por uma primeira polia fixa, desce e contorna por baixo uma polia móvel da qual pende $m_3$, sobe novamente e passa por uma segunda polia fixa, descendo finalmente até $m_2$. Determine as acelerações $a_1$, $a_2$, $a_3$ de cada massa e a tração $T$ da corda.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Convenção e tração única.} Tome o sentido positivo de cada aceleração como "para cima". Como a corda é única, ideal e sem massa, a tração $T$ é a mesma em todos os trechos dela. A polia móvel, porém, é sustentada por dois trechos da mesma corda, cada um puxando-a para cima com força $T$; logo a força total que a sustenta é $2T$.
+
+  \item \textbf{Segunda lei de Newton para cada massa.}
+  \[
+  T - m_1g = m_1a_1, \qquad T - m_2g = m_2a_2, \qquad 2T - m_3g = m_3a_3.
+  \]
+
+  \item \textbf{Vínculo de inextensibilidade da corda.} Como o comprimento total da corda é fixo, a soma (com sinais) dos deslocamentos de $m_1$, $m_2$ e do ponto onde a polia móvel está pendurada (contado duas vezes, por ser sustentada por dois trechos) deve ser nula; derivando duas vezes no tempo,
+  \[
+  a_1 + a_2 + 2a_3 = 0.
+  \]
+
+  \item \textbf{Resolução do sistema.} Isolando cada aceleração das equações de Newton, $a_1 = T/m_1 - g$, $a_2 = T/m_2 - g$ e $a_3 = 2T/m_3 - g$, e substituindo no vínculo:
+  \[
+  \left(\frac{T}{m_1}-g\right) + \left(\frac{T}{m_2}-g\right) + 2\left(\frac{2T}{m_3}-g\right) = 0
+  \quad\Longrightarrow\quad
+  T\left(\frac{1}{m_1}+\frac{1}{m_2}+\frac{4}{m_3}\right) = 4g.
+  \]
+  Logo
+  \[
+  T = \frac{4g}{\dfrac1{m_1}+\dfrac1{m_2}+\dfrac4{m_3}}.
+  \]
+
+  \item \textbf{Substituição numérica.} Com $m_1=1$, $m_2=3$, $m_3=2$ kg,
+  \[
+  \frac1{m_1}+\frac1{m_2}+\frac4{m_3} = 1 + \frac13 + 2 = \frac{10}{3}
+  \quad\Longrightarrow\quad
+  T = \frac{4g}{10/3} = 1{,}2\,g \approx 11{,}8\ \text{N}.
+  \]
+  Voltando às equações de Newton,
+  \[
+  a_1 = \frac{T}{m_1}-g = 0{,}2\,g \approx 1{,}96\ \text{m/s}^2\ (\text{para cima}),
+  \]
+  \[
+  a_2 = \frac{T}{m_2}-g = -0{,}6\,g \approx -5{,}88\ \text{m/s}^2\ (\text{isto é, } 5{,}88\ \text{m/s}^2\ \text{para baixo}),
+  \]
+  \[
+  a_3 = \frac{2T}{m_3}-g = 0{,}2\,g \approx 1{,}96\ \text{m/s}^2\ (\text{para cima}).
+  \]
+  Verifica-se o vínculo: $a_1+a_2+2a_3 = 1{,}96 - 5{,}88 + 2(1{,}96) = 0$.
+
+  \item \textbf{Observação sobre a configuração.} Este resultado corresponde à montagem em que $m_3$ (o corpo de 2 kg) é o que está pendurado na polia móvel, como descrito no enunciado. Caso fosse $m_2$ (o corpo de 3 kg) o pendurado na polia móvel, a solução do mesmo sistema de equações, com os papéis de $m_2$ e $m_3$ trocados, levaria a $T = \tfrac{24}{17}g$ e $a_1 = -\tfrac{7}{17}g$, $a_2 = \tfrac{5}{17}g$, $a_3 = \tfrac{1}{17}g$ — valores diferentes, pois dependem de qual massa está de fato presa à polia móvel.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{a_1 \approx 1{,}96\ \text{m/s}^2\ (\uparrow), \quad a_2 \approx 5{,}88\ \text{m/s}^2\ (\downarrow), \quad a_3 \approx 1{,}96\ \text{m/s}^2\ (\uparrow), \quad T \approx 11{,}8\ \text{N}}
+\]
+
+\end{document}

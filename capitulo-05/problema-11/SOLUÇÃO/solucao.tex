@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 5 · Problema 5.11}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um pintor de 80 kg está em pé sobre uma plataforma de 40 kg suspensa por uma polia: uma corda (corda 1) prende o eixo da polia ao teto; outra corda passa por cima dela, com uma extremidade (corda 2) amarrada à própria plataforma e a outra extremidade (corda 3) nas mãos do pintor, que a puxa para baixo. Puxando a corda 3, o pintor faz a plataforma (com ele em cima) subir com aceleração igual a $g/4$. Determine as trações nas cordas 1, 2 e 3, e a força normal que o pintor exerce sobre a plataforma onde está apoiado.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Tração igual nos dois lados da polia.} Como a polia é ideal (sem massa, sem atrito), a corda que passa por ela — com a extremidade 2 presa à plataforma e a extremidade 3 nas mãos do pintor — tem a mesma tração $T$ nos dois trechos: $T_2 = T_3 = T$.
+
+  \item \textbf{Sistema pintor + plataforma.} Tratando o pintor e a plataforma como um único sistema de massa total $m_{\text{tot}} = 80 + 40 = 120$ kg, ele é sustentado para cima pelos dois trechos da corda (2 e 3), cada um com tração $T$:
+  \[
+  2T - m_{\text{tot}}g = m_{\text{tot}}\left(\frac{g}{4}\right) \quad\Longrightarrow\quad T = \frac{m_{\text{tot}}}{2}\left(g + \frac{g}{4}\right) = \frac{5}{8}\,m_{\text{tot}}\,g.
+  \]
+  Numericamente,
+  \[
+  T = \frac{5}{8}(120)(9{,}8) \approx 735\ \text{N}.
+  \]
+  Logo $T_2 = T_3 \approx 735$ N.
+
+  \item \textbf{Tração na corda que sustenta a polia (corda 1).} A corda 1 segura o eixo da polia, sobre o qual atuam os dois trechos de corda que passam por ela, cada um puxando-a para baixo com força $T$ (pela terceira lei, a reação à tração que a polia exerce na corda 2--3). Como a polia tem massa desprezível, a tração da corda 1 equilibra exatamente a soma dessas duas forças:
+  \[
+  T_1 = 2T \approx 1470\ \text{N}.
+  \]
+
+  \item \textbf{Pintor isoladamente.} Sobre o pintor (massa $m_p = 80$ kg) atuam: seu peso $m_pg$ para baixo, a tração $T$ da corda 3 (que ele segura) para cima, e a força normal $N$ que a plataforma exerce sobre seus pés, também para cima. A segunda lei de Newton para o pintor, que também sobe com aceleração $g/4$, dá
+  \[
+  T + N - m_pg = m_p\left(\frac{g}{4}\right) \quad\Longrightarrow\quad N = m_p\left(g+\frac{g}{4}\right) - T = \frac{5}{4}m_pg - T.
+  \]
+
+  \item \textbf{Substituição numérica de $N$.} Com $m_p = 80$ kg,
+  \[
+  N = \frac54(80)(9{,}8) - 735 = 980 - 735 = 245\ \text{N}.
+  \]
+  Pela terceira lei de Newton, o pintor empurra a plataforma para baixo com essa mesma intensidade, $245$ N.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{T_2 = T_3 \approx 735\ \text{N}, \quad T_1 \approx 1470\ \text{N}, \quad N \approx 245\ \text{N}}
+\]
+
+\end{document}

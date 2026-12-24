@@ -1,0 +1,46 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 5 · Problema 5.5}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Considere que o ar oferece uma resistência cuja intensidade cresce em proporção direta com a rapidez do movimento. Uma pedra é arremessada verticalmente para cima a partir de certa altura de referência. Comparando o tempo que ela gasta para subir até o ponto mais alto da trajetória com o tempo que gasta, na descida, para retornar a essa mesma altura de referência, qual dos dois é maior, menor ou igual? Justifique.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Forças na subida.} Enquanto a pedra sobe, tanto o peso quanto a resistência do ar (que se opõe ao movimento, logo aponta para baixo na subida) atuam no mesmo sentido, apontando para baixo. A segunda lei de Newton dá
+  \[
+  ma_{\text{sub}} = -mg - bv \quad\Longrightarrow\quad a_{\text{sub}} = -\left(g + \frac{b}{m}v\right),
+  \]
+  de modo que a desaceleração durante a subida é, em módulo, maior que $g$.
+
+  \item \textbf{Forças na descida.} Na descida, a resistência do ar continua a se opor ao movimento, mas agora a pedra se move para baixo, então a resistência aponta para cima, contra o peso:
+  \[
+  ma_{\text{desc}} = -mg + bv \quad\Longrightarrow\quad a_{\text{desc}} = -g + \frac{b}{m}v,
+  \]
+  isto é, a aceleração de queda é, em módulo, menor que $g$.
+
+  \item \textbf{Comparação ponto a ponto.} Tome qualquer altura $y$ entre a altura de referência e a altura máxima. Na subida a pedra passou por $y$ com certa rapidez; na descida, ao passar pela mesma altura $y$, ela já perdeu energia mecânica continuamente para o atrito do ar ao longo de toda a trajetória de subida e descida acima desse ponto. Por isso, em cada altura comum às duas fases, a rapidez da pedra na descida é menor que a rapidez que ela tinha na subida nesse mesmo ponto.
+
+  \item \textbf{Conclusão.} Como o trecho percorrido (da altura de referência até o ponto mais alto) é o mesmo nas duas fases, mas a pedra se desloca, em cada ponto, mais devagar na descida do que na subida, o tempo total da descida é maior que o da subida. Em outras palavras, a subida é mais rápida que a descida.
+
+  \item \textbf{Verificação numérica.} Integrando numericamente a equação de movimento para $v_0 = 20$ m/s e $b/m = 0{,}5\ \text{s}^{-1}$, obtém-se um tempo de subida de $1{,}41$ s contra um tempo de descida de $1{,}84$ s, até uma altura máxima de $12{,}4$ m, confirmando o resultado qualitativo.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\text{O tempo de subida é menor que o tempo de descida (ex.: } t_{\text{sub}} \approx 1{,}41\ \text{s} < t_{\text{desc}} \approx 1{,}84\ \text{s)}}
+\]
+
+\end{document}

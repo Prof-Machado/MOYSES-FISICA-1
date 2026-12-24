@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 5 · Problema 5.9}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Duas massas $M$ e $m$ (com $M > m$) estão penduradas, cada uma numa extremidade de uma mesma corda inextensível, que passa por uma polia fixa (a clássica máquina de Atwood). Desprezando as massas da corda e da polia, assim como qualquer atrito no eixo da polia, mostre que a aceleração comum $a$ dos dois blocos e a tração $T$ da corda são dadas por
+\[
+a = \left(\frac{M-m}{M+m}\right)g, \qquad T = \frac{2mM}{M+m}\,g.
+\]
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Vínculo cinemático.} Como a corda é inextensível e a polia é ideal (sem massa e sem atrito), as duas massas se movem com a mesma aceleração em módulo: enquanto $M$ (mais pesado) desce com aceleração $a$, $m$ sobe com a mesma aceleração $a$. Além disso, a tração $T$ é a mesma em toda a extensão da corda.
+
+  \item \textbf{Segunda lei de Newton para cada bloco.} Tomando como positivo o sentido do movimento de cada bloco (para baixo em $M$, para cima em $m$):
+  \[
+  Mg - T = Ma \qquad\text{(bloco $M$, descendo)},
+  \]
+  \[
+  T - mg = ma \qquad\text{(bloco $m$, subindo)}.
+  \]
+
+  \item \textbf{Eliminando $T$ para achar $a$.} Somando as duas equações, a tração se cancela:
+  \[
+  (Mg - T) + (T - mg) = Ma + ma \quad\Longrightarrow\quad (M - m)g = (M+m)a,
+  \]
+  de onde
+  \[
+  a = \left(\frac{M-m}{M+m}\right)g.
+  \]
+
+  \item \textbf{Obtendo $T$.} Substituindo essa expressão de $a$ na equação do bloco $m$,
+  \[
+  T = m(g+a) = mg\left(1 + \frac{M-m}{M+m}\right) = mg\,\frac{2M}{M+m} = \frac{2mM}{M+m}\,g. \qquad\blacksquare
+  \]
+
+  \item \textbf{Verificação numérica.} Para $M = 3$ kg, $m = 2$ kg e $g = 9{,}8$ m/s²,
+  \[
+  a = \frac{1}{5}(9{,}8) \approx 1{,}96\ \text{m/s}^2, \qquad T = \frac{12}{5}(9{,}8) \approx 23{,}52\ \text{N}.
+  \]
+  Conferindo na equação de $M$: $Mg - T = 29{,}4 - 23{,}52 = 5{,}88$ N, que coincide com $Ma = 3(1{,}96) = 5{,}88$ N.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{a = \left(\dfrac{M-m}{M+m}\right)g, \qquad T = \dfrac{2mM}{M+m}\,g}
+\]
+
+\end{document}
