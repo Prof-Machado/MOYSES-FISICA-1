@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.19}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Considere um caminhão-tanque, de massa total $M$ (água incluída), empregado na lavagem de ruas por meio de um jato d'água, deslocando-se sobre uma pista horizontal onde o atrito cinético entre o veículo e o solo vale $\mu_c$. Assim que o veículo alcança a velocidade $v_0$, o motorista engata o ponto morto e aciona o jato: a água passa a ser expelida para trás a uma vazão constante de $\lambda$ litros por segundo, com velocidade $v_e$ relativa ao caminhão. Obtenha a expressão da velocidade $v(t)$ do caminhão num instante $t$ qualquer após o acionamento do jato.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Vazão de massa e massa instantânea.} Como a densidade da água é $\rho=1$ kg/L, a vazão de massa ejetada é $\mu=\rho\lambda=\lambda$ kg/s (numericamente igual à vazão volumétrica). A massa do caminhão no instante $t$ é
+  \[
+  m(t) = M-\mu t.
+  \]
+
+  \item \textbf{Equação do foguete com atrito.} O jato de água, ejetado a $v_e$ em relação ao caminhão, produz um empuxo propulsor $\mu v_e$ no sentido do movimento (como num foguete). Além disso, atua o atrito cinético, oposto ao movimento, de módulo $\mu_c\,m(t)\,g$. A segunda lei de Newton para o sistema de massa variável dá
+  \[
+  m\frac{dv}{dt} = \mu v_e - \mu_c m g.
+  \]
+
+  \item \textbf{Isolando a aceleração.} Dividindo por $m=M-\mu t$,
+  \[
+  \frac{dv}{dt} = \frac{\mu v_e}{M-\mu t} - \mu_c g.
+  \]
+
+  \item \textbf{Integração.} Com a condição inicial $v(0)=v_0$, integra-se cada termo separadamente entre $0$ e $t$:
+  \[
+  \int_{v_0}^{v} dv' = \int_0^t\left(\frac{\mu v_e}{M-\mu t'} - \mu_c g\right)dt'.
+  \]
+  A segunda parcela dá $-\mu_c g\,t$. Para a primeira, com a substituição $u=M-\mu t'$ (logo $du=-\mu\,dt'$),
+  \[
+  \int_0^t \frac{\mu v_e}{M-\mu t'}\,dt' = v_e\int_{M}^{M-\mu t} \left(-\frac{du}{u}\right) = v_e\ln\frac{M}{M-\mu t}.
+  \]
+
+  \item \textbf{Resultado da integração.}
+  \[
+  v(t) = v_0 - \mu_c g\,t + v_e\ln\frac{M}{M-\mu t}.
+  \]
+  Essa expressão é válida enquanto houver água no tanque, isto é, para $t < M/\mu$.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v(t) = v_0 - \mu_c g\,t + v_e\ln\frac{M}{M-\mu t}}
+\]
+com $\mu=\rho\lambda$ a vazão de massa (numericamente igual a $\lambda$ em kg/s, pois $\rho=1$ kg/L para a água).
+
+\end{document}

@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.18}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma gotícula de água se forma em torno de um núcleo de condensação de raio desprezível e cai através de uma atmosfera saturada de vapor, crescendo por condensação: sua massa aumenta a uma taxa proporcional à área de sua superfície, com constante de proporcionalidade $\lambda$ (massa condensada por unidade de tempo e de área). Despreze a resistência do ar. (a) Mostre que o raio $r$ da gota cresce linearmente com o tempo $t$, contado a partir do instante em que ela começa a se formar. (b) Mostre que, decorrido um tempo $t$, a aceleração da gota satisfaz $\dfrac{dv}{dt} = -g-3\dfrac{v}{t}$, tomando $v$ positivo para cima. (c) Mostre que essa equação admite uma solução da forma $v=at$, com $a$ constante, e determine o valor de $a$. Que tipo de movimento resulta?
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Crescimento do raio, item (a).} Seja $\rho$ a densidade da água e $r(t)$ o raio da gota. Sua massa é $m=\tfrac43\pi r^3\rho$, logo
+  \[
+  \frac{dm}{dt} = 4\pi r^2\rho\,\frac{dr}{dt}.
+  \]
+  Por hipótese, a massa cresce proporcionalmente à área da superfície, $4\pi r^2$, com taxa $\lambda$:
+  \[
+  \frac{dm}{dt} = \lambda\,4\pi r^2.
+  \]
+  Igualando as duas expressões,
+  \[
+  4\pi r^2\rho\,\frac{dr}{dt} = \lambda\,4\pi r^2 \quad\Longrightarrow\quad \frac{dr}{dt} = \frac{\lambda}{\rho},
+  \]
+  constante. Integrando com $r(0)=0$,
+  \[
+  r(t) = \frac{\lambda}{\rho}\,t,
+  \]
+  isto é, o raio cresce linearmente com o tempo.
+
+  \item \textbf{Equação do movimento, item (b).} O vapor que se condensa sobre a gota estava, antes disso, em repouso em relação ao solo (suspenso na atmosfera), de modo que a massa adicionada não traz momento próprio. Nessas condições, a única força externa relevante é o peso, e a segunda lei de Newton na forma de variação de momento (sistema de massa variável sem ejeção, apenas acréscimo de massa parada) dá
+  \[
+  \frac{d(mv)}{dt} = -mg.
+  \]
+  Expandindo a derivada do produto,
+  \[
+  m\frac{dv}{dt} + v\frac{dm}{dt} = -mg.
+  \]
+  Como $m\propto r^3\propto t^3$ (pelo item anterior), tem-se $\dfrac{1}{m}\dfrac{dm}{dt} = \dfrac{3}{t}$. Dividindo a equação por $m$,
+  \[
+  \frac{dv}{dt} + \frac{3}{t}v = -g \quad\Longrightarrow\quad \frac{dv}{dt} = -g-3\frac{v}{t}.
+  \]
+
+  \item \textbf{Solução particular e tipo de movimento, item (c).} Testando $v=at$ com $a$ constante, tem-se $dv/dt=a$ e $v/t=a$; substituindo na equação diferencial,
+  \[
+  a = -g-3a \quad\Longrightarrow\quad 4a=-g \quad\Longrightarrow\quad a=-\frac{g}{4}.
+  \]
+  Como $a$ é constante, $v=at$ corresponde a um movimento \textbf{uniformemente acelerado}, com a gota caindo (sentido negativo de $v$) sob uma aceleração constante de módulo $g/4$ — um quarto da aceleração da gravidade, e não $g$, por causa da massa que está continuamente sendo incorporada em repouso.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{r(t) = \frac{\lambda}{\rho}t, \qquad \frac{dv}{dt} = -g-3\frac{v}{t}, \qquad a = -\frac{g}{4}\ \ \text{(movimento uniformemente acelerado)}}
+\]
+
+\end{document}

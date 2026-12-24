@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.11}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Considere uma placa plana homogênea com o formato do pentágono $OABCD$, de vértices $O=(0,0)$, $A=(1,0)$, $B=(1,1)$, $C=\left(\tfrac12,\tfrac12\right)$ e $D=(0,1)$, em metros. (a) Determine as coordenadas do centro de massa dessa placa, dividindo-a em três triângulos de mesma área. (b) Mostre que o mesmo resultado é obtido tratando a placa como o quadrado $OABD$ do qual se retirou o triângulo $BCD$, atribuindo a este uma massa negativa proporcional à sua área.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Divisão em três triângulos, item (a).} O pentágono $OABCD$ pode ser decomposto nos triângulos $OAC$, $ABC$ e $OCD$. Cada um tem área $\tfrac14$ (um quarto da área do quadrado unitário $OABD$), de modo que, sendo homogênea a placa, os três têm a mesma massa. O CM de um triângulo homogêneo coincide com a média aritmética de seus vértices:
+  \[
+  \begin{aligned}
+  \mathbf R_{OAC} &= \frac{O+A+C}{3} = \left(\frac12,\frac16\right), \\
+  \mathbf R_{ABC} &= \frac{A+B+C}{3} = \left(\frac56,\frac12\right), \\
+  \mathbf R_{OCD} &= \frac{O+C+D}{3} = \left(\frac16,\frac12\right).
+  \end{aligned}
+  \]
+
+  \item \textbf{CM do pentágono, item (a).} Como as três massas são iguais, o CM total é a média simples dos três CMs parciais:
+  \[
+  \mathbf R = \frac{1}{3}\left[\left(\frac12,\frac16\right)+\left(\frac56,\frac12\right)+\left(\frac16,\frac12\right)\right]
+  = \left(\frac12,\ \frac{7}{18}\right).
+  \]
+
+  \item \textbf{Decomposição alternativa, item (b).} O quadrado $OABD$ tem área $1$ e CM em seu centro, $\left(\tfrac12,\tfrac12\right)$. Dele retira-se o triângulo $BCD$, de vértices $B=(1,1)$, $C=\left(\tfrac12,\tfrac12\right)$ e $D=(0,1)$, cuja área é $\tfrac14$ e cujo CM é
+  \[
+  \mathbf R_{BCD} = \frac{B+C+D}{3} = \left(\frac12,\ \frac56\right).
+  \]
+
+  \item \textbf{CM por subtração de massa, item (b).} Tratando o triângulo removido como massa negativa proporcional à área, com o quadrado de massa (proporcional à área) $1$ e o triângulo de massa $\tfrac14$, o CM do pentágono resultante é
+  \[
+  \mathbf R = \frac{1\cdot\left(\tfrac12,\tfrac12\right) - \tfrac14\left(\tfrac12,\tfrac56\right)}{1-\tfrac14}.
+  \]
+
+  \item \textbf{Verificação numérica.} Calculando componente a componente,
+  \[
+  x_{CM} = \frac{\tfrac12 - \tfrac14\cdot\tfrac12}{\tfrac34} = \frac{3/8}{3/4} = \frac12, \qquad
+  y_{CM} = \frac{\tfrac12 - \tfrac14\cdot\tfrac56}{\tfrac34} = \frac{7/24}{3/4} = \frac{7}{18},
+  \]
+  recuperando exatamente $\mathbf R = \left(\tfrac12,\tfrac{7}{18}\right)$, o mesmo valor do item (a), como esperado: o CM de uma figura não depende de como ela é decomposta para o cálculo.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\mathbf R_{CM} = \left(\frac12,\ \frac{7}{18}\right)\ \text{m} \approx (0{,}500;\ 0{,}389)\ \text{m}}
+\]
+
+\end{document}

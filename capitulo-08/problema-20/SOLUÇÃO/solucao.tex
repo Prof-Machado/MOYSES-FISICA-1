@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.20}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma nave espacial cilíndrica, de massa $M$ e comprimento $L$, flutua livremente no espaço, com seu centro de massa (situado no ponto médio) na origem de um eixo $Ox$ ao longo do seu comprimento. (a) Em $t=0$, um astronauta dispara, a partir da parede esquerda, uma bala de massa $m\ll M$ com velocidade $v$ ao longo do eixo, que viaja até a parede direita e lá se encrava. Determine a velocidade de recuo $V$ da nave. (b) Determine o recuo total $\Delta X$ da nave até o instante em que a bala atinge a parede direita, expressando o resultado em termos do momento $p=mv$ da bala (sem a massa $m$ aparecer isoladamente). (c) Determine o deslocamento $\Delta x$ do centro de massa do sistema nave+bala devido à transferência da massa $m$ de uma extremidade a outra da nave. (d) Mostre que $\Delta X+\Delta x=0$ e explique por que essa relação é necessária. (e) Repita o item (b) para o caso em que, em vez de uma bala, o astronauta dispara um pulso de laser de energia $E$, absorvido na parede direita, sabendo que a radiação eletromagnética transporta momento $p=E/c$. (f) A partir de (c) e (d), mostre que a qualquer energia $E$ transferida deve estar associada uma massa inercial efetiva $m$ satisfazendo $E=mc^2$.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Recuo da nave ao disparar a bala, item (a).} O sistema nave+bala está isolado e inicialmente em repouso; o momento total permanece nulo após o disparo:
+  \[
+  MV+mv = 0 \quad\Longrightarrow\quad V = -\frac{mv}{M},
+  \]
+  com o sinal indicando que a nave recua no sentido oposto ao da bala.
+
+  \item \textbf{Recuo total da nave, item (b).} A bala percorre o comprimento $L$ da nave com velocidade $v$ relativa a um referencial externo (já que $m\ll M$, a correção de referencial é desprezível), levando um tempo $L/v$. Nesse intervalo, a nave recua com velocidade constante $V$:
+  \[
+  \Delta X = V\cdot\frac{L}{v} = -\frac{mv}{M}\cdot\frac{L}{v} = -\frac{mL}{M}.
+  \]
+  Escrevendo $m = p/v$, com $p=mv$ o momento da bala,
+  \[
+  \Delta X = -\frac{pL}{Mv}.
+  \]
+
+  \item \textbf{Deslocamento do CM por transferência de massa, item (c).} Antes do disparo, a massa $m$ estava na parede esquerda, em $x=-L/2$ (relativo ao centro da nave); depois, está encravada na parede direita, em $x=+L/2$. Essa realocação de uma pequena massa $m$ dentro de um sistema de massa total aproximadamente $M$ desloca o CM de
+  \[
+  \Delta x = \frac{m}{M}\left[\left(+\frac{L}{2}\right)-\left(-\frac{L}{2}\right)\right] = \frac{mL}{M}.
+  \]
+
+  \item \textbf{Verificação e interpretação física, item (d).} Somando os dois deslocamentos,
+  \[
+  \Delta X+\Delta x = -\frac{mL}{M}+\frac{mL}{M} = 0.
+  \]
+  Essa igualdade é obrigatória: como todas as forças envolvidas (disparo, impacto) são internas ao sistema nave+bala, e não há forças externas atuando sobre ele, o centro de massa do sistema completo não pode se deslocar. O recuo da nave, $\Delta X$, tem de ser exatamente compensado pelo deslocamento do CM devido ao transporte da massa $m$, $\Delta x$.
+
+  \item \textbf{Caso do pulso de laser, item (e).} Substituindo a bala por um pulso de luz de energia $E$ e momento $p=E/c$, que se propaga à velocidade $v=c$, a mesma expressão do item (b) torna-se
+  \[
+  \Delta X = -\frac{pL}{Mc} = -\frac{EL}{Mc^2}.
+  \]
+
+  \item \textbf{Equivalência massa-energia, item (f).} Pelo mesmo argumento do item (d), o deslocamento do CM associado ao transporte de energia $E$ de uma extremidade a outra da nave, $\Delta x$, deve cancelar exatamente esse $\Delta X$. Mas, pelo item (c), o deslocamento do CM causado pelo transporte de uma massa $m$ ao longo de $L$ é $\Delta x = mL/M$. Para que a energia $E$ produza o mesmo efeito sobre o CM que uma massa $m$ produziria,
+  \[
+  \frac{mL}{M} = \frac{EL}{Mc^2} \quad\Longrightarrow\quad m = \frac{E}{c^2} \quad\Longrightarrow\quad E=mc^2.
+  \]
+  Ou seja, para que o centro de massa de um sistema isolado nunca se desloque sob a ação de forças puramente internas — mesmo quando o que se transporta de um ponto a outro é energia pura, sem massa de repouso, como no caso da luz —, é necessário atribuir a essa energia uma massa inercial efetiva $E/c^2$.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{
+\begin{array}{l}
+\text{(a) } V = -\dfrac{mv}{M} \qquad \text{(b) } \Delta X = -\dfrac{pL}{Mv} \qquad \text{(c) } \Delta x = \dfrac{mL}{M} \qquad \text{(d) } \Delta X+\Delta x = 0\\[6pt]
+\text{(e) } \Delta X = -\dfrac{EL}{Mc^2} \qquad \text{(f) } E = mc^2
+\end{array}}
+\]
+
+\end{document}

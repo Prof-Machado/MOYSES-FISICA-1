@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.7}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um gafanhoto de massa $m = 1$ g está pousado na extremidade de uma folha de papel de massa $M = 4$ g e comprimento $30$ cm, que flutua livremente sobre a água de um tanque. A partir dessa extremidade, o gafanhoto salta com velocidade inicial $v = 4$ m/s, fazendo um ângulo $\theta$ com a horizontal, na direção da outra extremidade da folha. Desprezando a resistência da água ao movimento da folha, determine para quais valores de $\theta$ o gafanhoto, ao retornar ao nível da folha, ainda cai sobre ela.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Recuo da folha.} Como não há atrito horizontal com a água, o momento horizontal do sistema gafanhoto+folha se conserva. Antes do salto ambos estão em repouso; logo, no instante do salto,
+  \[
+  m\,v\cos\theta = M\,V \quad\Longrightarrow\quad V = \frac{m}{M}v\cos\theta = \frac{1}{4}v\cos\theta,
+  \]
+  com a folha recuando no sentido oposto ao da componente horizontal do salto.
+
+  \item \textbf{Tempo de voo.} O gafanhoto é lançado obliquamente com velocidade vertical inicial $v\sin\theta$ e aceleração $-g$; o tempo total de voo (subida mais descida) é
+  \[
+  T = \frac{2v\sin\theta}{g}.
+  \]
+
+  \item \textbf{Deslocamento relativo entre gafanhoto e folha.} Enquanto o gafanhoto está no ar, sua componente horizontal de velocidade (em relação ao tanque) é $v\cos\theta$, e a folha se move com velocidade $-V$ no mesmo eixo. O deslocamento do gafanhoto \emph{em relação à folha}, ao longo do comprimento desta, é
+  \[
+  \Delta x = \big(v\cos\theta + V\big)\,T = \left(v\cos\theta + \frac{1}{4}v\cos\theta\right)T = \frac{5}{4}v\cos\theta\,T.
+  \]
+  Substituindo $T$ e usando $2\sin\theta\cos\theta=\sin2\theta$,
+  \[
+  \Delta x = \frac{5}{4}\,\frac{v^2\sin2\theta}{g}.
+  \]
+
+  \item \textbf{Condição para cair sobre a folha.} O gafanhoto retorna sobre a folha somente se esse deslocamento relativo não ultrapassar o comprimento dela, $l = 0{,}30$ m:
+  \[
+  \frac{5}{4}\frac{v^2\sin2\theta}{g} \le l \quad\Longrightarrow\quad \sin2\theta \le \frac{4lg}{5v^2}.
+  \]
+
+  \item \textbf{Substituição numérica.}
+  \[
+  \sin2\theta \le \frac{4\times0{,}30\times9{,}8}{5\times4^2} = \frac{11{,}76}{80} \approx 0{,}147.
+  \]
+  Isso corresponde a $2\theta \le 8{,}46^\circ$ ou $2\theta \ge 180^\circ-8{,}46^\circ$, ou seja,
+  \[
+  \theta \le 4{,}23^\circ \qquad\text{ou}\qquad \theta \ge 85{,}77^\circ.
+  \]
+  (Para ângulos intermediários, o alcance relativo excede $30$ cm e o gafanhoto cai na água.)
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\theta \le 4{,}23^\circ \ \ \text{ou}\ \ \theta \ge 85{,}77^\circ}
+\]
+
+\end{document}

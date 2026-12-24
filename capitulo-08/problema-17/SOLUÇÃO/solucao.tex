@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.17}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um encantador de serpentes toca sua flauta e uma serpente, de comprimento $l$ e massa $m$ uniformemente distribuída ao longo do corpo, inicialmente toda enrodilhada no chão, ergue gradualmente a cabeça até atingir uma altura $h<l$ acima do chão. Determine o trabalho realizado pela própria serpente nesse processo, em função de $m$, $g$, $l$ e $h$.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Elevação quase estática.} Como o movimento é gradual, a energia cinética da serpente permanece desprezível em todo instante; todo o trabalho realizado pelos músculos da serpente se converte em energia potencial gravitacional do trecho do corpo que é erguido.
+
+  \item \textbf{Massa e CM do trecho erguido.} Quando uma altura $h$ do corpo já está no ar (o restante, de comprimento $l-h$, continua enrodilhado no chão), a massa desse trecho, por ser a serpente uniforme, é proporcional ao comprimento erguido:
+  \[
+  m_h = \frac{m}{l}h.
+  \]
+  Supondo esse trecho aproximadamente retilíneo e vertical, seu centro de massa está a meia altura, $h/2$, acima do chão.
+
+  \item \textbf{Energia potencial do trecho erguido.} A energia potencial gravitacional associada a esse trecho, tomando o chão como referência, é
+  \[
+  U(h) = m_h\,g\,\frac{h}{2} = \frac{m}{l}h\cdot g\cdot\frac{h}{2} = \frac{mg}{l}\,\frac{h^2}{2}.
+  \]
+
+  \item \textbf{Trabalho realizado pela serpente.} Como a energia cinética não varia, o trabalho total realizado pela serpente (contra a gravidade) é igual a essa energia potencial final:
+  \[
+  W = U(h) = \frac{mg}{l}\,\frac{h^2}{2} = \frac{mgh^2}{2l}.
+  \]
+  Esse mesmo resultado pode ser obtido somando continuamente, por integração, o trabalho $dW = \dfrac{m}{l}g\,y\,dy$ feito para erguer cada elemento de altura $y$, de $0$ até $h$:
+  \[
+  W = \int_0^h \frac{m}{l}g\,y\,dy = \frac{mg}{l}\left[\frac{y^2}{2}\right]_0^h = \frac{mgh^2}{2l},
+  \]
+  confirmando a expressão anterior.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{W = \frac{mgh^2}{2l}}
+\]
+
+\end{document}

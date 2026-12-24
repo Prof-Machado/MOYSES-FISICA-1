@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.14}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Para o terceiro estágio do sistema Saturno V--Apolo, com dados típicos de projeto, são queimados $105\,000$ kg de combustível em $475$ s, com empuxo de $90\,000$ kgf; a massa total desse estágio (sem a carga) é $115\,000$ kg, e a cápsula Apolo tem massa $23\,000$ kg. Determine, desprezando forças externas: (a) a velocidade de escape dos gases de combustão; (b) o incremento de velocidade ganho pelo conjunto ao longo da queima desse estágio. Compare esse incremento com o valor tabelado para o lançamento real e atribua a diferença à gravidade e à resistência atmosférica residuais atuantes durante a subida.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Taxa de queima e empuxo em newtons.}
+  \[
+  \left|\frac{dm}{dt}\right| = \frac{105\,000}{475} \approx 221{,}1\ \text{kg/s}, \qquad F = 90\,000\times9{,}8 = 8{,}82\times10^{5}\ \text{N}.
+  \]
+
+  \item \textbf{Velocidade de escape, item (a).}
+  \[
+  v_e = \frac{F}{\left|dm/dt\right|} = \frac{8{,}82\times10^{5}}{221{,}1} \approx 3{,}99\times10^{3}\ \text{m/s} \approx 4\ \text{km/s}.
+  \]
+
+  \item \textbf{Massas inicial e final do conjunto.} A massa inicial é a soma da massa total do terceiro estágio (combustível incluído) com a da cápsula:
+  \[
+  M_0 = 115\,000+23\,000 = 138\,000\ \text{kg}.
+  \]
+  Ao fim da queima, o combustível ($105\,000$ kg) já foi todo ejetado, restando
+  \[
+  M_f = M_0 - 105\,000 = 33\,000\ \text{kg}.
+  \]
+
+  \item \textbf{Equação do foguete, item (b).} Na ausência de forças externas, a equação do foguete fornece
+  \[
+  \Delta v = v_e\ln\frac{M_0}{M_f}.
+  \]
+
+  \item \textbf{Substituição numérica.}
+  \[
+  \Delta v = 3990\times\ln\frac{138\,000}{33\,000} \approx 3990\times1{,}431 \approx 5{,}71\times10^{3}\ \text{m/s} \approx 2{,}06\times10^{4}\ \text{km/h}.
+  \]
+
+  \item \textbf{Comparação com o valor real.} O incremento de velocidade efetivamente registrado para esse estágio, no lançamento real, fica tipicamente entre $1{,}6\times10^4$ e $2{,}4\times10^4$ km/h, ou seja, abaixo do valor ideal aqui calculado. Essa diferença é inteiramente atribuível às forças externas desprezadas na equação do foguete: a gravidade residual (que ainda freia parcialmente a subida) e a resistência atmosférica residual, ambas presentes em algum grau mesmo nas camadas mais altas da atmosfera onde opera o terceiro estágio.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v_e \approx 3{,}99\times10^{3}\ \text{m/s} \approx 4\ \text{km/s}, \qquad \Delta v \approx 5{,}71\times10^{3}\ \text{m/s} \approx 2{,}06\times10^{4}\ \text{km/h}}
+\]
+
+\end{document}

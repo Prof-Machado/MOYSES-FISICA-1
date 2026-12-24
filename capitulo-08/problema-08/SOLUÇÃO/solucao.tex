@@ -1,0 +1,77 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 8 · Problema 8.8}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+No ponto mais alto de sua trajetória --- lançada a $45^\circ$ em relação à horizontal e atingindo $H = 25$ m de altura --- um rojão se parte em dois fragmentos, ambos passando a se mover horizontalmente. Um deles, com massa $m_1 = 100$ g, continua no mesmo plano vertical do lançamento e toca o solo $90$ m além do ponto de partida; o outro tem massa $m_2 = 50$ g. Pede-se: (a) em que ponto, medido a partir do lançamento, o fragmento menos massivo atinge o solo; (b) que velocidades a explosão imprime a cada um dos fragmentos; (c) qual foi a energia mecânica liberada no instante da explosão.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Trajetória até a explosão.} Antes da explosão, o rojão é lançado a $45^\circ$ com velocidade inicial $v_0$ tal que a altura máxima seja $H$:
+  \[
+  H = \frac{v_0^2\sin^245^\circ}{2g} \quad\Longrightarrow\quad v_0 = \sqrt{\frac{2gH}{\sin^245^\circ}}.
+  \]
+  Numericamente, $v_0 \approx 31{,}3$ m/s, e a componente horizontal (constante durante todo o voo) é
+  \[
+  v_x = v_0\cos45^\circ \approx 22{,}14\ \text{m/s}.
+  \]
+  O tempo para atingir a altura máxima é igual ao tempo de queda de cada fragmento a partir dela, $T=\sqrt{2H/g}\approx2{,}26$ s. No instante da explosão o rojão já percorreu horizontalmente $x_e = v_xT \approx 50$ m.
+
+  \item \textbf{Velocidade do fragmento pesado.} Esse fragmento percorre, após a explosão, a distância $90-x_e=40$ m no mesmo tempo de queda $T$, com velocidade horizontal constante $v_1$:
+  \[
+  v_1 = \frac{90-x_e}{T} \approx \frac{40}{2{,}26} \approx 17{,}71\ \text{m/s}.
+  \]
+
+  \item \textbf{Conservação do momento horizontal na explosão.} Como a explosão só gera forças internas, o momento horizontal total se conserva:
+  \[
+  (m_1+m_2)v_x = m_1v_1+m_2v_2 \quad\Longrightarrow\quad v_2 = \frac{(m_1+m_2)v_x - m_1v_1}{m_2}.
+  \]
+  Substituindo os valores,
+  \[
+  v_2 = \frac{0{,}15\times22{,}14 - 0{,}10\times17{,}71}{0{,}05} \approx 30{,}99\ \text{m/s}.
+  \]
+
+  \item \textbf{Ponto de queda do fragmento leve, item (a).} Esse fragmento também cai após o tempo $T$, percorrendo horizontalmente $v_2T$ a partir do ponto da explosão:
+  \[
+  x_2 = x_e + v_2T \approx 50 + 30{,}99\times2{,}26 \approx 120\ \text{m}.
+  \]
+
+  \item \textbf{Velocidades comunicadas pela explosão, item (b).} O que a explosão de fato acrescenta a cada fragmento é a variação em relação à velocidade horizontal que ambos tinham antes dela, $v_x$:
+  \[
+  \Delta v_1 = v_1 - v_x \approx -4{,}43\ \text{m/s}, \qquad \Delta v_2 = v_2 - v_x \approx +8{,}85\ \text{m/s}
+  \]
+  (o fragmento pesado é freado e o leve é acelerado, ambos horizontalmente, em sentidos opostos, de modo a conservar o momento).
+
+  \item \textbf{Energia liberada, item (c).} A energia cinética adicional, em relação ao referencial que se move com $v_x$ (onde o momento total antes da explosão era nulo), é
+  \[
+  \Delta E = \frac{1}{2}m_1(\Delta v_1)^2 + \frac{1}{2}m_2(\Delta v_2)^2.
+  \]
+  Substituindo,
+  \[
+  \Delta E = \frac{1}{2}(0{,}10)(4{,}43)^2+\frac{1}{2}(0{,}05)(8{,}85)^2 \approx 2{,}94\ \text{J}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{
+\begin{array}{l}
+\text{(a) } x_2 \approx 120\ \text{m} \\[4pt]
+\text{(b) } \Delta v_1 \approx -4{,}43\ \text{m/s (pesado)}, \ \ \Delta v_2 \approx +8{,}85\ \text{m/s (leve)} \\[4pt]
+\text{(c) } \Delta E \approx 2{,}94\ \text{J}
+\end{array}}
+\]
+
+\end{document}
