@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 7 · Problema 7.1}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Volte ao exemplo, já discutido no capítulo das leis de Newton, de um bloco de peso $P$ arrastado sobre um piso horizontal com atrito cinético $\mu_c$, puxado por uma corda que faz um ângulo $\theta$ com a horizontal. Considere agora o caso particular em que o módulo da força aplicada $\mathbf F$ é o menor possível para manter o bloco deslizando com velocidade constante. Determine o trabalho $W$ realizado por $\mathbf F$ para um deslocamento $l$ do bloco, em termos de $P$, $\theta$, $l$ e $\mu_c$, e discuta o destino desse trabalho.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Equilíbrio na direção vertical.} A força $\mathbf F$ tem componente vertical $F\sin\theta$, que ajuda a sustentar o bloco. A normal $N$ do piso satisfaz
+  \[
+  N = P - F\sin\theta.
+  \]
+
+  \item \textbf{Velocidade constante na horizontal.} Como o bloco não acelera, a componente horizontal de $\mathbf F$ equilibra exatamente o atrito cinético:
+  \[
+  F\cos\theta = \mu_cN = \mu_c\left(P - F\sin\theta\right).
+  \]
+
+  \item \textbf{Isolando $F$.} Agrupando os termos em $F$,
+  \[
+  F\cos\theta + \mu_cF\sin\theta = \mu_cP \quad\Longrightarrow\quad F = \frac{\mu_cP}{\cos\theta + \mu_c\sin\theta}.
+  \]
+  Esse é precisamente o menor valor de $F$ compatível com o deslizamento uniforme: para qualquer ângulo $\theta$ fixo, é a força mínima que sustenta e desloca o bloco ao mesmo tempo.
+
+  \item \textbf{Trabalho realizado por $\mathbf F$.} Num deslocamento horizontal $l$, apenas a componente $F\cos\theta$ de $\mathbf F$ realiza trabalho (a componente vertical é perpendicular ao deslocamento):
+  \[
+  W = F\cos\theta\,l = \frac{\mu_cPl\cos\theta}{\cos\theta + \mu_c\sin\theta}.
+  \]
+  Dividindo numerador e denominador por $\cos\theta$,
+  \[
+  W = \frac{\mu_cPl}{1 + \mu_c\tan\theta}.
+  \]
+
+  \item \textbf{Destino da energia.} Como a velocidade é constante, a energia cinética do bloco não varia. Pelo teorema trabalho--energia, a soma de todos os trabalhos (o de $\mathbf F$, o do peso, o da normal e o do atrito) é nula; peso e normal não trabalham, logo o trabalho de $\mathbf F$ é integralmente cancelado pelo trabalho (negativo) do atrito. Ou seja, todo o trabalho realizado por $\mathbf F$ é dissipado em forma de calor pelo atrito entre o bloco e o piso.
+
+  \item \textbf{Verificação numérica.} Para $P = 100$ N, $\mu_c = 0{,}4$, $\theta = 25^\circ$ e $l = 2$ m,
+  \[
+  F = \frac{0{,}4\times100}{\cos25^\circ + 0{,}4\sin25^\circ} \approx 37{,}20\ \text{N},
+  \]
+  \[
+  W = \frac{0{,}4\times100\times2}{1 + 0{,}4\tan25^\circ} \approx 67{,}42\ \text{J}.
+  \]
+  Calculando diretamente o trabalho do atrito, $\mu_c(P - F\sin\theta)\,l \approx 67{,}42$ J, confirmando que ele absorve exatamente o trabalho de $\mathbf F$.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{W = \dfrac{\mu_cPl}{1 + \mu_c\tan\theta}}
+\]
+Todo esse trabalho é dissipado pelo atrito, convertendo-se em calor, pois a energia cinética do bloco permanece constante.
+
+\end{document}

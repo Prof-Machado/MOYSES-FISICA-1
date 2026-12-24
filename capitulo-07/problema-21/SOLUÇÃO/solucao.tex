@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 7 · Problema 7.21}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma escada rolante conecta dois andares de uma loja, situados a $7{,}5$ m de desnível vertical. A escada tem $12$ m de comprimento total e se desloca a $0{,}60$ m/s. Pede-se: (a) a potência mínima que o motor deve fornecer para transportar até $100$ pessoas por minuto, cada uma com massa média de $70$ kg; (b) o trabalho que o motor realiza sobre um homem de $70$ kg que sobe a escada andando, levando $10$ s para completar o percurso; (c) se, ao chegar à metade da escada, o homem passa a descer os degraus de modo a permanecer sempre na mesma altura (no meio da escada), se isso exige trabalho do motor e, em caso afirmativo, com que potência.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Potência mínima do motor (item a).} Para erguer $100$ pessoas por minuto, cada uma de massa $m=70$ kg, até a altura total $H=7{,}5$ m, o motor deve fornecer, em média, uma potência igual à taxa de aumento de energia potencial gravitacional dessas pessoas:
+  \[
+  P_a = \frac{100\times m\times g\times H}{60\ \text{s}} = \frac{100\times70\times9{,}8\times7{,}5}{60} \approx 8{,}58\times10^{3}\ \text{W}.
+  \]
+
+  \item \textbf{Velocidade vertical de um degrau.} A escada se move a $0{,}60$ m/s ao longo de seu comprimento total de $12$ m, que corresponde a uma subida vertical de $7{,}5$ m. A componente vertical dessa velocidade é proporcional à razão entre altura e comprimento:
+  \[
+  v_z = 0{,}60\times\frac{7{,}5}{12} = 0{,}375\ \text{m/s}.
+  \]
+
+  \item \textbf{Potência do motor sobre o homem parado num degrau (item b, parte 1).} Enquanto o degrau sustenta o peso do homem e sobe verticalmente com velocidade $v_z$, a potência que o motor fornece a ele é
+  \[
+  P = mg\,v_z = (70)(9{,}8)(0{,}375) \approx 257{,}25\ \text{W}.
+  \]
+  Essa potência é a mesma quer o homem fique parado sobre um degrau, quer ele também ande sobre os degraus — o que muda é apenas o trabalho adicional realizado pelas próprias pernas dele, não computado aqui.
+
+  \item \textbf{Trabalho do motor em 10 s (item b, parte 2).} Como o homem permanece sobre a escada (sustentado por ela, subindo com ela verticalmente a $v_z$) durante os $10$ s de sua travessia, o trabalho realizado pelo motor sobre ele nesse intervalo é
+  \[
+  W = P\times10\ \text{s} = 257{,}25\times10 \approx 2{,}57\times10^{3}\ \text{J}.
+  \]
+  O restante da subida total do homem (que se desloca mais rápido que a própria escada, pois também caminha) é realizado pelo trabalho muscular das próprias pernas, não pelo motor.
+
+  \item \textbf{Situação do item (c).} Se, a partir da metade da escada, o homem passa a descer os degraus no mesmo ritmo em que a escada sobe, de modo a permanecer sempre na mesma altura absoluta (no meio do percurso), ele continua, a cada instante, apoiado sobre um degrau que sobe verticalmente com velocidade $v_z$. O degrau continua sustentando integralmente o peso do homem e realizando sobre ele o mesmo trabalho por unidade de tempo que antes — a diferença é que agora essa energia fornecida pelo motor é inteiramente "consumida" pelo homem ao descer os degraus (ele desce exatamente ao ritmo em que a escada sobe, mantendo-se à mesma altura). Portanto, sim, o motor continua realizando trabalho sobre o homem, com a mesma potência calculada acima:
+  \[
+  P = mg\,v_z \approx 257\ \text{W}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{
+\begin{array}{l}
+\text{(a) } P_a \approx 8{,}58\times10^{3}\ \text{W} \\[4pt]
+\text{(b) } W \approx 2{,}57\times10^{3}\ \text{J} \\[4pt]
+\text{(c) sim, } P \approx 257\ \text{W}
+\end{array}}
+\]
+
+\end{document}

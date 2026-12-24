@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 7 · Problema 7.6}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um pequeno corpo de massa $m = 300$ g está enfiado, sem atrito, num aro circular de raio $R = 1$ m, contido num plano vertical. Esse corpo é mantido preso a uma mola de constante elástica $k = 200$ N/m, cuja outra extremidade está fixa no ponto mais alto $C$ do aro. Quando a mola está relaxada, o corpo repousa no ponto mais baixo $B$ do aro. Erguendo o corpo até o ponto $A$, que forma um ângulo de $60^\circ$ com $B$ (medido a partir do centro $O$ do aro), e soltando-o em seguida a partir do repouso, pergunta-se com que velocidade o corpo chega a $B$.
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Comprimento natural da mola.} Como $C$ e $B$ são extremos de um diâmetro do aro, a distância entre eles é
+  \[
+  l_0 = CB = 2R = 2{,}0\ \text{m},
+  \]
+  que é o comprimento relaxado da mola.
+
+  \item \textbf{Geometria do ponto $A$.} Colocando o centro $O$ na origem, com $C = (0,R)$ no topo e $B = (0,-R)$ no fundo, o ponto $A$, a $60^\circ$ de $B$ medido em $O$, tem coordenadas
+  \[
+  A = \left(R\sin60^\circ,\ -R\cos60^\circ\right).
+  \]
+  A distância de $C$ a $A$ é, pela lei dos cossenos aplicada ao triângulo $OCA$ (ângulo $COA = 180^\circ - 60^\circ = 120^\circ$),
+  \[
+  CA = \sqrt{R^2+R^2-2R^2\cos120^\circ} = R\sqrt{2+1} = R\sqrt3.
+  \]
+  Numericamente, $CA = \sqrt3 \approx 1{,}732$ m.
+
+  \item \textbf{Deformação da mola em $A$.} Como $CA < l_0 = 2$ m, a mola está comprimida:
+  \[
+  \Delta l = l_0 - CA = 2 - \sqrt3 \approx 0{,}268\ \text{m}.
+  \]
+
+  \item \textbf{Altura de $A$ acima de $B$.} Medindo a partir de $B$,
+  \[
+  h = R(1-\cos60^\circ) = R\left(1-\tfrac12\right) = \tfrac{R}{2} = 0{,}5\ \text{m}.
+  \]
+
+  \item \textbf{Conservação de energia de $A$ até $B$.} Partindo do repouso em $A$, a energia potencial elástica armazenada na mola comprimida mais a energia potencial gravitacional disponível convertem-se integralmente em energia cinética em $B$ (sem atrito):
+  \[
+  \tfrac12mv_B^2 = \tfrac12k\,(\Delta l)^2 + mgh.
+  \]
+
+  \item \textbf{Substituição numérica.}
+  \[
+  \tfrac12k(\Delta l)^2 = \tfrac12(200)(0{,}268)^2 \approx 7{,}18\ \text{J}, \qquad mgh = (0{,}3)(9{,}8)(0{,}5) \approx 1{,}47\ \text{J}.
+  \]
+  \[
+  \tfrac12mv_B^2 \approx 7{,}18+1{,}47 = 8{,}65\ \text{J}.
+  \]
+
+  \item \textbf{Isolando $v_B$.}
+  \[
+  v_B = \sqrt{\frac{2(8{,}65)}{0{,}3}} \approx 7{,}59\ \text{m/s}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v_B \approx 7{,}59\ \text{m/s}}
+\]
+
+\end{document}
