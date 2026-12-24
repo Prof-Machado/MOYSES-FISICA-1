@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 6 · Problema 6.5}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um menino pretende acertar, com um estilingue, um pássaro pousado num galho que está $5$ m à frente dele e $2$ m acima da altura do seu braço. O estilingue tem dois elásticos iguais, cada um deformando-se $1$ cm para cada $1$ N de força aplicada. Ele mira numa direção que faz $30^\circ$ com a horizontal e usa um pedregulho de $50$ g de massa. De que comprimento ele precisa puxar os elásticos para que o pedregulho chegue exatamente à posição do pássaro?
+
+\section*{Solução}
+\begin{enumerate}
+  \item \textbf{Velocidade de lançamento necessária.} Tratando o pedregulho como projétil lançado da origem com velocidade $v_0$ e ângulo $30^\circ$, sua trajetória satisfaz
+  \[
+  y = x\tan\theta - \frac{g x^2}{2v_0^2\cos^2\theta}.
+  \]
+  Impondo que, em $x=5$ m, a altura seja $y=2$ m, com $\theta=30^\circ$:
+  \[
+  2 = 5\tan30^\circ - \frac{9{,}8\,(5)^2}{2v_0^2\cos^230^\circ}.
+  \]
+  Isolando $v_0^2$,
+  \[
+  v_0^2 = \frac{g(5)^2}{2\cos^230^\circ\,(5\tan30^\circ - 2)}.
+  \]
+  Numericamente, $5\tan30^\circ \approx 2{,}887$ m, $5\tan30^\circ - 2 \approx 0{,}887$ m, e $\cos^230^\circ = 0{,}75$:
+  \[
+  v_0^2 = \frac{9{,}8\times25}{2(0{,}75)(0{,}887)} \approx \frac{245}{1{,}330} \approx 184\ \text{m}^2/\text{s}^2 \quad\Longrightarrow\quad v_0 \approx 13{,}6\ \text{m/s}.
+  \]
+
+  \item \textbf{Rigidez equivalente do estilingue.} Cada elástico se comporta como mola de constante $k_1 = 1\ \text{N}/1\ \text{cm} = 100$ N/m. Como os dois elásticos atuam lado a lado (em paralelo), suas constantes se somam:
+  \[
+  k_{tot} = 2k_1 = 200\ \text{N/m}.
+  \]
+
+  \item \textbf{Conservação de energia no disparo.} Toda a energia elástica armazenada ao esticar os elásticos de uma distância $x$ se converte em energia cinética do pedregulho, de massa $m=0{,}05$ kg:
+  \[
+  \tfrac12k_{tot}x^2 = \tfrac12mv_0^2 \quad\Longrightarrow\quad x = v_0\sqrt{\frac{m}{k_{tot}}}.
+  \]
+
+  \item \textbf{Substituição numérica.} Com $v_0\approx13{,}6$ m/s, $m=0{,}05$ kg e $k_{tot}=200$ N/m,
+  \[
+  x = 13{,}6\sqrt{\frac{0{,}05}{200}} = 13{,}6\sqrt{2{,}5\times10^{-4}} \approx 13{,}6\times0{,}0158 \approx 0{,}215\ \text{m} = 21{,}5\ \text{cm}.
+  \]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{x \approx 21{,}5\ \text{cm}}
+\]
+
+\end{document}
