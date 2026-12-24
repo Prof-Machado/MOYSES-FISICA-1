@@ -31,6 +31,10 @@ Superfície da copa: 113 m²
 N = 1.1e+05 folhas  ->  ordem de grandeza 10^5
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

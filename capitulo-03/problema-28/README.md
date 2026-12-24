@@ -26,6 +26,10 @@ $$|\vec r|^2 = \tfrac12\left[(28t-40)^2 + (4t+40)^2\right],\qquad \frac{d|\vec r
 t = 1.200 h -> 9 h 12 min; d min = 32.00 milhas = 59.3 km
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

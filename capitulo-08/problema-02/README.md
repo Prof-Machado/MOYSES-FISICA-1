@@ -26,6 +26,10 @@ $$V = \frac{0{,}015\times800}{2} = 6\ \text{m/s}$$
 (a) V = 6.00 m/s; (b) I = 12.0 N.s; (c) F = 240 N = 24.5 kgf
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

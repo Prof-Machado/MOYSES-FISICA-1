@@ -28,6 +28,10 @@ m = 0.1: a = 1.9608, T = 9.8039  (F = 10.0)
 m = 0.001: a = 1.9996, T = 9.9980  (F = 10.0)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

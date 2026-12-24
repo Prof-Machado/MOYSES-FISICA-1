@@ -38,6 +38,10 @@ V = 6.3e+05 m³ (cubo de 86 m de lado)
 h = 6.9e+07 m = 7e+04 km
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

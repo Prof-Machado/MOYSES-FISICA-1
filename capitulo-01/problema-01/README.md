@@ -28,6 +28,10 @@ $$N = n\,A = 200 \times 630 \approx 1{,}3\times10^{5}$$
 N = 1.3e+05 fios  ->  ordem de grandeza 10^5
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

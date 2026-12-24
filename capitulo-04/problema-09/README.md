@@ -20,6 +20,10 @@ $$v^2 = 2aL = 2g\,\frac{25}{100}\,(100) = 2g(25) \Rightarrow v = \sqrt{490} = 22
 v = 22.14 m/s = 79.7 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -26,6 +26,10 @@ $$\tan\theta = \frac{2940}{1697} = \sqrt3 \Rightarrow \theta = 60^\circ,\qquad T
 T1 = 1960 N, T2 = 1697 N, T3 = 3395 N, theta = 60.00 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

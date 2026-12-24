@@ -24,6 +24,10 @@ São **os mesmos valores** da órbita rasante do Problema 2: o movimento no tún
 T = 5066 s = 84.4 min; v = 7.90 km/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -27,6 +27,10 @@ Uma partícula move-se ao longo de $x$ sob a força $F(x) = -kx + Kx^2$, com $k 
 U(2/3) = 14.81 J; U(-1/3) = 14.81 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

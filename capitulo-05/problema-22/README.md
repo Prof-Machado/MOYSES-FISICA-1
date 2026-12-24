@@ -24,6 +24,10 @@ $$|\Delta y| = r - \sqrt{r^2 - x^2} = 1{,}044 - 0{,}917 = 0{,}127\ \text{m} \app
 r = 1.0443 m; deflexão em x = 0,5 m: -12.75 cm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

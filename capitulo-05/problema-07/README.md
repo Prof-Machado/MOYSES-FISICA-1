@@ -24,6 +24,10 @@ Um bloco é lançado para cima, a 5 m/s, sobre uma rampa de 45°. O coeficiente 
 a_sub = 9.009, a_desc = 4.851; d = 1.388 m, ts = 0.555 s, td = 0.756 s, v = 3.67 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

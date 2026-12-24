@@ -24,6 +24,10 @@ $$\mu = \frac{3\pi}{6{,}67\times10^{-11}\times(3{,}16\times10^{7})^2\times(4{,}8
 alfa = 4.7997e-03 rad; mu = 1283 kg/m3
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

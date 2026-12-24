@@ -28,6 +28,10 @@ $$\Delta t = \frac{T}{2} = 0{,}64\ \text{s}$$
 v0 = 6.26 m/s, voo = 1.28 s, intervalo = 0.64 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

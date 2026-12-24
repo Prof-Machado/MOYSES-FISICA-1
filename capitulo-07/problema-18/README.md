@@ -24,6 +24,10 @@ $$T_B - T_A = 3mg = 4{,}41 \Rightarrow m = \frac{4{,}41}{3(9{,}8)} = 0{,}15\ \te
 vB = 7.00 m/s; m = 0.150 kg; TB - TA = 4.41 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

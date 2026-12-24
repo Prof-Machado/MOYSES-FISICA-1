@@ -25,6 +25,10 @@ $$v_1 = 200\ \text{m/s},\quad v_2 = 100\ \text{m/s},\quad v_3 = 173\ \text{m/s}$
 v1 = 200.0, v2 = 100.0, v3 = 173.2 m/s; momento total = [0. 0.]
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

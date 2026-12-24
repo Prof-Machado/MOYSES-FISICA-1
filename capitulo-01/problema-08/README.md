@@ -32,6 +32,10 @@ $$\frac{\rho_U}{\rho_{nuc}} \approx 2\times10^{-44}$$
 (c) rho_U = 5.0e-27 kg/m³, rho_nuc = 2.3e+17 kg/m³, razão = 2e-44
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -26,6 +26,10 @@ h = 0.01: [F(x+h)-F(x)]/h = 1.96569  (f(x) = 1.96232)
 h = 0.001: [F(x+h)-F(x)]/h = 1.96266  (f(x) = 1.96232)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

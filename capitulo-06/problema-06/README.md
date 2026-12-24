@@ -22,6 +22,10 @@ $$mg(1 + y) = \tfrac12ky^2 \Rightarrow 245y^2 - 4{,}9y - 4{,}9 = 0 \Rightarrow y
 k = 490 N/m; y = 15.2 cm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

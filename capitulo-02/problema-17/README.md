@@ -25,6 +25,10 @@ $$s = \tfrac12(10)(12) + \tfrac12(2)(12) = 60 + 12 = 72\ \text{m}$$
 (c) x(12) = 48.0 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

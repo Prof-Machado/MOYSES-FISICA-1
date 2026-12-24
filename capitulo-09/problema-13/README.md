@@ -30,6 +30,10 @@ $$\tan\varphi = -\frac{v_1\sin45°}{v - v_1\cos45°} \Rightarrow \varphi = -57{,
 v1 = 0.8593 v; v2 = 0.3617 v; phi = -57.1 graus; energia: 1.000000
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

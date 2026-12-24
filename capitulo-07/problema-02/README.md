@@ -22,6 +22,10 @@ A rapidez não muda: a partícula descreve um círculo com velocidade de módulo
 F . v = 0.0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

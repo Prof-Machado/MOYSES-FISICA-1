@@ -25,6 +25,10 @@ $$0 = 1{,}5 + x\tan30^\circ - \frac{g\,x^2}{2v_0^2\cos^2 30^\circ}$$
 (b) H = 3.35 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

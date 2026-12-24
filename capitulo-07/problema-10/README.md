@@ -28,6 +28,10 @@ $$l_{min} = l_0,\qquad l_{max} = l_0 + 2\sqrt3\,mg/k$$
 exemplo: l_eq = 0.3849 m; U(l0) = -0.50922, U(lmax) = -0.50922 (iguais); l entre 0.3 e 0.4697 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

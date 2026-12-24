@@ -26,6 +26,10 @@ Com $v_1 = 1{,}25$ m/s: $\ 4059\,s_1 = 3125 + 1562{,}5 \Rightarrow s_1 = 1{,}15$
 força líquida por metro = 4059.3 N; energia cinética = 4687.5 J; s1 = 1.155 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

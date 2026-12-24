@@ -24,6 +24,10 @@ Terra: t = 499 s
 Plutão: t = 1.97e+04 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

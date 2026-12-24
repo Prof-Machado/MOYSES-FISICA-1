@@ -26,6 +26,10 @@ Seis vezes mais do que o motorista alegou.
 V = 11.11 m/s; v = 16.67 m/s = 60.0 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

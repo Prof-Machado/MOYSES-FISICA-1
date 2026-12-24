@@ -26,6 +26,10 @@ linear, de zero na face interna até o valor da face externa.
 b = 1,05a: exato = 0.5989; linear 4pi(r-a) = 0.6283
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

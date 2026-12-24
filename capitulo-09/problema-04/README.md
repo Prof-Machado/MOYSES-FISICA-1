@@ -30,6 +30,10 @@ $$Q = T_f - T_i = \tfrac{1}{2}\mu\,(v_{rf}^2 - v_{ri}^2)$$
 T = 4.979381; T' + MV²/2 = 4.979381; T' = 1.643281 = mu vr²/2 = 1.643281
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

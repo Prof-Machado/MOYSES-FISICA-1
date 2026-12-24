@@ -26,6 +26,10 @@ $$660\times10 + 60\times15{,}4 = 720\,V_f \Rightarrow V_f = 10{,}45\ \text{m/s}$
 trás: 9.40 m/s; mocinho: 15.40 m/s; frente: 10.450 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

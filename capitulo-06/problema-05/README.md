@@ -24,6 +24,10 @@ $$\tfrac12k_{tot}x^2 = \tfrac12mv_0^2 \Rightarrow x = v_0\sqrt{\frac{m}{k_{tot}}
 v0 = 13.57 m/s; x = 21.5 cm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

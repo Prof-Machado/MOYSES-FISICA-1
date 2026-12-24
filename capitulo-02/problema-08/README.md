@@ -27,6 +27,10 @@ v mínima = 10.5 m/s = 37.8 km/h
 v máxima = 17.3 m/s = 62.4 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

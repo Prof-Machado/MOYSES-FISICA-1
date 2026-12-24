@@ -26,6 +26,10 @@ $$\tau = \frac{2l}{v} = l\sqrt{\frac{2m}{E - V_0}}$$
 exemplo: v = 2.000, 2l/v = 2.0000, l*sqrt(2m/(E-V0)) = 2.0000
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

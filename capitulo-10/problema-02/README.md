@@ -26,6 +26,10 @@ $$T^2 = \frac{4\pi^2R^3}{G\cdot\tfrac{4}{3}\pi R^3\rho} = \frac{3\pi}{G\rho}$$
 T = 5059 s = 84.3 min; v = 7.91 km/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

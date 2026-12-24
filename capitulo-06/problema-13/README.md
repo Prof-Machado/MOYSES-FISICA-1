@@ -23,6 +23,10 @@ $$x = 0{,}074\ \text{m} = 7{,}4\ \text{cm}$$
 (a) x = 7.41 cm; (b) kx = 18.5 N < 29.4 N; (c) 1.814 J de 2.5 J = 72.6%
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

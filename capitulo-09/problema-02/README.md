@@ -26,6 +26,10 @@ Do ar para a água $n_{12} \approx 1{,}33 > 1$, então o modelo exigiria $v_2 > 
 theta2 = 28.90 graus; sin t1/sin t2 = 1.330 = v2/v1 = 1.330
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

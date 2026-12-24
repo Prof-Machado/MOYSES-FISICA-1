@@ -34,6 +34,10 @@ theta = 150.0 graus: |a+b| = 1.615  (entre 1.0 e 5.0)
 theta = 180.0 graus: |a+b| = 1.000  (entre 1.0 e 5.0)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

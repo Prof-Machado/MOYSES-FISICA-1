@@ -22,6 +22,10 @@ $$F = ma = 0{,}020\times1{,}25\times10^{6} = 2{,}5\times10^{4}\ \text{N} = \frac
 F = 25000 N = 2551 kgf
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -38,6 +38,10 @@ N_a = 3\,\frac{m}{M}\,N_A = 3\times\frac{1{,}7\times10^{-4}}{60}\times6{,}02\tim
 N_a / N_g = 475
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

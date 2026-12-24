@@ -26,6 +26,10 @@ $$\mathbf R_{CM} = \frac13\sum \mathbf r_i = \left(\frac56,\ \frac12,\ \frac16\r
 CM = [0.8333 0.5    0.1667]
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

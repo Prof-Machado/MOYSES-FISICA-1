@@ -24,6 +24,10 @@ A tensão é ≈ 17 vezes o peso do acrobata: corda quase reta exige tensão eno
 sen(alfa) = 0.03, T = 9800 N = 1000 kgf = 16.7 pesos
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

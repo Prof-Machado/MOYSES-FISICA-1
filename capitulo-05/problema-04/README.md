@@ -24,6 +24,10 @@ $$\frac{kq^2}{r^2} = F_e \Rightarrow q = r\sqrt{\frac{F_e}{k}} = 0{,}30\sqrt{\fr
 r = 0.30 m, F = 2.829e-03 N, q = 1.68e-07 C
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

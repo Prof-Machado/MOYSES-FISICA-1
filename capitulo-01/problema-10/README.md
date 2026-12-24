@@ -34,6 +34,10 @@ N = 1.1e+44 moléculas na atmosfera
 <k> = 1.7  ->  P(pelo menos 1) = 0.82
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

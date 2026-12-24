@@ -24,6 +24,10 @@ $$a = \frac{F}{M} - g = \frac{3{,}4\times10^{7}}{2{,}8\times10^{6}} - 9{,}8 = 2{
 dm/dt = 14000 kg/s; (a) ve = 2429 m/s; (b) a = 2.343 m/s2
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

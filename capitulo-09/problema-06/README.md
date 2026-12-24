@@ -32,6 +32,10 @@ Comparando com (a): $\dfrac{16\lambda}{(1+\sqrt\lambda)^4} \ge \dfrac{4\lambda}{
 lambda = 9: f direto = 0.360; f com m'' ótimo = 0.562; m'' ótimo numérico = 3.006 (sqrt 9 = 3)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

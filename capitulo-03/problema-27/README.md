@@ -27,6 +27,10 @@ As duas levam **30 min**: nenhuma é mais vantajosa.
 (b) direto 30 min; remar e andar 30 min
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

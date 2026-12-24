@@ -26,6 +26,10 @@ Na própria parábola as duas soluções coincidem; acima dela, nenhuma trajetó
 ponto (6.0, 2.0) abaixo da parábola (3.34 m): ângulos [68.75 39.68]
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

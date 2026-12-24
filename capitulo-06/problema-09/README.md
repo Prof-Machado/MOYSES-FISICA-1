@@ -24,6 +24,10 @@ $$x - \frac{mg}{k} \ge \frac{mg}{k} \Rightarrow x_{min} = \frac{2mg}{k}$$
 exemplo m=0.1, k=50.0: compressão = 0.0196 m; x_min = 0.0392 m; alongamento no topo = 0.0196 m -> força 0.980 N = mg = 0.980 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

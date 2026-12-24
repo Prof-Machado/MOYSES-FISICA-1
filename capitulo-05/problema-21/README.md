@@ -22,6 +22,10 @@ $$v = \sqrt{\frac{2eV}{m_e}} = 9{,}4\times10^{6}\ \text{m/s},\qquad r = \frac{m_
 omega = 8.794e+06 rad/s, f = 1.400e+06 Hz, v = 9.377e+06 m/s, r = 1.066 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

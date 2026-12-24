@@ -26,6 +26,10 @@ N_Pb/N_U = 0.2501
 t = 1.449e+09 anos
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

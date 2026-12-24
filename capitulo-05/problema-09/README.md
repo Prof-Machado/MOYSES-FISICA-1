@@ -24,6 +24,10 @@ Substituindo: $T = m(g + a) = mg\,\dfrac{2M}{M+m} = \dfrac{2mM}{M+m}\,g\ \ \blac
 a = 1.960, T = 23.520; conferência: Mg - T = 5.880 = Ma = 5.880
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

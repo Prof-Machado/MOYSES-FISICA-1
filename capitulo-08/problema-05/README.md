@@ -22,6 +22,10 @@ A proa fica a 1 m da margem; o braço alcança 0,8 m: **não consegue**, faltam 
 recuo da canoa = 1.00 m; falta = 20 cm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

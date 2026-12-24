@@ -22,6 +22,10 @@ dirigida para o centro $O$ do anel.
 D = 1,3a: soma dos elementos = 0.294656; fórmula = 0.294656; máximo em D = a/sqrt2 = 0.702
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

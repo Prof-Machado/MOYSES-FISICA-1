@@ -24,6 +24,10 @@ Compare a mesma altura na subida e na descida: a pedra perdeu energia com o atri
 subida 1.407 s, descida 1.835 s, altura máx 12.43 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -20,6 +20,10 @@ $$M_L = \frac{4\pi^2(1{,}851\times10^{6})^3}{6{,}67\times10^{-11}\times7140^2} =
 M = 7.363e+22 kg
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -41,6 +41,10 @@ consumo por pessoa = 0.236 L/min
 t = 89 min = 1.5 h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

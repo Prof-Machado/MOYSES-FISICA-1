@@ -28,6 +28,10 @@ $$a_1 = 0{,}2g = 1{,}96\ \text{m/s}^2\ (\uparrow),\quad a_2 = -0{,}6g = 5{,}88\ 
 a1 = 1.96, a2 = -5.88, a3 = 1.96 m/s² (+ para cima); T = 11.76 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

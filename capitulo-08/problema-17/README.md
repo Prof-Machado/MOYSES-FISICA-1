@@ -20,6 +20,10 @@ $$W = \frac{m}{l}h\,g\,\frac{h}{2} = \frac{mg}{l}\,\frac{h^2}{2}$$
 integral = 0.88200 J; fórmula = 0.88200 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

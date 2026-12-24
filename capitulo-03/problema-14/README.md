@@ -32,6 +32,10 @@ theta = 28.5 graus: vx = 13.18, vy = -3.99, tau = 0.323 s, dv min = 3.85 m/s
 theta = 68.3 graus: vx = 5.54, vy = -12.61, tau = 0.136 s, dv min = 35.03 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -28,6 +28,10 @@ v no 3º andar = 37.55 m/s
 (b) v = 42.4 m/s = 153 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

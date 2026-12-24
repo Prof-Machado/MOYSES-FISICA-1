@@ -22,6 +22,10 @@ que é $GmM/d^2$ com $\ d = \sqrt{D(D - L)}$.
 F numérica = 0.333333; GmM/D(D-L) = 0.333333
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -24,6 +24,10 @@ $$d = \frac{V^2}{2\mu_cg} = \frac{2{,}6^2}{2\times0{,}7\times9{,}8} = 0{,}49\ \t
 (a) V = 2.598 m/s; (b) d = 0.492 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

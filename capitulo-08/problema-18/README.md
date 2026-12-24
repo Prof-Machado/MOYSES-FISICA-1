@@ -28,6 +28,10 @@ Movimento **uniformemente acelerado**, para baixo, com aceleração $g/4$.
 v(3 s) numérico = -7.350 m/s; -g/4 * 3 = -7.350 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

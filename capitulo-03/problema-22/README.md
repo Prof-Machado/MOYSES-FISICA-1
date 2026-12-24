@@ -24,6 +24,10 @@ Roda menor: $\omega_2 = v/R_2 = 33{,}9/0{,}20 = 170$ rad/s (1620 rpm).
 w1 = 113.1 rad/s; v = 33.93 m/s; w2 = 169.6 rad/s = 1620 rpm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

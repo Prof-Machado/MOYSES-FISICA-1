@@ -24,6 +24,10 @@ $$v_1 = m_2\sqrt{\frac{2G}{M}\left(\frac1r - \frac{1}{r_0}\right)},\qquad v_2 = 
 r = 4.0000: v1 = 1.0351 (fórmula 1.0351); v2 = 0.4140 (fórmula 0.4140)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

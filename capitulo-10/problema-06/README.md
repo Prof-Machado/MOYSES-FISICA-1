@@ -26,6 +26,10 @@ $$\frac{M_g}{M_s} = \frac{4{,}7\times10^{20}\times(155)^2}{1{,}5\times10^{11}\ti
 (a) vg = 154.9 km/s; (b) Mg/Ms = 8.55e+10
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

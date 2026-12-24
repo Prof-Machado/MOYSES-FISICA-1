@@ -23,6 +23,10 @@ Rotação (Belém): v = 464.9 m/s, a = 3.390e-02 m/s² = 0.346% de g
 Translação: v = 2.978e+04 m/s, a = 5.929e-03 m/s² = 0.061% de g
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

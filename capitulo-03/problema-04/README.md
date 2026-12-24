@@ -22,6 +22,10 @@ O produto escalar é nulo: o ângulo é $90^\circ$ (as diagonais de um losango s
 ângulo = 90.0000 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -28,6 +28,10 @@ No solo: $v_y = g(3) = 29{,}4$ m/s e $\tan30^\circ = v_x/v_y$.
 (a) 16.97 m/s = 61.1 km/h; (b) 44.1 m; (c) 50.9 m; (d) 33.9 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

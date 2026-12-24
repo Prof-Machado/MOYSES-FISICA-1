@@ -24,6 +24,10 @@ $$D = 245{,}9 - 142{,}0 \approx 104\ \text{m}$$
 t = 5.679 s; bomba 245.9 m; carro 142.0 m; D = 103.9 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -25,6 +25,10 @@ m' = 0.05: a = 0.46667 (aprox 0.49000), T = 0.46667 (peso 0.49000)
 m' = 0.005: a = 0.04876 (aprox 0.04900), T = 0.04876 (peso 0.04900)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -22,6 +22,10 @@ $$h = d\sin\theta = 1\times0{,}0707 \approx 7{,}1\ \text{cm}$$
 tan = 0.0709; h = 7.07 cm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

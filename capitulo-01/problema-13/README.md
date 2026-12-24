@@ -24,6 +24,10 @@ $$1-\frac{N}{N_0} \approx 0{,}79 = 79\,\%$$
 resta 0.214, desintegrou 0.786
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

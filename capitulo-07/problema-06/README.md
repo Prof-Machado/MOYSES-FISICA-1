@@ -24,6 +24,10 @@ $$v_B = \sqrt{\frac{2(8{,}65)}{0{,}3}} = 7{,}59\ \text{m/s}$$
 CA = 1.7321 m, compressão = 0.2679 m; Uel = 7.180 J, Ug = 1.470 J; v = 7.59 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -26,6 +26,10 @@ $$\tfrac12mv^2 - \frac{GMm}{R} = -\frac{GMm}{r} \Rightarrow v = \sqrt{2GM\left(\
 (a) r = 42240 km = 6.63 R_T; (b) v = 10.31 km/s (com velocidade orbital: 10.76 km/s)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -27,6 +27,10 @@ t queda = 1.944 s, t som = 0.056 s
 h = 18.5 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -23,6 +23,10 @@ r = 7.0e+06: E/U = 0.500; v*sqrt(r) = 2.000e+07
 r = 2.8e+07: E/U = 0.500; v*sqrt(r) = 2.000e+07
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

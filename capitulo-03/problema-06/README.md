@@ -26,6 +26,10 @@ Eixos: $x$ leste, $y$ norte, $z$ para cima. $\vec d = (100,\ -100,\ 100)$ m.
 (c) projeção (100, -100): sudeste
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

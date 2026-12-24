@@ -29,6 +29,10 @@ t_T = 24000 s, t_L = 72 s
 soneca máxima = 23928 s = 6 h 38 min 48 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

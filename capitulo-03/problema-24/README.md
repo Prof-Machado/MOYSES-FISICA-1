@@ -31,6 +31,10 @@ $$\bar{\vec a} = \frac{\vec v_1 - \vec v_0}{10} = (2{,}82;\ 4{,}94)\ \text{m/s}^
 (b) phi = 47.7 graus; a média = (2.82, 4.93) m/s², |a| = 5.68, 60.3 graus do leste
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

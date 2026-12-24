@@ -34,6 +34,10 @@ $$\frac{mL}{M} = \frac{EL}{Mc^2} \Rightarrow E = mc^2$$
 V = -4.00e-03 m/s; dX = -1.00e-04 m; dx = 1.00e-04 m; soma = 0.0e+00
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

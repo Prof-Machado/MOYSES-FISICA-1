@@ -30,6 +30,10 @@ Comprimento típico de um carro: 4 m.
 90 km/h: d = 69.6 m = 17.4 carros
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

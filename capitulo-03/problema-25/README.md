@@ -24,6 +24,10 @@ $$\tan14^\circ = \frac{w}{120} \Rightarrow w = 120\tan14^\circ = 29{,}9\ \text{k
 w = 29.9 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

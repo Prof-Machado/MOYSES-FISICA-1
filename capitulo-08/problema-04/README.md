@@ -33,6 +33,10 @@ $$\mathbf p' = (4{,}43;\ 25{,}11)\ \text{kg·m/s}$$
 (a) 10.0 graus a E do N; (b) v = 0.490 m/s; (c) dp = [8.86 0.  ]; (d) v_bola = [8.86 0.  ] m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

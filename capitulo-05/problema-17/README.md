@@ -20,6 +20,10 @@ $$v_{max} = \sqrt{\mu g R} = \sqrt{0{,}6\times9{,}8\times30} = 13{,}3\ \text{m/s
 v = 13.28 m/s = 47.8 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

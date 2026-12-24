@@ -20,6 +20,10 @@ $$\omega_{min} = \sqrt{\frac{g}{\mu R}} = \sqrt{\frac{9{,}8}{0{,}5\times2}} = 3{
 omega = 3.130 rad/s = 29.9 rpm
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -28,6 +28,10 @@ A tabela indica de 24 000 a 40 000 km/h ($1{,}6\times10^{4}$ km/h); a diferença
 dm/dt = 221.1 kg/s; (a) ve = 3990 m/s; (b) dv = 5709 m/s = 20551 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

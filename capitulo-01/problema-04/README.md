@@ -31,6 +31,10 @@ V = 1e+04 m³, gota v = 4.2e-09 m³
 N = 2.4e+12 gotas  ->  ordem de grandeza 10^12
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

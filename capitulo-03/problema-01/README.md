@@ -31,6 +31,10 @@ v0 = 30: t* = 1.118 s, y_bala = y_macaco = 8.88 m
 v0 = 22: t* = 1.525 s, y_bala = y_macaco = 3.61 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -28,6 +28,10 @@ $$d = \frac{V^2}{2\mu_cg} = \frac{14{,}0^2}{2\times0{,}5\times9{,}8} = 19{,}9\ \
 theta = 63.4 graus ao N de E; V = 13.98 m/s; d = 19.9 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

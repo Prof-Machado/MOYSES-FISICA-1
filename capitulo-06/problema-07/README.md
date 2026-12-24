@@ -30,6 +30,10 @@ x = 6: W = 0.00 J, v = 3.000 m/s
 x = 7: W = 1.00 J, v = 3.162 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

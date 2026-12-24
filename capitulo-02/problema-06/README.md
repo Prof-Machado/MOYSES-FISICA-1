@@ -24,6 +24,10 @@ v(t) = (b/2) t² = 0,25 t²
 v(10) = 25 m/s, x(10) = 83.3 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

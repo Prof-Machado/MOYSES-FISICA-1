@@ -26,6 +26,10 @@ minutos: omega = 1.745e-03 rad/s
 horas: omega = 1.454e-04 rad/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

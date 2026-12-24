@@ -31,6 +31,10 @@ alcance = 17.44 m, T = 4.04 s, vh = 4.32 m/s
 (c) T = 4.04 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

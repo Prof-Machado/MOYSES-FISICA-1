@@ -25,6 +25,10 @@ $$\delta W = m_2g\,\delta s\sin\theta_2 - m_1g\,\delta s\sin\theta_1 = 0 \Righta
 (b) m2 = 1.7321: dW = 0.00e+00
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

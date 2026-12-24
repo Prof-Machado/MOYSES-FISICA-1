@@ -30,6 +30,10 @@ Lados: (1) $y = 0$, $x: 0\to1$; (2) $x = 1$, $y: 0\to1$; (3) $y = 1$, $x: 1\to0$
 W1 = -20.0000 J, W2 = 0.0000 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

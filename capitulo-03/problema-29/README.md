@@ -29,6 +29,10 @@ A trajetória relativa é a **reta** $x + y = 2$ (gráfico).
 (c) d min = 1.414 km em t = 1.00 min
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

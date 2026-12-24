@@ -24,6 +24,10 @@ $$3 = 2{,}71\,t + 4{,}9\,t^2 \Rightarrow t = 0{,}553\ \text{s},\qquad x = v_x t 
 v = 5.422 m/s, t = 0.553 s, x = 2.60 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

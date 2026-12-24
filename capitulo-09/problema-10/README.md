@@ -28,6 +28,10 @@ O cliente leva cerca de **33 g a menos** do que pediu.
 v = 3.834 m/s; vazão = 83.64 g/s; creme = 167.3 g
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

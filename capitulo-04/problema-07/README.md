@@ -30,6 +30,10 @@ Pela 3ª lei, a pulga empurra o solo com essa força: ≈ **500 vezes o seu peso
 N = 501 mg = 1.00e-03 kgf
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -24,6 +24,10 @@ theta = 90: v = 3.130 m/s (R = 0.5 m)
 theta = 180: v = 4.427 m/s (R = 0.5 m)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

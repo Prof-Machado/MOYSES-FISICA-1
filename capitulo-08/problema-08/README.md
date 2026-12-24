@@ -28,6 +28,10 @@ $$x_2 = 50 + 31{,}0\times2{,}26 = 120\ \text{m}$$
 vx = 22.14; T = 2.259 s; v1 = 17.71; v2 = 30.99; (a) x2 = 120.0 m; (b) -4.43 e 8.85 m/s; (c) E = 2.940 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

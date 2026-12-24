@@ -27,6 +27,10 @@ theta1 = 36.87, theta2 = 53.13 graus
 horizontal: 1.2000 = 1.2000; vertical: 2.5000 = 2.5
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

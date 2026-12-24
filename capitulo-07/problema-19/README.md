@@ -28,6 +28,10 @@ Distância da parede (base do domo em $x = 3$ m): $\approx 0{,}37$ m.
 (a) y0 = 2.00 m; (b) v0 = 4.43 m/s, t = 0.385 s, x = 3.374 m, d = 0.374 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

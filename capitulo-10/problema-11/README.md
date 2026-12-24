@@ -22,6 +22,10 @@ Uns 0,24 gf: imperceptível no dia a dia.
 m = 5916.7 kg; F = 2.335e-03 N = 2.383e-04 kgf
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

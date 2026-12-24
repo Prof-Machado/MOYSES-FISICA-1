@@ -24,6 +24,10 @@ $$\mathbf R = \frac{1\cdot(\tfrac12,\tfrac12) - \tfrac14(\tfrac12,\tfrac56)}{1 -
 (a) [0.5    0.3889]; (b) [0.5    0.3889]; 7/18 = 0.3889
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -26,6 +26,10 @@ O método não precisa conhecer $v_0$.
 t1 = 0.5324 s, t2 = 1.9166 s  ->  2z/(t1 t2) = 9.8000 = g
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

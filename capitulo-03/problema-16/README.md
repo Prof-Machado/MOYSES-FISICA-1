@@ -24,6 +24,10 @@ $$OP = R + v_x t_2 = R + R\sqrt{\frac{h+d}{h}} = R\left(1 + \sqrt{1 + \frac dh}\
 exemplo R=1000.0, h=400.0, d=100.0: simulação OP = 2118.03 m; fórmula = 2118.03 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

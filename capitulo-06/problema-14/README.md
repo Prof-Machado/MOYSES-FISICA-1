@@ -20,6 +20,10 @@ $$2gl(\cos\theta - 0{,}5) = \frac{gl}{4} \Rightarrow \cos\theta = 0{,}625 \Right
 cos theta = 0.625; theta = 51.32 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

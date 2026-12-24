@@ -24,6 +24,10 @@ A energia cinética não muda, então $W$ é exatamente igual ao trabalho (negat
 F = 37.197 N; W = 67.424 J; fórmula = 67.424; atrito mu*N*l = 67.424 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

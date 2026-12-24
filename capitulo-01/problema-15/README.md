@@ -27,6 +27,10 @@ $$\cos\theta = \frac{d_L}{d_S}\quad\Rightarrow\quad \frac{d_S}{d_L} = \frac{1}{\
 (b) theta real = 89.85 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

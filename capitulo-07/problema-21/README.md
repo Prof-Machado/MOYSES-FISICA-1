@@ -24,6 +24,10 @@ $$W = 257\times10 = 2{,}57\times10^{3}\ \text{J}$$
 (a) 8575.0 W; (b) P = 257.25 W, W = 2572.5 J; (c) 257 W
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -23,6 +23,10 @@ t = 3.50 s, x = 10.5 m
 v = 34.4 m/s = 124 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

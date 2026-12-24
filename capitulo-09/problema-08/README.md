@@ -22,6 +22,10 @@ $$h = \frac{V^2}{2g} = \frac{0{,}75^2}{2\times9{,}8} = 2{,}9\ \text{cm}$$
 V = 0.750 m/s; h = 2.87 cm; travessia de 3 cm ~ 1.2e-04 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

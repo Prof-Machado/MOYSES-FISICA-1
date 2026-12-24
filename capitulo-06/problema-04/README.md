@@ -29,6 +29,10 @@ Newton: a2 = 6.533 (2g/3 = 6.533), a1 = 3.267 (g/3), T = 6.533 N
 energia, x2 = 1 m: v2 = 3.615 m/s, v1 = 1.807 m/s; v2²/(2 x2) = 6.533
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -32,6 +32,10 @@ v/V = 0.5: t/t0 de 1.155 a 1.333;  t_par/t_perp = 1.155
 v/V = 0.8: t/t0 de 1.667 a 2.778;  t_par/t_perp = 1.667
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -24,6 +24,10 @@ $$a = g(\sin\theta - \mu_c\cos\theta) \Rightarrow \mu_c = \frac{\sin\theta - a/g
 theta = 31.0 graus; mu_e = 0.601; a = 0.8264; mu_c = 0.502
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

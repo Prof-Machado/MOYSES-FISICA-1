@@ -24,6 +24,10 @@ Como $\sin(180^\circ - x) = \sin x$, segue o resultado $\blacksquare$ (teorema d
 verificação com forças aleatórias: [48.753042 48.753042 48.753042]
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

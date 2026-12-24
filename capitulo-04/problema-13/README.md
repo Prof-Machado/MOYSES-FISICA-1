@@ -25,6 +25,10 @@ exemplo: omega = 5.319 rad/s, T = 0.5658 N
 conferência: T sen(theta) = 0.28290 = m w² r = 0.28290
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

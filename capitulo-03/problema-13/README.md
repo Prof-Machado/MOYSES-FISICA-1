@@ -30,6 +30,10 @@ A_m = 22.96 m; ângulos rente à trave = [27.2 77.7] graus; alcances = [18.68  9
 (b) espectadores a mais de 23.0 m do pênalti (14.0 m atrás do gol)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

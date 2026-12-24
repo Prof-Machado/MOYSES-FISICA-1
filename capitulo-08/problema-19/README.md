@@ -22,6 +22,10 @@ $$v(t) = v_0 - \mu_c g\,t + v_e\ln\frac{M}{M - \mu t}$$
 v(60 s) numérico = 0.6778; fórmula = 0.6778 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

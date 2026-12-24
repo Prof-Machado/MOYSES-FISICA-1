@@ -20,6 +20,10 @@ $\mathbf a \cdot \mathbf b = 0$: o ângulo é $90^\circ$.
 |a+b| = 3.1623, |a-b| = 3.1623, a.b = 0.0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

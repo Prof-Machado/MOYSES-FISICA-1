@@ -24,6 +24,10 @@ Vazão de massa: $\ \dot m = 150\times1{,}3 = 195$ kg/s. No referencial do aviã
 (a) F = 68250 N = 6964 kgf; (b) P = 1.706e+07 W = 22872 hp
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

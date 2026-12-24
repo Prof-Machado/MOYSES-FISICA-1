@@ -27,6 +27,10 @@ O fio inferior fica frouxo ($T_2 \le 0$) quando $\ \omega \le 2\sqrt{g/l}$.
 omega crítico = 6.261 rad/s (l = 1 m); conferência em omega = 7: T1 = 23.275, T2 = 2.122
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

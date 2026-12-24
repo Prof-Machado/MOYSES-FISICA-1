@@ -33,6 +33,10 @@ e $v_1 < v_2 < v_3$: não há mais colisões.
 m/m' = 2: v1 = 0.1111, v2 = 0.4445, v3 = 1.3334 (unidades de v)
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

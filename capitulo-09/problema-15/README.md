@@ -30,6 +30,10 @@ central: V_N = 4.700e+06; Vp/VN = 7.021; m/mp = 1.159; v = 3.074e+07 m/s
 +10%: V_N = 5.170e+06; Vp/VN = 6.383; m/mp = 1.415; v = 2.816e+07 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -25,6 +25,10 @@ $$\tfrac12Mv^2 = Mg\,\frac L4 \Rightarrow v = \sqrt{\frac{gL}{2}}$$
 exemplo L = 2.0 m: v = 3.130 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

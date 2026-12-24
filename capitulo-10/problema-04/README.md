@@ -24,6 +24,10 @@ $$v_{esc} = 11{,}2\ \text{km/s},\qquad \Delta v = 3{,}3\ \text{km/s}$$
 v0 = 7.90; v_esc = 11.17; acréscimo = 3.27 km/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -22,6 +22,10 @@ $$\frac{M_T}{x^2} = \frac{M_L}{(D-x)^2} \Rightarrow \frac{x}{D} = \frac{1}{1 + \
 ML/MT = 0.01228; x/D = 0.9002
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

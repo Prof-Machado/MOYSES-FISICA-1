@@ -24,6 +24,10 @@ dirigida em sentido **oposto** a $\mathbf v$ (reação sobre a placa).
 F = 120.00 N; 2 rho v² A = 120.00 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

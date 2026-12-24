@@ -24,6 +24,10 @@ $$2(h - R) - 2R\cos\theta = R\cos\theta \Rightarrow \cos\theta = \frac{2(h - R)}
 h = 2R: theta = 48.2 graus; h -> R: theta -> 90; h = 2,5R: theta = 0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

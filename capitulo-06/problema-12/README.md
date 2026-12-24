@@ -22,6 +22,10 @@ $$\mu_c g\,t = v_A \Rightarrow \mu_c = \frac{\sqrt{2gh}}{g\,t} = \frac{9{,}90}{9
 vA = 9.899 m/s; mu = 0.808
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

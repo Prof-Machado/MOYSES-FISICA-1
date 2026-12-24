@@ -24,6 +24,10 @@ $$2k\,\Delta L\,\sin\alpha = mg \Rightarrow k = \frac{9{,}8}{2(0{,}0220)(0{,}287
 L = 0.5220 m, dL = 0.0220 m, sen = 0.2873, k = 775 N/m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -32,6 +32,10 @@ opostos, como deve ser no CM.
 theta = 30.0; lambda = 2.000; v = 0.5774 u; theta_m' = 120.0; theta_M' = 300.0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

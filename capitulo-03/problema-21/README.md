@@ -39,6 +39,10 @@ k=10: 10.909 h após 12 h, ponteiro dos segundos a  130.9 graus do minuto
 k=11: 12.000 h após 12 h, ponteiro dos segundos a    0.0 graus do minuto
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

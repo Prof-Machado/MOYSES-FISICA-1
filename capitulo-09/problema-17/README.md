@@ -36,6 +36,10 @@ que se reduz a $\ 8E_p - 4\sqrt3\,\sqrt{E_p} - 30 = 0$:
 Ep = 5.843 MeV; Et = 1.157 MeV; |pt|² /2mt = 1.157; ângulo = -66.6 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

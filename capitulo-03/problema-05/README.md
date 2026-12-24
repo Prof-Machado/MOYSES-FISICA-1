@@ -33,6 +33,10 @@ Resultado no código e na tabela.
 (b) eixo SP->RJ a 12.1 graus do leste; r_BH = (358, 337) km, |r| = 491 km
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -20,6 +20,10 @@ $$y_{CM} = \frac{0 - 0{,}25\times0{,}25}{1 - 0{,}25} = -\frac{1}{12}\ \text{m},\
 y_CM = -0.08333 m = -1/12 = -0.08333
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -28,6 +28,10 @@ $$C = T_B\,\frac{\cos30^\circ}{\cos45^\circ} = 3{,}28\times10^{3}\ \text{N}$$
 T_A = 980 N, T_B = 2677 N, C = 3279 N; soma das forças no nó = [0. 0.]
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

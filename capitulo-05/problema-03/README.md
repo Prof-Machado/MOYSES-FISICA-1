@@ -24,6 +24,10 @@ cerca de **6 vezes** a distância Terra–Lua ($3{,}84\times10^{8}$ m).
 FC/FG = 2.268e+39; r' = 2.381e+09 m = 6.2 x Terra-Lua
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

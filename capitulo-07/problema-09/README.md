@@ -20,6 +20,10 @@ Aponta sempre para a origem e depende só de $r$: **força central**, de módulo
 F = [-0.6  2.2 -1.6]; F x r = [0. 0. 0.] (paralela a r); |F| = 2.7857 = k|r| = 2.7857
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

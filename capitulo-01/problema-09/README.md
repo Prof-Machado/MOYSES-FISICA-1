@@ -34,6 +34,10 @@ P = 5.2e+15 pessoas  ->  ordem 10^16
 área por pessoa = 0.10 m²
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

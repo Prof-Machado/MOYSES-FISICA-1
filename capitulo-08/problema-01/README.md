@@ -24,6 +24,10 @@ $$v_{rel} = \sqrt{\frac{2\times3000}{2000/3}} = 3\ \text{m/s}$$
 mu = 666.7 kg; v_rel = 3.000 m/s; v1 = 2.00, v2 = 1.00 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

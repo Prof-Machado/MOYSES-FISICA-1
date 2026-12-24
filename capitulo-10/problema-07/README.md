@@ -24,6 +24,10 @@ Com o diâmetro do Sol $1{,}39\times10^{9}$ m: $\ D \approx 246\,D_{Sol} \approx
 D = 3.416e+11 m = 245 diâmetros solares
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

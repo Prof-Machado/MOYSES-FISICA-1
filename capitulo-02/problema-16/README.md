@@ -32,6 +32,10 @@ fim da queima: v1 = 441 m/s, h1 = 6615 m
 (b) v = 569 m/s = 2050 km/h, t = 133 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

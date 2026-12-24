@@ -28,6 +28,10 @@ Eixos: $x$ para leste, $y$ para norte.
 (c) v = (-322.5, 407.5) km/h, |v| = 520 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

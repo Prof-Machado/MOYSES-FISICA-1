@@ -22,6 +22,10 @@ $$(M - m)\,g\,d = \tfrac12(M+m)v^2 \Rightarrow v = \sqrt{\frac{2(M-m)gd}{M+m}} =
 (a) v = 4.427 m/s; (b) a = 4.90 m/s², v = 4.427 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

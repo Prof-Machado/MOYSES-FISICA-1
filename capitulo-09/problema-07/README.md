@@ -30,6 +30,10 @@ n = 2: só n' = 2 com v' = 1.0
 n = 3: só n' = 3 com v' = 1.0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

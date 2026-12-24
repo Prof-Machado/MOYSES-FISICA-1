@@ -22,6 +22,10 @@ $$\cos\varphi = \frac{\mathbf d_1\cdot\mathbf d_2}{|\mathbf d_1||\mathbf d_2|} =
 cos = 0.3333; ângulo = 70.53 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

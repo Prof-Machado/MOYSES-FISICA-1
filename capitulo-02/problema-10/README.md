@@ -24,6 +24,10 @@ $$t_{min} = V\left(\frac1a+\frac1f\right) = \sqrt{\frac{2d\,(a+f)}{a\,f}}$$
 exemplo a=1.0, f=2.0, d=1000.0: t_min = 54.8 s = sqrt(2d(a+f)/(af)) = 54.8 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

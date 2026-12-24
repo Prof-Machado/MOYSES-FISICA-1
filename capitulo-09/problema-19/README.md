@@ -28,6 +28,10 @@ O disco atingido sai ao longo da linha dos centros.
 b = a: chi = 120.0 graus; theta1 = 60, theta2 = 30; v1 = 0,5 v; v2 = 0.866 v
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

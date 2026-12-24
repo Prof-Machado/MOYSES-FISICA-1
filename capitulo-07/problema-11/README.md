@@ -22,6 +22,10 @@ $$W_{mont} = mg\,R = \frac{GMm}{R^2}\,R = \frac{GMm}{R} = W_\infty\ \ \blacksqua
 integral numérica = 6.2560e+07 J; GMm/R = 6.2560e+07 J; mgR = 6.2560e+07 J
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

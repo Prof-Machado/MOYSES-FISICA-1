@@ -26,6 +26,10 @@ $$\sin2\theta \le \frac{4\times0{,}30\times9{,}8}{5\times16} = 0{,}147 \Rightarr
 theta < 4.23 ou theta > 85.77 graus
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

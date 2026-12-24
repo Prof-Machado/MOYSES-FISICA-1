@@ -33,6 +33,10 @@ V antes = 0.1429, depois = 0.1429
 v1i' = 2.8571 = 2.8571; v1f' = -2.8571; v2i' = -1.1429; v2f' = 1.1429
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

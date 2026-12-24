@@ -20,6 +20,10 @@ $$\tfrac12mv^2 - \tfrac12mv_0^2 = P_MT \Rightarrow v = \sqrt{v_0^2 + \frac{2P_MT
 integração de m dv/dt = P/v: v = 30.0001 m/s; fórmula = 30.0000 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

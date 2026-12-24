@@ -28,6 +28,10 @@ $$t = \sqrt{\frac{2(2)}{1{,}88}} = 1{,}46\ \text{s}$$
 Fmax = 2.352 N; ab = 3.43, ap = 5.31 m/s²; t = 1.46 s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

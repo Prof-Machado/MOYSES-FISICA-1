@@ -23,6 +23,10 @@ tempos (h) = [0.25, 0.125, 0.333], total = 0.708 h
 velocidade média = 42.4 km/h; média aritmética = 50 km/h
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

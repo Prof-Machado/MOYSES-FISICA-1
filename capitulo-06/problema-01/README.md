@@ -22,6 +22,10 @@ $$\bar F\,l = \tfrac12Mv^2 = Mgh \Rightarrow \frac{\bar F}{Mg} = \frac hl\ \ \bl
 h = 1.276 m; F/(Mg) = 127.6 = h/l = 127.6
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

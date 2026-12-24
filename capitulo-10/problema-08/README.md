@@ -24,6 +24,10 @@ $$m\omega^2\frac{d}{\sqrt3} = \sqrt3\,\frac{Gm^2}{d^2} \Rightarrow \omega = \sqr
 |F| = 1.7321 (sqrt3 = 1.7321); aponta para o CM: True; omega = 1.7321
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

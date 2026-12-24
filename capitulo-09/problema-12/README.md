@@ -28,6 +28,10 @@ As duas saem a 90° uma da outra, como sempre para massas iguais.
 theta1 = 30.0, v1 = 0.8660; theta2 = -60.0, v2 = 0.5000
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

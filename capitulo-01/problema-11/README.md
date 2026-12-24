@@ -25,6 +25,10 @@ $$\alpha = \omega\,\Delta t = 0{,}25\times2 = 0{,}5^\circ,\qquad
 alfa = 0.50 graus = 8.73e-03 rad
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

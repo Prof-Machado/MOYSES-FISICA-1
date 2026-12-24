@@ -24,6 +24,10 @@ $$v = \sqrt{3^2 + 1{,}17^2}\times10^{6} = 3{,}2\times10^{6}\ \text{m/s}$$
 t = 6.667e-09 s, vy = 1.172e+06 m/s, theta = 21.3 graus, v = 3.221e+06 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

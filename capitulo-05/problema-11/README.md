@@ -28,6 +28,10 @@ Pela 3ª lei, o pintor empurra a plataforma para baixo com 245 N.
 T2 = T3 = 735 N, T1 = 1470 N, N = 245 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

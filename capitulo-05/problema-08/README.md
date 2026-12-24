@@ -28,6 +28,10 @@ Nos dois casos $F$ é proporcional ao alongamento total: o par equivale a uma mo
 série: F/x = 75.0 = k1k2/(k1+k2) = 75.0; paralelo: F/x = 400.0 = k1+k2 = 400.0
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

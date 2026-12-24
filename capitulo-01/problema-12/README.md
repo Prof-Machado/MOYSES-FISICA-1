@@ -26,6 +26,10 @@ $$1\ \text{pc} = \frac{3{,}086\times10^{16}}{9{,}46\times10^{15}} = 3{,}26\ \tex
 1 pc = 3.086e+16 m = 3.26 anos-luz
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

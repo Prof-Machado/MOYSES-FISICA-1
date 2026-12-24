@@ -24,6 +24,10 @@ $$m_{max} = 10(0{,}707)(1{,}5) = 10{,}6\ \text{kg}$$
 m min = 3.54 kg, m max = 10.61 kg
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

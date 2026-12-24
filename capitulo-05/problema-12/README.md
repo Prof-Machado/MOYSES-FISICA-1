@@ -26,6 +26,10 @@ Conferência em $m_2$: $T_2 - T_1 - m_2g\sin30^\circ = 402 - 134 - 196 = 72 = m_
 a = 1.794 m/s², T1 = 133.9 N, T2 = T3 = 401.6 N; m2: 71.74 = 71.74
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

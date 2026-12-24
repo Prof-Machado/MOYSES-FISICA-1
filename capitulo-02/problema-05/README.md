@@ -35,6 +35,10 @@ a média 2-3 min = -0.208 m/s²
 espaço total = 3.375 km
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

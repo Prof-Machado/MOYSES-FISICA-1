@@ -24,6 +24,10 @@ $$\frac{\bar F}{Mg} \approx \frac{1{,}3}{0{,}01} \sim 10^{2}$$
 h = 1.28 m, razão = h/l = 128  ->  ordem 10^2
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

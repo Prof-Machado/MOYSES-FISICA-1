@@ -26,6 +26,10 @@ A energia potencial gravitacional diminui $mg(d+s)\sin45^\circ = 171$ J: o atrit
 (a) s = 0.462 m; (b) Wd = 85.3 J de 170.6 J = 0.50; (c) ks = 369 N > 125 N
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

@@ -22,6 +22,10 @@ $$t_c = 2{,}5\ \text{min} \;\Rightarrow\; t_{total} = 3 + 2{,}5 + 4 = 9{,}5\ \te
 tempo em regime = 2.5 min; total = 9.5 min
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

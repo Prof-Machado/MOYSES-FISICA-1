@@ -20,6 +20,10 @@ $$v_e = \sqrt{\frac{2GM_L}{R_L}} = \sqrt{\frac{2(6{,}67\times10^{-11})(7{,}35\ti
 v_e = 2376 m/s
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

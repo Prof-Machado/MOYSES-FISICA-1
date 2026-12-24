@@ -20,6 +20,10 @@ $$a = \omega^2 r = (5{,}24\times10^{3})^2(0{,}20) = 5{,}48\times10^{6}\ \text{m/
 omega = 5236 rad/s, a = 5.483e+06 m/s², a/g = 5.60e+05
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash

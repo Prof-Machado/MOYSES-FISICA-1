@@ -24,6 +24,10 @@ $$h_L = \frac{0{,}60}{0{,}165} = 3{,}6\ \text{m}$$
 gL/gT = 0.1651; h_Lua = 3.63 m
 ```
 
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
+
 ## Como rodar
 
 ```bash
