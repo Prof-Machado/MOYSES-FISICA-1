@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Num lançamento do foguete Saturno V (tabela da pág. 164 do livro), são queimadas 2100 toneladas de combustível em 2,5 min, gerando um empuxo de $3{,}4\times10^{7}$ N. A massa total do foguete com a carga é de 2800 toneladas. (a) Calcule a velocidade de escape do combustível. (b) Calcule a aceleração inicial do foguete na rampa de lançamento.
+Considere o lançamento do foguete Saturno V: em $2{,}5$ minutos de queima consomem-se $2100$ toneladas de combustível, o que produz um empuxo constante $F = 3{,}4\times10^{7}$ N, enquanto a massa total do conjunto (foguete e carga), no momento da decolagem, é de $2800$ toneladas. A partir desses dados, obtenha: (a) a velocidade com que os gases de combustão escapam em relação ao foguete; (b) a aceleração do foguete no instante em que ele deixa a rampa de lançamento.
 
 ## Solução
 

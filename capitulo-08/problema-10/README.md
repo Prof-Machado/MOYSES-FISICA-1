@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma barra cilíndrica homogênea de 3 m de comprimento é dobrada duas vezes em ângulo reto, a intervalos de 1 m, formando três arestas consecutivas de um cubo (figura: de $O$ ao longo de $x$, depois paralela a $y$, depois paralela a $z$). Ache as coordenadas do centro de massa da barra.
+Tome uma barra cilíndrica homogênea com $3$ m de comprimento total e aplique sobre ela dois dobramentos em ângulo reto, espaçados de $1$ m entre si, de forma que seus três trechos retos --- cada um com $1$ m --- venham a coincidir com três arestas de um mesmo cubo que se tocam num vértice comum. No sistema de eixos definido pela figura, com origem $O$ no início da barra, o trecho inicial se estende ao longo de $x$ até o ponto $(1,0,0)$, o seguinte avança paralelamente a $y$ até $(1,1,0)$, e o último sobe paralelamente a $z$ até $(1,1,1)$. Obtenha a posição do centro de massa dessa barra, nesses eixos.
 
 ## Solução
 

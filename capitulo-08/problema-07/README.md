@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um gafanhoto pousado na beirada superior de uma folha de papel que boia na água de um tanque salta, com velocidade inicial de 4 m/s, em direção à beirada inferior, no sentido do comprimento. A massa do gafanhoto é 1 g, a da folha 4 g, e o comprimento da folha é 30 cm. Para que valores do ângulo $\theta$ entre a direção do salto e a horizontal o gafanhoto volta a cair sobre a folha?
+Um gafanhoto de massa $m = 1$ g está pousado na extremidade de uma folha de papel de massa $M = 4$ g e comprimento $30$ cm, apoiada e boiando livre num tanque cheio de líquido. A partir dessa extremidade, o gafanhoto salta com velocidade inicial $v = 4$ m/s, fazendo um ângulo $\theta$ com a horizontal, na direção da outra extremidade da folha. Desprezando a resistência da água ao movimento da folha, determine para quais valores de $\theta$ o gafanhoto, ao retornar ao nível da folha, ainda cai sobre ela.
 
 ## Solução
 

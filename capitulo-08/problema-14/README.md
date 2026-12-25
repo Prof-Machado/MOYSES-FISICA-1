@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Com os dados da tabela da pág. 164 do livro, calcule, para o 3º estágio do sistema Saturno V–Apolo: (a) a velocidade de escape dos gases de combustão; (b) o incremento de velocidade produzido por esse estágio, na ausência de forças externas. A diferença entre o resultado e os valores da tabela pode ser atribuída a essas forças (gravidade e resistência atmosférica residuais).
+No conjunto Apolo/Saturno V, considerando apenas seu terceiro estágio, com dados típicos de projeto, são queimados $105\,000$ kg de combustível em $475$ s, com empuxo de $90\,000$ kgf; a massa total desse estágio (sem a carga) é $115\,000$ kg, e a cápsula Apolo tem massa $23\,000$ kg. Determine, desprezando forças externas: (a) a rapidez com que os gases de combustão deixam o foguete, relativa a ele; (b) o incremento de velocidade ganho pelo conjunto ao longo da queima desse estágio. Compare esse incremento com o valor tabelado para o lançamento real e atribua a diferença à gravidade e à resistência atmosférica residuais atuantes durante a subida.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma corrente de 750 g e 1,5 m de comprimento está jogada no chão. Uma pessoa segura-a por uma das pontas e a suspende verticalmente com velocidade constante de 0,5 m/s. (a) Calcule a razão entre a força exercida pela pessoa no instante final, em que está terminando de tirar a corrente do chão, e a força no instante inicial. (b) Qual é o trabalho realizado?
+Uma corrente de massa $750$ g e comprimento $1{,}5$ m está totalmente estendida sobre o chão. Uma pessoa segura uma de suas pontas e a ergue verticalmente com velocidade constante $v=0{,}5$ m/s. (a) Obtenha o quociente entre a força que a pessoa exerce no instante em que termina de erguer a corrente (toda ela já no ar) e a força no instante inicial (corrente ainda toda no chão). (b) Calcule o trabalho total realizado pela pessoa nesse processo.
 
 ## Solução
 

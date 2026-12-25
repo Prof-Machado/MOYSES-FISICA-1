@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule as coordenadas do CM da placa homogênea da figura: um disco de 1,0 m de raio, centrado em $O$, do qual foi removido um disco de 0,5 m de raio, centrado em $O'$, com separação de 0,25 m entre $O$ e $O'$ ($O'$ acima de $O$, no eixo $y$).
+Uma placa plana e homogênea é obtida a partir de um disco de raio $R_1 = 1{,}0$ m, centrado num ponto $O$, do qual se retira um disco menor de raio $R_2 = 0{,}5$ m, centrado num ponto $O'$ situado a $0{,}25$ m de $O$, ao longo do eixo $y$ (com $O'$ acima de $O$). Obtenha a posição do centro de massa dessa placa furada.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um avião a jato viaja a 900 km/h. Em cada segundo, penetram nos jatos 150 m³ de ar que, após a combustão, são ejetados com velocidade de 600 m/s em relação ao avião. Tome a densidade do ar como 1,3 kg/m³. (a) Calcule o empuxo sobre o avião em N e em kgf. (b) Calcule a potência dos jatos, em W e em hp.
+Voando a $900$ km/h, um avião a jato tem seus motores admitindo, a cada segundo, um volume de $150$ m$^3$ de ar (densidade $1{,}3$ kg/m$^3$); depois de passar pela combustão, esse mesmo ar é lançado para trás a $600$ m/s em relação à aeronave. Com base nesses dados, obtenha: (a) o empuxo resultante sobre o avião, expresso em newtons e também em quilogramas-força; (b) a potência fornecida pelos jatos, em watts e em cavalos-vapor.
 
 ## Solução
 

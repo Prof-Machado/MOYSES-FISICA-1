@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No fundo de uma mina abandonada, o vilão (70 kg), levando a mocinha (50 kg) como refém, foge num carrinho de minério de 540 kg que corre sem atrito num trilho horizontal a 10 m/s. O mocinho (60 kg) vem logo atrás, num carrinho idêntico, à mesma velocidade. Para salvar a mocinha, ele pula de um carrinho para o outro com velocidade de 6 m/s em relação ao carrinho que deixa para trás. Calcule a velocidade de cada carrinho depois que o mocinho atingiu o carrinho da frente.
+Dois carrinhos de minério, idênticos e de massa $540$ kg cada, correm sem atrito num trilho horizontal, ambos com velocidade de $10$ m/s. No carrinho da frente vão o vilão (70 kg) e a mocinha (50 kg); no de trás vai apenas o mocinho (60 kg). Para socorrer a mocinha, o mocinho salta do seu carrinho para o carrinho da frente, chegando a este com velocidade $6$ m/s maior que a do carrinho que ele abandonou (medida no mesmo sentido do movimento). Determine a velocidade de cada carrinho depois que o mocinho completa o salto e chega ao carrinho da frente.
 
 ## Solução
 

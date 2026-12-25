@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um canhão montado sobre uma carreta, apontado a 30° acima da horizontal, dispara uma bala de 50 kg com velocidade de 300 m/s na boca do canhão. A massa total do canhão com a carreta é de 5 toneladas. (a) Calcule a velocidade inicial de recuo da carreta. (b) Se o coeficiente de atrito cinético é 0,7, que distância a carreta recua?
+Monta-se, sobre uma carreta cuja massa total (incluindo o canhão) soma $M = 5000$ kg, um canhão orientado a $30^\circ$ acima da horizontal. Ao ser disparada, uma bala de massa $m = 50$ kg deixa a boca do canhão com velocidade $v = 300$ m/s. Determine: (a) com que velocidade a carreta começa a recuar; (b) qual a distância percorrida pela carreta até parar, sabendo que o coeficiente de atrito cinético entre ela e o solo vale $\mu_c = 0{,}7$.
 
 ## Solução
 

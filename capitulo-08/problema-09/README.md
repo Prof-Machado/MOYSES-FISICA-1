@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma mina explode em três fragmentos de 100 g cada, que se deslocam num plano horizontal: um para oeste e os outros dois em direções 60° ao norte e 30° ao sul da direção leste, respectivamente. A energia cinética total liberada pela explosão é de 4000 J. Ache as velocidades iniciais dos três fragmentos.
+No plano horizontal, uma mina inicialmente parada se despedaça em três fragmentos de massa igual, $m = 100$ g cada. Enquanto um deles segue para oeste, os outros dois se afastam fazendo ângulos com a direção leste: $60^\circ$ para o lado norte e $30^\circ$ para o lado sul. Sabendo que a explosão libera, ao todo, $K = 4000$ J de energia cinética, determine o módulo da velocidade inicial de cada um dos três fragmentos.
 
 ## Solução
 

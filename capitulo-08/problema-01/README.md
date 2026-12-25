@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Dois veículos espaciais em órbita estão acoplados; um tem massa de 1000 kg e o outro de 2000 kg. Para separá-los, detona-se entre eles uma pequena carga explosiva, que comunica ao conjunto uma energia cinética total de 3000 J em relação ao centro de massa. A separação ocorre ao longo da linha que une os centros de massa dos dois veículos. Com que velocidade relativa eles se separam?
+Dois veículos espaciais, de massas $m_1 = 1000$ kg e $m_2 = 2000$ kg, viajam acoplados numa órbita. Uma pequena carga explosiva, detonada entre eles, separa o conjunto ao longo da reta que une os dois centros de massa, liberando ao sistema uma energia cinética total de $K = 3000$ J, medida no referencial do centro de massa comum. Determine com que velocidade relativa os dois veículos se afastam um do outro após a explosão.
 
 ## Solução
 

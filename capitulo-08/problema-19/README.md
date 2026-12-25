@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um caminhão-tanque cheio de água, de massa total $M$, usado para limpar ruas com um jato de água, trafega numa via horizontal com coeficiente de atrito cinético $\mu_c$. Ao atingir a velocidade $v_0$, o motorista põe a marcha em ponto morto e liga o jato, que lança água para trás com velocidade $v_e$ relativa ao caminhão, à vazão de $\lambda$ litros por segundo. Ache a velocidade $v(t)$ do caminhão depois de um tempo $t$.
+Considere um caminhão-tanque, de massa total $M$ (água incluída), empregado na lavagem de ruas por meio de um jato d'água, deslocando-se sobre uma pista horizontal onde o atrito cinético entre o veículo e o solo vale $\mu_c$. Assim que o veículo alcança a velocidade $v_0$, o motorista engata o ponto morto e aciona o jato: a água passa a ser expelida para trás a uma vazão constante de $\lambda$ litros por segundo, com velocidade $v_e$ relativa ao caminhão. Obtenha a expressão da velocidade $v(t)$ do caminhão num instante $t$ qualquer após o acionamento do jato.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma gotícula de água forma-se em torno de um núcleo de condensação de raio desprezível e cai pela atmosfera saturada de vapor, crescendo por condensação: a massa cresce proporcionalmente à superfície, com taxa $\lambda$ (por unidade de tempo e de superfície) constante. (a) Mostre que o raio $r$ cresce linearmente com o tempo. (b) Mostre que a aceleração da gota, decorrido um tempo $t$ desde que começou a se formar, é $\dfrac{dv}{dt} = -g - 3\dfrac{v}{t}$ (desprezando a resistência do ar). (c) Mostre que a equação admite solução $v = at$ e determine $a$. Que tipo de movimento resulta?
+Uma gotícula de água se forma ao redor de um grão de condensação de raio desprezível e cai através de uma atmosfera saturada de vapor, engordando por condensação: sua massa aumenta a uma taxa proporcional à área de sua superfície, com constante de proporcionalidade $\lambda$ (massa condensada a cada unidade de tempo, por unidade de área). Despreze a resistência do ar. (a) Mostre que, com o passar do tempo $t$ contado desde o início de sua formação, o raio $r$ dessa gota cresce de forma linear. (b) Mostre que, decorrido um tempo $t$, a aceleração da gota satisfaz $\dfrac{dv}{dt} = -g-3\dfrac{v}{t}$, tomando $v$ positivo para cima. (c) Mostre que essa equação admite uma solução da forma $v=at$, com $a$ constante, e determine o valor de $a$. Que tipo de movimento resulta?
 
 ## Solução
 

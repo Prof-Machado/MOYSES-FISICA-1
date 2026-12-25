@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma patinadora e um patinador aproximam-se um do outro, deslizando sem atrito sobre o gelo, com velocidades de mesma magnitude, 0,5 m/s. Ela tem 50 kg, carrega uma bola de 1 kg e patina numa direção 10° a leste do norte. Ele tem 51 kg e vai 10° a oeste do norte. Antes de colidirem, ela lança a bola para ele, que a apanha; em consequência, passam a afastar-se um do outro. Ela se move agora a 0,51 m/s, numa direção 10° a oeste do norte. (a) Em que direção se move o patinador depois de apanhar a bola? (b) Com que velocidade? (c) Qual foi o momento transferido da patinadora para o patinador? (d) Com que velocidade e em que direção a bola foi lançada?
+Uma patinadora e um patinador deslizam, sem atrito, um ao encontro do outro, ambos com velocidade de módulo $0{,}5$ m/s. Ela, com massa de 50 kg e carregando uma bola de 1 kg, move-se $10^\circ$ a leste do norte; ele, com massa de 51 kg, move-se $10^\circ$ a oeste do norte. Antes de se cruzarem, ela arremessa a bola, que ele apanha; como resultado, os dois passam a se afastar. Observa-se que, depois do arremesso, ela se move a $0{,}51$ m/s, na direção $10^\circ$ a oeste do norte. Pede-se: (a) a direção de movimento dele após apanhar a bola; (b) o módulo dessa velocidade; (c) o momento transferido dela para ele por meio da bola; (d) a velocidade (módulo e direção) com que a bola foi arremessada, em relação ao solo.
 
 ## Solução
 

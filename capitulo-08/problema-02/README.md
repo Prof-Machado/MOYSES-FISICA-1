@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um atirador, com um rifle de 2 kg apoiado ao ombro, dispara uma bala de 15 g cuja velocidade na boca do cano é de 800 m/s. (a) Com que velocidade inicial a arma recua? (b) Que impulso transmite ao ombro do atirador? (c) Se o recuo é absorvido pelo ombro em 0,05 s, qual é a força média exercida sobre ele, em N e em kgf?
+Apoiando contra o ombro um rifle de massa $M = 2$ kg, um atirador efetua um disparo: a bala, de massa $m = 15$ g, deixa a extremidade do cano com velocidade $v = 800$ m/s. Pede-se, nessas condições: (a) o módulo da velocidade com que a arma passa a recuar; (b) qual o impulso correspondente recebido pelo ombro do atirador; e (c), admitindo que esse recuo seja interrompido pelo ombro ao longo de um intervalo $\Delta t = 0{,}05$ s, qual a força média resultante, expressa tanto em newtons quanto em quilogramas-força.
 
 ## Solução
 

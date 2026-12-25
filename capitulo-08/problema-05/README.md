@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um remador de 75 kg, sentado na popa de uma canoa de 150 kg e 3 m de comprimento, deixou-a parada, perpendicular à margem de um lago, com a proa encostada num barranco onde quer amarrá-la a uma estaca. Ele se levanta e caminha até a proa, o que afasta a canoa da margem. Chegando à proa, consegue alcançar com o braço até 80 cm à frente da proa. Conseguirá agarrar a estaca? Se não, quanto falta? Tome o CM da canoa no seu ponto médio e despreze a resistência da água.
+Um remador de massa $m = 75$ kg ocupa inicialmente a popa de uma canoa de massa $M = 150$ kg e comprimento $L = 3$ m, parada e perpendicular à margem de um lago, com a proa tocando um barranco onde existe uma estaca. Deslocando-se da popa para a frente da embarcação, o remador faz a canoa recuar em relação à margem. Já na proa, ele ainda estica o braço e alcança $0{,}80$ m adiante dela. Despreze o efeito da água sobre o movimento e adote o ponto médio da canoa como seu CM. Verifique se, mesmo assim, o remador consegue tocar a estaca e, caso não consiga, calcule quanto lhe falta para isso.
 
 ## Solução
 

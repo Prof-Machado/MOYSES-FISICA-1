@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um rojão lançado a 45° explode em dois fragmentos ao atingir sua altura máxima, de 25 m; os fragmentos saem horizontalmente. Um deles, de 100 g, cai no mesmo plano vertical da trajetória inicial, a 90 m do ponto de lançamento. O outro tem 50 g. (a) A que distância do ponto de lançamento cai o fragmento mais leve? (b) Que velocidades a explosão comunica aos dois fragmentos? (c) Qual é a energia mecânica liberada pela explosão?
+No ponto mais alto de sua trajetória --- lançada a $45^\circ$ em relação à horizontal e atingindo $H = 25$ m de altura --- um rojão se parte em dois fragmentos, ambos passando a se mover horizontalmente. Um deles, com massa $m_1 = 100$ g, continua no mesmo plano vertical do lançamento e toca o solo $90$ m além do ponto de partida; o outro tem massa $m_2 = 50$ g. Pede-se: (a) em que ponto, medido a partir do lançamento, o fragmento menos massivo atinge o solo; (b) que velocidades a explosão imprime a cada um dos fragmentos; (c) qual foi a energia mecânica liberada no instante da explosão.
 
 ## Solução
 

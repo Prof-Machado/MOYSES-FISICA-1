@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um encantador de serpentes, tocando sua flauta, faz uma serpente de comprimento $l$ e massa $m$, inicialmente enrodilhada no chão, elevar gradualmente a cabeça até uma altura $h < l$ do chão. Supondo a massa uniformemente distribuída pelo corpo, quanto trabalho a serpente realizou?
+Um encantador de serpentes toca sua flauta e uma serpente, de comprimento $l$ e massa $m$ uniformemente distribuída ao longo do corpo, inicialmente toda enrodilhada no chão, ergue gradualmente a cabeça até atingir uma altura $h<l$ acima do chão. Determine o trabalho realizado pela própria serpente nesse processo, em função de $m$, $g$, $l$ e $h$.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-(a) Ache as coordenadas do CM da placa homogênea OABCD da figura ($O = (0,0)$, $A = (1,0)$, $B = (1,1)$, $C = (\tfrac{1}{2},\tfrac{1}{2})$, $D = (0,1)$, em metros), dividindo-a em três triângulos iguais. (b) Mostre que se obtém o mesmo resultado calculando o CM do quadrado OABD e do triângulo BCD que dele foi removido, atribuindo massa negativa ao triângulo.
+Considere uma placa plana homogênea com o formato do pentágono $OABCD$, de vértices $O=(0,0)$, $A=(1,0)$, $B=(1,1)$, $C=\left(\tfrac12,\tfrac12\right)$ e $D=(0,1)$, em metros. (a) Obtenha a posição do centro de massa dessa placa, dividindo-a em três triângulos de mesma área. (b) Mostre que o mesmo resultado é obtido tratando a placa como o quadrado $OABD$ do qual se retirou o triângulo $BCD$, atribuindo a este uma massa negativa proporcional à sua área.
 
 ## Solução
 
