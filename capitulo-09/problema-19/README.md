@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um disco de raio $a$, deslizando sem atrito num colchão de ar com velocidade $v$, colide com um disco idêntico em repouso, com parâmetro de choque $b$ (figura). (a) No referencial do CM, levando em conta que a força de contato no instante da colisão está dirigida segundo a linha que une os centros $O$ e $O'$, determine o ângulo $\chi$ de que se desviam os momentos dos dois discos. (b) Determine as direções e magnitudes das velocidades dos dois discos após a colisão, no laboratório.
+Deslizando sem atrito sobre uma mesa de ar, um disco de formato circular e raio $a$, movendo-se com rapidez $v$, atinge outro disco igual que está parado; a distância perpendicular entre a trajetória do primeiro disco e o centro do segundo (parâmetro de impacto) vale $b$ (ver figura, Seç. 9.6). (a) Analisando o choque no referencial do centro de massa, e sabendo que, no instante do contato, a força entre os discos atua ao longo da reta que liga seus centros $O$ e $O'$, obtenha o ângulo $\chi$ pelo qual se desviam os momentos de ambos os discos nesse referencial. (b) Obtenha, agora no laboratório, as direções e os módulos das velocidades finais dos dois discos.
 
 ## Solução
 

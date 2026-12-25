@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Na reação $d + d \to p + t$, cujo fator $Q$ é 4 MeV (Seç. 9.7), um feixe de dêuterons de 3 MeV incide sobre um alvo com dêuterons em repouso. Tome $m_p = 1$ u.m.a., $m_d = 2$ u.m.a. e $m_t = 3$ u.m.a. (a) Qual é a energia (em MeV) dos prótons que emergem a 45° da direção de incidência? (b) Qual é a energia dos trítons associados a esses prótons? (c) Em que direção emergem esses trítons?
+Considere a reação $d + d \to p + t$, com fator $Q$ igual a 4 MeV (Seç. 9.7): um feixe de dêuterons com 3 MeV atinge um alvo de dêuterons parados. Adote $m_p = 1$ u.m.a., $m_d = 2$ u.m.a. e $m_t = 3$ u.m.a. (a) Qual a energia, em MeV, dos prótons produzidos que saem a 45° da direção do feixe? (b) Qual a energia dos trítons correspondentes a esses prótons? (c) Para que direção são ejetados esses trítons?
 
 ## Solução
 

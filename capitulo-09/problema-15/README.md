@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-A descoberta do nêutron por Chadwick (1932) baseou-se nesta observação: o berílio bombardeado por partículas alfa produzia partículas neutras, de massa e velocidade desconhecidas. Em colisões elásticas com prótons, a velocidade máxima de recuo dos prótons era $3{,}3\times10^{7}$ m/s. Com núcleos de nitrogênio (massa ≈ 14 vezes a do próton), a velocidade máxima de recuo era $4{,}7\times10^{6}$ m/s ± 10%. O que se conclui sobre (a) a razão entre a massa das partículas neutras e a do próton; (b) a velocidade dessas partículas?
+James Chadwick identificou o nêutron em 1932 a partir do seguinte fato experimental: bombardeando berílio com partículas alfa, surgiam partículas sem carga cuja massa e velocidade eram incógnitas. Ao colidirem elasticamente com prótons parados, essas partículas faziam os prótons recuarem com velocidade de até $3{,}3\times10^{7}$ m/s; já ao colidirem com núcleos de nitrogênio (cuja massa é cerca de 14 vezes a do próton), o recuo máximo observado era de $4{,}7\times10^{6}$ m/s, com margem de ±10%. Com base nesses dois valores, determine: (a) a razão entre a massa dessa partícula neutra e a massa do próton; (b) a rapidez dessas partículas desconhecidas.
 
 ## Solução
 

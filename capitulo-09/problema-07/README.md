@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Num brinquedo conhecido, uma série de bolinhas metálicas idênticas, suspensas por fios idênticos, estão todas em contato. Se $n$ bolas são deslocadas juntas e soltas, o efeito da colisão com as demais é transferir a velocidade $v$ com que colidem a um igual número de bolas na outra extremidade. (a) Supondo que a colisão transferisse uma velocidade $v'$ a $n'$ bolas da outra extremidade, sendo todas as colisões elásticas, mostre que necessariamente $n' = n$ e $v' = v$. (b) Para $n = 2$, supondo que o efeito fosse transferir velocidades $v_1$ e $v_2$ às duas bolas mais à direita, mostre que necessariamente $v_1 = v_2 = v$.
+Um brinquedo bastante popular é formado por uma fileira de esferas metálicas iguais, cada uma pendurada por um fio idêntico a um mesmo suporte, todas inicialmente tocando-se. Afastando-se $n$ dessas esferas em conjunto e soltando-as, observa-se que o choque com as demais faz exatamente $n$ esferas, do lado oposto, saírem disparadas com a mesma velocidade $v$ do impacto. (a) Admita, por hipótese, que esse choque pudesse resultar numa velocidade $v'$ distinta para um número $n'$ diferente de esferas na outra ponta; mostre que, sendo todas as colisões elásticas, isso só é compatível com $n'=n$ e $v'=v$. (b) Para o caso $n=2$, supondo que as duas esferas mais à direita saíssem com velocidades $v_1$ e $v_2$ possivelmente distintas, mostre que necessariamente $v_1=v_2=v$.
 
 ## Solução
 

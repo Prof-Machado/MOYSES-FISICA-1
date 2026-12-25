@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule a magnitude (em kgf) da força impulsiva em cada caso: (a) num saque de tênis, a bola de 60 g sai a 40 m/s, com tempo de contato com a raquete da ordem de 0,005 s; (b) num pênalti, a bola de 450 g sai a 20 m/s, com duração do chute da ordem de 0,01 s; (c) uma pessoa de 80 kg pula de um muro de 2,5 m e cai em pé sem dobrar os joelhos, com impacto de 0,01 s (é melhor dobrar os joelhos!); (d) um carro de 1,5 tonelada, a 60 km/h, bate num muro, com choque de 0,1 s.
+Determine, em quilograma-força, a intensidade da força impulsiva envolvida em cada situação a seguir. (a) Uma bola de tênis de 60 g é sacada atingindo 40 m/s, permanecendo em contato com a raquete por cerca de 0,005 s. (b) Num chute de pênalti, uma bola de futebol de 450 g parte a 20 m/s, com o pé tocando-a por aproximadamente 0,01 s. (c) Uma pessoa de 80 kg salta do topo de um muro de 2,5 m de altura e toca o solo com as pernas esticadas, sem flexionar os joelhos; o impacto dura cerca de 0,01 s — flexionar os joelhos reduziria bastante essa força! (d) Um veículo de 1,5 tonelada, trafegando a 60 km/h, colide contra um muro, com o choque durando 0,1 s.
 
 ## Solução
 

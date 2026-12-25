@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-(a) Que fração $f$ da energia cinética uma partícula de massa $m$, com velocidade $v$, transfere numa colisão frontal elástica a uma partícula de massa $m'$ em repouso? Exprima em função de $\lambda = m'/m$. Para que $\lambda$ a transferência é máxima, e quanto vale? (b) Coloca-se entre as duas uma terceira partícula, de massa $m''$, em repouso, alinhada com $m$ e $m'$. Mostre que a transferência de energia de $m$ para $m'$ é máxima quando $m'' = \sqrt{mm'}$. Mostre que, para $m \neq m'$, a partícula intermediária permite transferir mais energia do que no caso (a).
+(a) Uma partícula de massa $m$ e velocidade $v$ atinge de frente, elasticamente, outra partícula de massa $m'$ parada. Escreva, em função de $\lambda = m'/m$, qual fração $f$ da energia cinética passa de uma para a outra. Para qual $\lambda$ essa fração é máxima, e qual o valor correspondente? (b) Suponha agora que uma terceira partícula, de massa $m''$, parada e alinhada com as outras duas, seja posicionada entre elas. Mostre que a energia repassada de $m$ a $m'$ atinge seu máximo quando $m'' = \sqrt{mm'}$, e que, sempre que $m \neq m'$, essa partícula extra deixa passar mais energia do que no item (a), sem ela.
 
 ## Solução
 

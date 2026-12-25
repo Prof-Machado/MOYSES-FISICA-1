@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-De madrugada, um carro de luxo de 2400 kg bate na traseira de um carro de 1200 kg parado num sinal vermelho. O motorista do carro de luxo alega que o outro estava com as luzes apagadas e que ele vinha reduzindo a marcha, a menos de 10 km/h. A perícia constata que o carro de luxo arrastou o outro por 10,5 m e estima o coeficiente de atrito cinético em 0,6. Calcule a velocidade real do carro de luxo.
+Em plena madrugada, um automóvel de luxo com massa total de 2400 kg colide por trás com outro veículo, de 1200 kg, parado diante de um sinal vermelho. O condutor do carro de luxo sustenta que o outro automóvel trafegava sem as luzes acesas e que ele próprio já estava freando ao se aproximar do sinal, a menos de 10 km/h no instante do choque. Contudo, a investigação revela que o carro de luxo empurrou o outro veículo por 10,5 m, e avalia em 0,6 o coeficiente de atrito cinético entre os pneus e o pavimento naquele trecho. Encontre a velocidade efetiva do carro de luxo no momento da colisão.
 
 ## Solução
 

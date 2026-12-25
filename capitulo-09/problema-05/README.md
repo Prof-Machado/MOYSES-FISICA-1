@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m$, com velocidade $v$, vai em direção a duas outras idênticas, de massa $m'$, alinhadas com ela, separadas e em repouso. Todas as colisões são elásticas. (a) Mostre que, para $m \le m'$, haverá duas colisões, e calcule as velocidades finais das três partículas. (b) Mostre que, para $m > m'$, haverá três colisões, e calcule as velocidades finais. (c) Verifique que, no caso (a), o resultado para a primeira e a terceira partícula é o mesmo que se a intermediária não existisse.
+Uma partícula de massa $m$, deslocando-se com velocidade $v$, aproxima-se de duas outras, iguais entre si, de massa $m'$, dispostas em linha com ela, paradas e separadas uma da outra. Todo choque entre quaisquer delas é elástico. (a) Mostre que, se $m\le m'$, ocorrem apenas duas colisões, e obtenha as velocidades com que as três partículas terminam o processo. (b) Mostre que, se $m>m'$, há três colisões, e obtenha essas velocidades finais. (c) Confirme que, na situação (a), as velocidades finais da primeira e da terceira partícula não mudariam caso a partícula central estivesse ausente.
 
 ## Solução
 

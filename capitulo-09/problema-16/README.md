@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Qual é o ângulo máximo de espalhamento elástico de uma partícula alfa por um nêutron em repouso (massa da alfa ≈ 4 × massa do nêutron)? Nesse ângulo, que fração da energia cinética incidente vai para o nêutron, e qual é o ângulo entre a direção do recuo e a de incidência?
+Determine o maior ângulo de desvio possível quando uma partícula alfa sofre choque elástico com um nêutron parado, sabendo que a massa da alfa vale aproximadamente 4 vezes a do nêutron. Para esse ângulo específico, obtenha a fração da energia cinética inicial que passa ao nêutron ejetado, bem como o ângulo formado entre a trajetória desse nêutron e a direção original de incidência.
 
 ## Solução
 

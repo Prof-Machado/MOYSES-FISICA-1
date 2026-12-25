@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um caminhão carregado, de massa total 3 toneladas, viajando para o norte a 60 km/h, colide num cruzamento com um carro de 1 tonelada que trafega para leste a 90 km/h. Calcule em que direção e a que distância o carro é arrastado pelo caminhão, sabendo que o coeficiente de atrito cinético no local é 0,5.
+Um caminhão com carga, totalizando 3 toneladas, segue rumo norte a 60 km/h e se choca, num cruzamento, com um automóvel de 1 tonelada que avançava rumo leste a 90 km/h. Determine a direção e a distância em que o carro é empurrado pelo caminhão, dado que o coeficiente de atrito cinético no asfalto local vale 0,5.
 
 ## Solução
 

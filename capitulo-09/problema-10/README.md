@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um balconista, para atender um cliente que pediu 200 g de creme de leite, põe o recipiente vazio sobre uma balança de mola, acerta o zero e despeja o creme no recipiente de uma altura de 75 cm. Depois de 2 s, com a balança marcando 200 g, ele retira depressa o recipiente da balança. Quanto creme o cliente realmente leva?
+Um atendente de mercearia, a pedido de um cliente que quer 200 g de creme de leite, coloca sobre uma balança de mola o recipiente ainda vazio, zera a leitura e despeja o creme a partir de uma altura de 75 cm acima do recipiente. Passados 2 s, com o visor marcando 200 g, ele remove rapidamente da balança o recipiente com o creme. Qual é, de fato, a massa de creme que o cliente recebe?
 
 ## Solução
 

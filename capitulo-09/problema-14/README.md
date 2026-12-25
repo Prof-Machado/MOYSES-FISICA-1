@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m$ e velocidade inicial $\mathbf u$ colide elasticamente com outra de massa $M$, em repouso. Após a colisão, $m$ foi defletida de 90° e sua velocidade caiu para $u/\sqrt3$. A partícula $M$ sai com velocidade $v$ numa direção que faz ângulo $\theta$ com $\mathbf u$. (a) Determine $\theta$. (b) Calcule $\lambda = M/m$ e $v$. (c) Determine, no referencial do CM, os ângulos $\theta_m'$ e $\theta_M'$ entre as direções finais de $m$ e de $M$ e a direção de $\mathbf u$.
+Uma partícula de massa $m$, com velocidade inicial $\mathbf u$, sofre colisão elástica com outra partícula, de massa $M$, parada no laboratório. Depois do choque, a partícula $m$ teve sua trajetória desviada em 90°, com o módulo da velocidade reduzido a $u/\sqrt3$, enquanto a partícula $M$ passa a se mover com velocidade de módulo $v$, formando ângulo $\theta$ com $\mathbf u$. (a) Obtenha $\theta$. (b) Encontre $\lambda = M/m$ e o valor de $v$. (c) No referencial do centro de massa, determine os ângulos $\theta_m'$ e $\theta_M'$ que as trajetórias finais de $m$ e de $M$ formam com a direção de $\mathbf u$.
 
 ## Solução
 

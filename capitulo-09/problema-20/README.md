@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Newton propôs o seguinte modelo para a resistência de um fluido: o fluido é formado por um grande número ($n$ por unidade de volume) de partículas em repouso, de massa $m$ muito pequena. Um corpo de massa $M \gg m$, com velocidade $\mathbf v$, vai colidindo com elas e transferindo-lhes momento. A força de resistência resultante é proporcional a $v^2$. Calcule essa força para uma placa de área $A$ que se desloca perpendicularmente ao seu plano, em função de $A$, $v$ e da densidade $\rho = nm$.
+Para modelar a resistência que um fluido oferece ao deslocamento de um corpo em seu interior, Newton propôs o modelo a seguir: o fluido é formado por um grande número de partículas paradas, $n$ por unidade de volume, cada uma com massa $m$ muito pequena. Um corpo de massa $M$, bem maior que $m$, deslocando-se com velocidade $\mathbf v$, choca-se sucessivamente com essas partículas, cedendo-lhes momento. A força resultante dessa resistência cresce com o quadrado de $v$. Obtenha essa força no caso específico de uma placa de área $A$, deslocando-se na direção perpendicular ao seu próprio plano, escrevendo o resultado em termos de $A$ e $v$, e da densidade do fluido, $\rho = nm$.
 
 ## Solução
 

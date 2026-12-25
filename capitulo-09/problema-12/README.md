@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de velocidade $v_0$ colide elasticamente com outra idêntica em repouso. No referencial do CM, sua direção é desviada de 60°. Calcule os ângulos de deflexão em relação à direção incidente e as velocidades das duas partículas após a colisão, no referencial do laboratório.
+Uma partícula com velocidade $v_0$ sofre colisão elástica com outra igual, inicialmente parada. Observado a partir do CM, o rumo do movimento muda de 60° devido ao choque. Obtenha, no referencial do laboratório, os ângulos de desvio em relação à trajetória original da partícula incidente e as velocidades resultantes das duas partículas.
 
 ## Solução
 

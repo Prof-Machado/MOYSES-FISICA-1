@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Considere a colisão elástica entre duas partículas de massas $m_1$ e $m_2$ em uma dimensão. (a) Verifique, a partir das (9.4.11), que a velocidade do CM se conserva. (b) Calcule as velocidades iniciais $v_{1i}'$, $v_{2i}'$ em relação ao CM, em função da velocidade relativa inicial $v_{ri}$ (da partícula 2 em relação à 1) e de $M = m_1 + m_2$. Qual é a relação entre $v_{ri}'$ e $v_{ri}$? (c) Faça o mesmo para as velocidades finais $v_{1f}'$, $v_{2f}'$. Qual é a relação entre $v_{rf}'$ e $v_{rf}$? E entre $v_{rf}'$ e $v_{ri}'$? (d) Descreva a colisão vista do CM.
+Tome duas partículas, com massas $m_1$ e $m_2$, deslocando-se ao longo de uma única direção e sofrendo colisão elástica uma com a outra. (a) Partindo das equações (9.4.11), mostre que a velocidade do centro de massa permanece inalterada pelo choque. (b) Escreva $v_{1i}'$ e $v_{2i}'$, as velocidades iniciais das duas partículas medidas a partir do CM, usando a rapidez relativa de aproximação $v_{ri}$ (partícula 2 frente a partícula 1) e a soma $M = m_1 + m_2$. Que relação liga $v_{ri}'$ a $v_{ri}$? (c) Repita o procedimento obtendo $v_{1f}'$ e $v_{2f}'$, as velocidades finais agora referidas ao mesmo CM. Como se relacionam $v_{rf}'$ e $v_{rf}$? E $v_{rf}'$ com $v_{ri}'$? (d) A partir desses resultados, descreva o que se observa do choque quando visto do referencial do centro de massa.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O espalhamento elástico de um próton por um núcleo alvo desconhecido, em repouso, é observado numa câmara de bolhas com campo magnético perpendicular ao plano do movimento. O próton é desviado de 60° e o raio de curvatura da sua trajetória fica reduzido por um fator 0,946. Identifique o núcleo alvo.
+Numa câmara de bolhas imersa num campo magnético ortogonal ao plano em que o próton se move, observa-se o choque elástico desse próton com um núcleo-alvo ainda não identificado, parado antes da colisão. Constata-se que o próton sofre desvio de 60°, com o raio de curvatura de sua trajetória diminuindo por um fator de 0,946 por causa da colisão. Determine de que núcleo se trata.
 
 ## Solução
 

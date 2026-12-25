@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bala de 5 g, a 400 m/s, atravessa um pêndulo balístico de 2 kg e sai do outro lado a 100 m/s. Calcule a altura de elevação do pêndulo, desprezando a elevação durante o tempo que a bala leva para atravessá-lo. Verifique a validade dessa aproximação.
+Um projétil de 5 g atinge a 400 m/s um pêndulo balístico de 2 kg, atravessando-o e saindo do outro lado a 100 m/s. Obtenha a altura alcançada pelo pêndulo, ignorando seu deslocamento durante o breve intervalo em que o projétil o atravessa, e discuta se essa simplificação é razoável.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um átomo de hidrogênio, com velocidade $v$, colide elasticamente com uma molécula de hidrogênio em repouso e sofre deflexão de 45°. Calcule: (a) a velocidade do átomo após a colisão; (b) a direção de movimento da molécula (em relação à direção inicial do átomo) e sua velocidade.
+Um átomo de hidrogênio com velocidade $v$ colide, de modo elástico, com uma molécula de hidrogênio parada, sofrendo desvio de 45°. Determine: (a) a velocidade do átomo logo após o choque; (b) a direção em que a molécula passa a se mover (tomando como referência a direção original do átomo) e o módulo dessa velocidade.
 
 ## Solução
 
