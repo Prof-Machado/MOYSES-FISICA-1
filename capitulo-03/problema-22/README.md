@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma roda de 30 cm de raio transmite seu movimento a outra, de 20 cm de raio, por uma correia sem fim que não desliza. A roda maior, partindo do repouso com aceleração angular uniforme, leva 1 min para atingir a velocidade de regime e efetua 540 rotações nesse intervalo. Calcule a velocidade angular da roda menor e a velocidade linear da correia no regime.
+Por meio de uma correia inextensível e sem escorregamento, uma roda de 30 cm de raio transfere seu giro a uma segunda roda, de 20 cm de raio. Partindo do repouso com aceleração angular constante, a roda maior gasta 1 min até alcançar sua rotação de regime, completando 540 voltas nesse processo. Uma vez estabelecido o regime permanente, quais são, nesse momento, a rapidez angular da roda menor e a rapidez com que a correia se desloca?
 
 ## Solução
 

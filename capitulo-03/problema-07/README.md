@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma pedra, numa elevação de 60 m sobre uma plataforma horizontal, é arrastada por uma enxurrada a 3 m/s. A que distância horizontal do ponto de projeção e com que velocidade (em km/h) ela atinge o solo?
+No topo de uma plataforma plana, a 60 m de altura, uma pedra é empurrada por uma correnteza de água que a impulsiona horizontalmente a 3 m/s até ela cair da borda. Determine o alcance horizontal do lançamento até o instante em que toca o chão, bem como o módulo de sua velocidade final, expresso em km/h.
 
 ## Solução
 

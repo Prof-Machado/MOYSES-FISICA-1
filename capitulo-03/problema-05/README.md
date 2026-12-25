@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Latitudes e longitudes: São Paulo 23°33' S, 46°39' O; Rio de Janeiro 22°53' S, 43°17' O; Belo Horizonte 19°55' S, 43°56' O. A partir desses dados: (a) calcule as distâncias entre as três cidades; (b) num sistema de coordenadas com origem em São Paulo e eixo das abscissas na direção São Paulo–Rio de Janeiro, obtenha o vetor posição de Belo Horizonte.
+Dadas as coordenadas geográficas de três capitais — São Paulo (23°33' S, 46°39' O), Rio de Janeiro (22°53' S, 43°17' O) e Belo Horizonte (19°55' S, 43°56' O) — resolva: (a) a separação espacial entre cada par dessas cidades; (b) usando um referencial cuja origem fica em São Paulo e cujo eixo horizontal aponta para o Rio de Janeiro, as coordenadas vetoriais que localizam Belo Horizonte nesse sistema.
 
 ## Solução
 

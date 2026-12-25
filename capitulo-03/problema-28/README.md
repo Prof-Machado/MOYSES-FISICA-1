@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Às 8 h da manhã, um navio sai do porto de Ilhéus rumo a 45° SO, a 16 nós (1 nó = 1 milha marítima/h = 1852 m/h). Na mesma hora, outro navio está a 45° NO de Ilhéus, a 40 milhas marítimas, rumando para Ilhéus a 12 nós. A que hora os dois passam à distância mínima um do outro? Qual é essa distância?
+Partindo às 8h do porto de Ilhéus, um navio segue direção 45° SO a 16 nós (lembrando que 1 nó equivale a 1 milha marítima por hora, ou 1852 m/h). No mesmo instante, um segundo navio, posicionado a 45° NO de Ilhéus e distante 40 milhas marítimas do porto, navega rumo a Ilhéus a 12 nós. Determine o horário em que a separação entre as duas embarcações atinge seu valor mínimo, bem como o valor dessa distância mínima.
 
 ## Solução
 

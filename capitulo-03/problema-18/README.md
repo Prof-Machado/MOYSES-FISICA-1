@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule a velocidade angular média de cada um dos três ponteiros de um relógio.
+Para os ponteiros de horas, minutos e segundos de um mostrador analógico, obtenha o valor médio de suas respectivas velocidades angulares.
 
 ## Solução
 

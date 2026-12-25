@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Numa ultracentrífuga a 50 000 rpm, uma partícula está a 20 cm do eixo. Calcule a razão entre sua aceleração centrípeta e a aceleração da gravidade $g$.
+Dentro de uma ultracentrífuga que opera a 50 000 rpm, há uma partícula posicionada 20 cm distante do eixo de giro. Obtenha o quociente entre a aceleração centrípeta sofrida por essa partícula e a aceleração gravitacional $g$.
 
 ## Solução
 

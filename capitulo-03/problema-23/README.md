@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma roda parte do repouso e sua velocidade angular aumenta uniformemente até 180 rpm em 3 min. Depois de girar com essa velocidade por algum tempo, é freada com desaceleração uniforme e leva 4 min para parar. O número total de rotações é 1080. Quanto tempo, ao todo, a roda ficou girando?
+A partir do repouso, uma roda ganha velocidade angular de forma uniforme até alcançar 180 rpm, processo que dura 3 min. Em seguida mantém essa rotação por um intervalo de tempo, até começar a desacelerar uniformemente e parar completamente após 4 min. Sabendo que o total de voltas dadas foi 1080, determine a duração total do movimento da roda.
 
 ## Solução
 

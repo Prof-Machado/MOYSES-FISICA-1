@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Dois trens passam pela mesma estação, sem parar, com 2 minutos de diferença, ambos a 60 km/h. O primeiro vai para o sul e o segundo para o oeste. (a) Determine o vetor velocidade relativa do segundo em relação ao primeiro. (b) Com origem na estação e instante inicial na passagem do primeiro trem, represente graficamente o vetor deslocamento relativo do segundo em relação ao primeiro em $t = 0$, $t = 2$ min e $t = 4$ min. Que forma tem a trajetória do segundo trem vista do primeiro? (c) A que distância mínima os trens passam um do outro? Em que instante?
+Com intervalo de dois minutos entre si, e ambos à velocidade de 60 km/h, dois trens cruzam a mesma estação sem parar — o primeiro seguindo para o sul, o segundo para o oeste. (a) Obtenha o vetor velocidade do segundo trem relativa ao primeiro. (b) Tomando a estação como origem e o momento de passagem do primeiro trem como instante zero, esboce a posição relativa do segundo trem frente ao primeiro, tomando os instantes $t = 0$, $t = 2$ min e $t = 4$ min, e diga que forma geométrica essa trajetória relativa descreve. (c) Qual é a menor distância alcançada entre os dois trens, e em que instante ela ocorre?
 
 ## Solução
 

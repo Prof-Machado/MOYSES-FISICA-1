@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bombardeiro a 300 m de altitude, voando a 180 km/h, mergulha num ângulo de 30° com a horizontal em perseguição a um carro que viaja a 90 km/h. A que distância horizontal do carro deve ser lançada uma bomba para que acerte o alvo?
+Voando a 300 m de altura e com velocidade de 180 km/h, um bombardeiro inicia um mergulho de 30° em relação à horizontal para perseguir um carro que se move a 90 km/h. Com que distância horizontal de antecedência, em relação ao carro, a bomba precisa ser solta para acertá-lo?
 
 ## Solução
 

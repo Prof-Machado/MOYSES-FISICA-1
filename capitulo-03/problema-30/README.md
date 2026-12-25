@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-A distância entre as cidades A e B é $l$. Um avião faz ida e volta entre A e B em linha reta, com velocidade $V$ em relação ao ar. (a) Calcule o tempo total de voo se o vento sopra com velocidade $v$ numa direção que forma ângulo $\theta$ com AB. Esse tempo depende do sentido do vento? (b) Mostre que a viagem só é possível se $v < V$ e calcule a razão entre o tempo $t_\parallel$ (vento na direção AB) e o tempo $t_\perp$ (vento perpendicular), resultado relevante para a experiência de Michelson e Morley. (c) Mostre que, qualquer que seja sua direção, o vento sempre prolonga a viagem de ida e volta.
+Separadas por uma distância $l$, duas cidades A e B são o destino de uma viagem de ida e volta feita por um avião em linha reta, cuja velocidade em relação ao ar vale $V$. (a) Calcule a duração total do percurso de ida e volta quando há vento de intensidade $v$ soprando numa direção que forma ângulo $\theta$ com a reta AB, e diga se esse tempo muda conforme o sentido do vento. (b) Demonstre que a viagem só é exequível quando $v < V$, e obtenha a razão entre o tempo $t_\parallel$ (vento alinhado com AB) e o tempo $t_\perp$ (vento perpendicular a AB) — resultado que tem relevância direta para o experimento de Michelson-Morley. (c) Mostre que, independentemente de sua direção, a presença do vento sempre aumenta a duração da viagem de ida e volta.
 
 ## Solução
 

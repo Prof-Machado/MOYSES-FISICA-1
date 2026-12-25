@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um rio de 1 km de largura tem correnteza de 1,5 km/h. Um homem atravessa de barco remando a 2,5 km/h em relação à água. (a) Qual é o tempo mínimo para atravessar? Onde ele desembarca nesse caso? (b) Ele quer chegar ao ponto diametralmente oposto na outra margem e tem duas opções: remar de forma a atingi-lo diretamente, ou remar perpendicularmente à margem, ser arrastado além do ponto e voltar caminhando. Se caminha a 6 km/h, qual opção é mais vantajosa e quanto tempo leva?
+Com 1 km de largura e correnteza de 1,5 km/h, um rio é atravessado de barco por um homem que rema com rapidez de 2,5 km/h relativa à água. (a) Determine o menor tempo possível para a travessia e o local de desembarque correspondente. (b) Agora, supondo que ele deseje alcançar exatamente o ponto da outra margem situado em frente ao de partida, compare duas estratégias: apontar o barco diretamente para esse destino, compensando a correnteza, ou remar perpendicularmente à margem e depois voltar a pé pela distância que a correnteza o desviou, caminhando a 6 km/h. Qual escolha resulta em menor tempo total, e qual é esse tempo?
 
 ## Solução
 

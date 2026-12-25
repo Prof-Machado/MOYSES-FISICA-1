@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Demonstre o resultado de Galileu (pág. 53 do livro): para uma dada velocidade inicial $v_0$, um projétil atinge o mesmo alcance $A$ com dois ângulos de elevação, $\theta = 45^\circ + \delta$ e $\theta = 45^\circ - \delta$, desde que $A$ não ultrapasse o alcance máximo $A_m = v_0^2/g$. Calcule $\delta$ em função de $v_0$ e $A$.
+Prove a propriedade de simetria descoberta por Galileu: ao fixar a velocidade inicial $v_0$ de um projétil, dois ângulos de lançamento simétricos em torno de $45^\circ$, isto é, $\theta = 45^\circ + \delta$ e $\theta = 45^\circ - \delta$, produzem exatamente o mesmo alcance $A$, desde que esse alcance não supere o valor máximo possível $A_m = v_0^2/g$. Obtenha a expressão de $\delta$ em termos de $v_0$ e $A$.
 
 ## Solução
 

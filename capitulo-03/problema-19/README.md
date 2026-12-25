@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Com que velocidade linear você está se movendo devido à rotação da Terra em torno do eixo? E devido à translação da Terra em torno do Sol (aproxime a órbita por um círculo)? Em cada caso, calcule a sua aceleração centrípeta em m/s² e expresse-a como percentual da aceleração da gravidade.
+Qual é o módulo da sua velocidade linear decorrente apenas da rotação diária da Terra sobre seu próprio eixo? E qual seria essa velocidade considerando somente a translação anual em torno do Sol, tratando a órbita terrestre como circular? Para ambas as situações, obtenha a aceleração centrípeta correspondente, em m/s², e indique-a também como fração percentual de $g$.
 
 ## Solução
 

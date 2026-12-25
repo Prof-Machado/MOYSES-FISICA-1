@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um jogador, a 20,5 m do gol adversário, levanta a bola com velocidade inicial de 15 m/s e a passa ao centroavante, alinhado com ele e com o gol, a 5,5 m do gol. O centroavante, de 1,80 m de altura, acerta uma cabeçada na bola, dando-lhe um incremento de velocidade na direção horizontal, e marca gol. (a) De que ângulo a bola havia sido levantada? (b) Qual foi o incremento de velocidade dado pela cabeçada? Considere cuidadosamente todas as soluções possíveis.
+A 20,5 m da meta adversária, um jogador bate a bola para cima a 15 m/s, endereçando-a ao centroavante do time — alinhado com ele e com o gol — que se posiciona a 5,5 m da linha final. O companheiro, de 1,80 m de altura, encontra a bola de cabeça e acrescenta-lhe apenas velocidade horizontal, fazendo o gol. (a) Com que inclinação a bola foi erguida? (b) Qual foi o acréscimo de velocidade dado pela cabeçada? Avalie atentamente todas as soluções possíveis.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Qual é a hora entre 9 h e 10 h em que o ponteiro dos minutos coincide com o das horas? Depois do meio-dia, qual é a primeira vez que os três ponteiros voltam a coincidir?
+Entre as 9h e as 10h, em que exato momento os ponteiros das horas e dos minutos de um relógio se sobrepõem? Já passado o meio-dia, qual é o primeiro horário em que os três ponteiros — horas, minutos e segundos — voltam todos a coincidir simultaneamente?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um helicóptero sai do hangar, percorre 100 m numa pista para o sul, dobra para outra pista rumo ao leste, percorre mais 100 m e então sobe verticalmente até 100 m de altitude. Calcule: (a) a magnitude do deslocamento total; (b) o ângulo de elevação em relação ao solo, visto do hangar; (c) a direção da projeção sobre o solo do deslocamento total.
+Partindo do hangar, um helicóptero avança 100 m rumo ao sul por uma pista, muda de direção para seguir 100 m a leste por outra pista, e em seguida ascende na vertical até alcançar 100 m de altitude. Obtenha: (a) o módulo do deslocamento resultante do percurso; (b) o ângulo que esse deslocamento faz com o plano horizontal, tomando o hangar como referência; (c) para que direção aponta, visto de cima, o trajeto percorrido ao nível do solo.
 
 ## Solução
 

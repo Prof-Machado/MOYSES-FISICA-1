@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um trem viaja para o norte a 120 km/h. A fumaça da locomotiva forma uma trilha que se estende numa direção 14° a leste da direção sul, com o vento soprando do oeste. Qual é a velocidade do vento?
+Rumando ao norte a 120 km/h, um trem deixa para trás uma trilha de fumaça orientada 14° a leste do sul, sabendo-se que o vento vem do oeste. Determine a velocidade desse vento.
 
 ## Solução
 

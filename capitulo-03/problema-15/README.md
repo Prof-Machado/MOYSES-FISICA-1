@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O alcance de um projétil é 4 vezes sua altura máxima, e ele permanece no ar durante 2 s. (a) Em que ângulo foi lançado? (b) Qual foi a velocidade inicial? (c) Qual é o alcance?
+Um projétil fica no ar por 2 s, e o alcance atingido equivale a quatro vezes a altura máxima alcançada durante o voo. Obtenha: (a) o ângulo de lançamento; (b) a rapidez inicial; (c) o valor do alcance.
 
 ## Solução
 

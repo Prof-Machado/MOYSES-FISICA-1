@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Mostre que a magnitude da soma de dois vetores $\mathbf a$ e $\mathbf b$ está sempre entre os limites $\big||\mathbf a| - |\mathbf b|\big| \le |\mathbf a + \mathbf b| \le |\mathbf a| + |\mathbf b|$. Em que situações são atingidos os valores extremos?
+Prove que, para quaisquer vetores $\mathbf a$ e $\mathbf b$, o módulo da soma dos dois fica restrito ao intervalo $\big||\mathbf a| - |\mathbf b|\big| \le |\mathbf a + \mathbf b| \le |\mathbf a| + |\mathbf b|$, e identifique as configurações geométricas em que cada fronteira dessa desigualdade é efetivamente alcançada.
 
 ## Solução
 

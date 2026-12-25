@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No problema do caçador e do macaco (Seç. 3.1): o caçador mira diretamente o macaco, que se solta do galho no instante do disparo. Mostre analiticamente que a bala atinge o alvo e calcule em que instante isso ocorre, para uma distância horizontal $d$ entre eles, altura $h$ do galho e velocidade inicial $v_0$ da bala. Interprete o resultado.
+No cenário do caçador e do macaco (Seç. 3.1), em que o animal solta-se do galho exatamente quando o disparo ocorre e o atirador aponta direto para ele, prove por meio de cálculo que o projétil efetivamente alcança o alvo, determinando o instante em que esse encontro acontece — considerando distância horizontal $d$ entre os dois, altura $h$ do galho e velocidade inicial $v_0$ da bala — e discuta o significado físico desse resultado.
 
 ## Solução
 

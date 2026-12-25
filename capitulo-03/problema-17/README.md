@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma pedra cai de um balão que se desloca horizontalmente. Ela fica no ar durante 3 s e atinge o solo numa direção que faz 30° com a vertical. (a) Qual é a velocidade do balão? (b) De que altura caiu a pedra? (c) Que distância percorreu na horizontal? (d) Com que velocidade atinge o solo?
+De um balão que se move horizontalmente, cai uma pedra que permanece 3 s em queda até tocar o chão numa trajetória que forma 30° com a direção vertical. Determine: (a) a rapidez do balão no instante da queda; (b) a altura de onde a pedra partiu; (c) o deslocamento horizontal percorrido por ela; (d) o módulo de sua velocidade ao atingir o solo.
 
 ## Solução
 

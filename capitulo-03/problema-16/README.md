@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um canhão lança um projétil por cima de uma montanha de altura $h$, de modo que ele passe quase tangenciando o cume $C$ no ponto mais alto da trajetória. A distância horizontal entre o canhão e o cume é $R$. Atrás da montanha há uma depressão de profundidade $d$ (Fig. 3.36). Determine a distância horizontal entre o ponto de lançamento $O$ e o ponto $P$ onde o projétil atinge o solo, em função de $R$, $d$ e $h$.
+Um projétil disparado por um canhão sobrevoa uma elevação de altura $h$, roçando de leve seu pico $C$ justamente no topo da sua trajetória parabólica, estando o canhão a uma distância horizontal $R$ desse pico. Do outro lado da elevação existe uma depressão com profundidade $d$ (ver Fig. 3.36). Expresse, em termos de $R$, $d$ e $h$, a distância horizontal entre o ponto de disparo $O$ e o ponto $P$ onde o projétil finalmente toca o solo.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um carro de corridas percorre, em sentido anti-horário, uma pista circular de 1 km de diâmetro, passando pela extremidade sul a 60 km/h no instante $t = 0$. A partir daí o piloto acelera uniformemente, atingindo 240 km/h em 10 s. (a) Que distância o carro percorre entre $t = 0$ e $t = 1$ s? (b) Determine o vetor aceleração média entre $t = 0$ e $t = 10$ s.
+Numa pista circular com 1 km de diâmetro, um carro de corrida roda em sentido anti-horário, cruzando o ponto mais ao sul da pista a 60 km/h no instante $t = 0$. Daí em diante, o piloto imprime aceleração uniforme ao veículo até alcançar 240 km/h, feito que leva 10 s. (a) Qual o comprimento do arco percorrido entre $t = 0$ e $t = 1$ s? (b) Calcule o vetor aceleração média do carro no intervalo entre $t = 0$ e $t = 10$ s.
 
 ## Solução
 

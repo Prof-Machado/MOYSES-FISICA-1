@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um jogador de futebol inexperiente chuta um pênalti a 9 m do gol, levantando a bola com velocidade inicial de 15 m/s. A altura da trave é de 2,4 m. Calcule: (a) a que distância máxima da trave, atrás do gol, um apanhador de bola pode ficar agachado; (b) a que distância mínima devem ficar os espectadores para não correr risco nenhum de levar uma bolada.
+A 9 m da linha do gol, um atacante iniciante bate um pênalti erguendo a bola a 15 m/s de rapidez inicial, sabendo que a trave tem 2,4 m de altura. Determine: (a) até que distância máxima, por trás do gol, alguém agachado conseguiria ficar sem risco de ser atingido; (b) a distância mínima segura para a torcida, de modo que ninguém corra perigo de levar uma bolada.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-As magnitudes de $\mathbf a$ e $\mathbf b$ são iguais. Qual é o ângulo entre $\mathbf a + \mathbf b$ e $\mathbf a - \mathbf b$?
+Considerando $\mathbf a$ e $\mathbf b$ com módulos idênticos, determine o ângulo formado entre os vetores $\mathbf a + \mathbf b$ e $\mathbf a - \mathbf b$.
 
 ## Solução
 

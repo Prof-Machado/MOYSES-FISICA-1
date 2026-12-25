@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Generalize o problema anterior: mostre que um projétil lançado do chão com velocidade $v_0$ pode atingir um ponto à distância $x$ e altura $y$ com dois ângulos de elevação diferentes, desde que o ponto $(x, y)$ esteja abaixo da "parábola de segurança" $y = \tfrac12\left(A_m - \dfrac{x^2}{A_m}\right)$, onde $A_m$ é o alcance máximo.
+Estendendo o raciocínio do item anterior, mostre que, para um projétil disparado do nível do solo com rapidez inicial $v_0$, existem dois ângulos de lançamento distintos capazes de levá-lo até um ponto de coordenadas $(x, y)$ — desde que esse ponto fique sob a curva chamada "parábola de segurança", $y = \tfrac12\left(A_m - \dfrac{x^2}{A_m}\right)$, sendo $A_m$ o alcance máximo possível.
 
 ## Solução
 

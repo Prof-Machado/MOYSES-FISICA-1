@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um jogador de basquete quer encestar a bola levantando-a de uma altura de 2 m do chão, com velocidade inicial de 7 m/s. A distância da bola à vertical que passa pelo centro do cesto é de 3 m, e o aro está a 3,05 m de altura. Em que ângulo a bola deve ser levantada?
+Para arremessar de forma a acertar a cesta, um jogador de basquete solta a bola a 2 m de altura, imprimindo-lhe velocidade inicial de 7 m/s. O aro encontra-se a 3,05 m acima do piso, e a linha vertical que passa por seu centro dista 3 m do ponto de lançamento. Com que inclinação a bola precisa ser arremessada?
 
 ## Solução
 

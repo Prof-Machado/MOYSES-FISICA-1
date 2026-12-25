@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um jato voa para o norte, de Brasília a Belém (1630 km), em 2 h 10 min. De lá segue para oeste e chega a Manaus, a 1290 km de Belém, após 1 h 50 min de voo. (a) Qual é o vetor deslocamento total? (b) Qual é o vetor velocidade média no trajeto Brasília–Belém? (c) Qual é o vetor velocidade média no trajeto Brasília–Manaus?
+Partindo de Brasília, um jato segue rumo norte até Belém — trajeto de 1630 km — concluído em 2 h 10 min. Na sequência, muda de rota para o oeste e alcança Manaus, cidade situada 1290 km além de Belém, levando mais 1 h 50 min de voo. Determine: (a) o vetor deslocamento total da aeronave; (b) o vetor velocidade média entre Brasília e Belém; (c) o vetor velocidade média considerando o percurso completo entre Brasília e Manaus.
 
 ## Solução
 

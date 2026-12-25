@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma mangueira, com o bico a 1,5 m do solo, é apontada para cima num ângulo de 30° com o chão. O jato atinge um canteiro a 15 m de distância. (a) Com que velocidade o jato sai da mangueira? (b) Que altura ele atinge?
+O bico de uma mangueira, posicionado 1,5 m acima do chão, dispara um jato de água inclinado 30° em relação ao solo, que alcança um canteiro situado a 15 m de distância horizontal. Calcule: (a) a rapidez com que a água deixa o bico; (b) a altura máxima atingida pelo jato.
 
 ## Solução
 

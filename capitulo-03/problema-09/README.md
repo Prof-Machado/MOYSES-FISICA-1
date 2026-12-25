@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Num jogo de vôlei, a 14,5 m da rede, é dado um saque "jornada nas estrelas". A bola sobe a 20 m acima da altura de lançamento e desce até essa mesma altura num ponto do campo adversário a 1 m da rede e 8 m à esquerda do ponto de lançamento. (a) Em que ângulo a bola foi lançada? (b) Com que velocidade (em km/h) volta a atingir a altura do lançamento? (c) Quanto tempo decorre nesse percurso?
+Um saque de voleibol, apelidado de "jornada nas estrelas", parte de um ponto a 14,5 m da rede. Durante o voo, a bola ganha 20 m de altura acima do nível de lançamento e depois retorna a essa mesma altura exatamente sobre o campo adversário, num local 1 m além da rede e deslocado 8 m à esquerda da posição inicial do saque. Determine: (a) o ângulo de lançamento; (b) a rapidez, convertida para km/h, com que a bola volta a passar pela altura de saída; (c) a duração total desse trecho da trajetória.
 
 ## Solução
 
