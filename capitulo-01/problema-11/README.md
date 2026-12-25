@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Quando o Sol se põe, decorrem aproximadamente 2 minutos entre o instante em que o disco solar encosta no horizonte e sua ocultação completa. A partir desse dado, estime o diâmetro angular aparente do Sol visto da Terra, em graus e em radianos.
+No instante do pôr do sol, o disco solar demora cerca de 2 minutos entre o primeiro contato com o horizonte e seu desaparecimento total. Com base nesse intervalo, calcule a abertura angular com que o Sol aparece no céu, visto da Terra, fornecendo o resultado em graus e também convertido para radianos.
 
 ## Solução
 

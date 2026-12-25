@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No século III a.C., Aristarco de Samos estimou a razão $d_S/d_L$ entre a distância $d_S$ da Terra ao Sol e a distância $d_L$ da Terra à Lua medindo o ângulo $\theta$ entre as direções em que a Lua e o Sol são vistos da Terra quando a Lua está exatamente "meio cheia" (metade do disco iluminado; nesse instante o ângulo Terra–Lua–Sol é reto). O valor que obteve foi $\theta = 87^\circ$. (a) Encontre a estimativa de Aristarco para $d_S/d_L$. (b) Com base nos valores conhecidos hoje, $d_S/d_L \approx 389$, ache o valor real de $\theta$ e critique o método de Aristarco.
+Por volta do século III a.C., Aristarco de Samos, astrônomo grego, desenvolveu um método geométrico para estimar a relação $d_S/d_L$ entre as distâncias da Terra ao Sol e da Terra à Lua, respectivamente $d_S$ e $d_L$. O método consiste em medir o ângulo $\theta$ formado entre as direções Terra–Lua e Terra–Sol no instante em que a Lua se encontra em quarto (meio iluminada), quando o ângulo Terra–Lua–Sol é reto. Aristarco mediu $\theta = 87^\circ$. (a) Calcule a razão $d_S/d_L$ que se obtém a partir dessa medida. (b) O valor hoje aceito é $d_S/d_L \approx 389$; a partir dele, obtenha qual teria sido o ângulo $\theta$ correto e comente por que o método de Aristarco tinha limitações práticas.
 
 ## Solução
 

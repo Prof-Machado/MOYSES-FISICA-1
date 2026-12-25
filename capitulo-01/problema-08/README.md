@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Estima-se que a densidade média de matéria no Universo seja da ordem de 3 átomos de hidrogênio por m³. (a) Estime a massa total contida dentro do raio do Universo. (b) Estime o número total de núcleons (nêutrons e prótons) nesse volume. (c) Compare a densidade média de matéria no Universo com a densidade típica no interior do núcleo atômico.
+Tome como hipótese que o Universo apresenta, em matéria, uma densidade média equivalente a 3 átomos de hidrogênio em cada metro cúbico. (a) Estime a massa total existente dentro do raio do Universo. (b) Estime, nesse mesmo volume, o número total de núcleons — nêutrons e prótons — presentes. (c) Compare, em ordem de grandeza, essa densidade cósmica com a densidade observada no interior de um núcleo atômico.
 
 ## Solução
 

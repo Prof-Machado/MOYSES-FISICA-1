@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma amostra de rocha contém 1,58 mg de ²³⁸U e 0,342 mg de ²⁰⁶Pb, produto final estável da desintegração do ²³⁸U. Admitindo que todo o ²⁰⁶Pb encontrado provém da desintegração do ²³⁸U originalmente contido na amostra, qual é a idade da rocha?
+Uma rocha foi analisada e revelou duas massas: 1,58 mg do isótopo ²³⁸U e 0,342 mg de ²⁰⁶Pb, que é justamente o elemento estável em que essa cadeia radioativa termina. Admitindo que todo o chumbo-206 encontrado veio da desintegração do urânio-238 inicialmente presente, calcule há quanto tempo a rocha se formou.
 
 ## Solução
 

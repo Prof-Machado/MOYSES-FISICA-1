@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Admitindo que a idade do Universo é da ordem de 10 bilhões de anos, que fração do ²³⁸U inicialmente formado já se desintegrou?
+Suponha que o Universo tenha, em ordem de grandeza, 10 bilhões de anos de existência. Com essa duração, estime que fração da quantidade original de urânio-238 já se desintegrou até o presente.
 
 ## Solução
 

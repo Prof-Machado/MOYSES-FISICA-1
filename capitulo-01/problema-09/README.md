@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-A população atual da Terra é da ordem de 5 bilhões de pessoas e duplicou em menos de 50 anos. Se continuar duplicando a cada 50 anos, qual será a ordem de grandeza da população da Terra no ano 3000? Qual seria a área da superfície da Terra disponível por habitante nessa época, com as mesmas hipóteses?
+A Terra abriga atualmente perto de 5 bilhões de pessoas, população que dobrou em menos de 50 anos. Supondo que essa duplicação siga ocorrendo nesse mesmo ritmo, determine a ordem de grandeza da quantidade de pessoas que viveriam no planeta no ano 3000. Mantendo essas mesmas hipóteses, estime também, para essa época, a área de superfície terrestre disponível, em média, por habitante.
 
 ## Solução
 

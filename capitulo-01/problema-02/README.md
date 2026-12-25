@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Estime o número de folhas de uma árvore.
+Faça uma estimativa, em ordem de grandeza, do número de folhas que uma árvore possui. Novamente, trata-se de um problema de ordem de grandeza: proponha hipóteses plausíveis sobre o porte da árvore e sobre o tamanho de uma folha, e deduza o resultado a partir delas.
 
 ## Solução
 

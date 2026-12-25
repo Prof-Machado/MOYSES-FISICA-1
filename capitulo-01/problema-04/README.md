@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Estime o número médio de gotas de chuva que caem sobre uma área de 1 km² numa precipitação de 1 cm de chuva.
+Uma chuva cobriu um terreno de 1 km² com uma camada de água de 1 cm de espessura. Estime quantas gotas, em média, caíram para formar essa lâmina.
 
 ## Solução
 

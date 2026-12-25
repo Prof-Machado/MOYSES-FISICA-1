@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Quanto tempo leva a luz do Sol para chegar até a Terra? E até Plutão?
+Determine o intervalo de tempo que a luz solar leva para percorrer a distância entre o Sol e a Terra, e também entre o Sol e Plutão.
 
 ## Solução
 

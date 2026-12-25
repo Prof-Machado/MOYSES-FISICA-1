@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Segundo o físico inglês James Jeans, em cada inspiração há uma probabilidade apreciável de que penetre em nossos pulmões uma molécula de ar remanescente do último suspiro exalado por Júlio César. Verifique essa estimativa.
+O físico inglês James Jeans sugeriu que, a cada respiração, existe uma chance razoável de captarmos uma molécula de ar remanescente daquele que foi o último suspiro de Júlio César, dado há cerca de dois mil anos. Verifique essa afirmação por meio de uma estimativa quantitativa.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um parsec é a distância a partir da qual uma unidade astronômica (distância média Terra–Sol) seria vista subtendendo um ângulo (paralaxe) de 1 segundo de arco. Calcule 1 parsec em metros e em anos-luz.
+Por definição, um parsec corresponde à distância na qual o raio médio da órbita terrestre (uma unidade astronômica) subtende um ângulo de paralaxe igual a um segundo de arco. Determine quantos metros e quantos anos-luz equivalem a essa distância.
 
 ## Solução
 

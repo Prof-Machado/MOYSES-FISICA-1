@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-(a) Estime o número de grãos de areia da praia de Copacabana (ou de outra praia que você conheça melhor). (b) Estime o número de átomos contido num grão de areia. Compare as duas estimativas.
+(a) Para uma praia que você conheça (por exemplo, Copacabana), calcule aproximadamente quantos grãos de areia ela contém ao todo. (b) Depois, avalie quantos átomos há dentro de um único desses grãos. Compare as duas ordens de grandeza encontradas.
 
 ## Solução
 

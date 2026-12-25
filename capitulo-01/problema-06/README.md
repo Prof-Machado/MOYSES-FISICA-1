@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Em cada inspiração absorvemos cerca de 15 % do oxigênio que entra nos pulmões. Num elevador lotado de um prédio de apartamentos, preso entre dois andares, quanto tempo levaria para que 10 % do oxigênio contido na cabine fosse consumido?
+A cada respiração, uma pessoa absorve cerca de 15% do oxigênio contido no ar inalado. Suponha que um elevador cheio de moradores de um prédio fique preso entre dois andares. Estime quanto tempo seria necessário para que 10% de todo o oxigênio presente dentro da cabine fosse consumido pelos ocupantes.
 
 ## Solução
 

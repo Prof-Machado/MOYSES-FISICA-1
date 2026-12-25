@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Estime o número de fios de cabelo que você tem na cabeça. (Problemas de estimativa: buscar a **ordem de grandeza** típica e explicar o raciocínio.)
+Faça uma estimativa, em ordem de grandeza, da quantidade de fios de cabelo presentes na sua cabeça. Como se trata de um problema de estimativa, não se pede um valor exato: o importante é propor hipóteses razoáveis e justificar o raciocínio que leva ao resultado.
 
 ## Solução
 

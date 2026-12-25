@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Estime o volume ocupado pelo número de notas de R\$ 1,00 correspondente à dívida externa do Brasil. Se pudessem ser empilhadas, que altura atingiria a pilha?
+Suponha que a dívida externa de um país fosse paga inteiramente em cédulas de R\$ 1,00. Estime o volume total que essas notas ocupariam. Em seguida, imaginando que todas elas pudessem ser empilhadas uma sobre a outra, estime a altura alcançada por essa pilha.
 
 ## Solução
 

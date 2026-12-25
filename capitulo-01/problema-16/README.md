@@ -1,10 +1,10 @@
-# **PROBLEMA 1.16 · O CONTADOR DE AREIA DE ARQUIMEDES**
+# **PROBLEMA 1.16 · CÁLCULOS COM AREIA DE ARQUIMEDES**
 
 > Nussenzveig, *Física Básica 1 — Mecânica*, 4ª ed., Capítulo 1, Problema 16.
 
 ## Enunciado
 
-Em seu tratado "O Contador de Areia", Arquimedes inventou uma notação para números muito grandes e estimou quantos grãos de areia caberiam no "Universo" da época, cujo raio era a distância da Terra ao Sol. O número que encontrou, em notação moderna, seria inferior a 10⁵¹. Verifique a estimativa de Arquimedes.
+Arquimedes, em sua obra "Cálculos com Areia", desenvolveu uma notação própria para representar números extremamente grandes e, com ela, estimou quantos grãos de areia caberiam dentro do "Universo" tal como concebido em sua época — uma esfera cujo raio coincidia com a distância entre a Terra e o Sol. Em notação moderna, o valor por ele obtido seria inferior a 10⁵¹. Verifique se essa estimativa de Arquimedes está correta.
 
 ## Solução
 
