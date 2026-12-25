@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Em que latitude $\lambda$ o ângulo entre a direção do fio de prumo e a direção radial verdadeira (para o centro da Terra) é máximo? Quanto vale esse ângulo máximo?
+Existe uma latitude $\lambda$ na qual o desvio angular entre a vertical indicada por um fio de prumo e a direção radial exata (apontando ao centro do planeta) atinge seu valor máximo. Identifique essa latitude e calcule o valor desse desvio máximo.
 
 ## Solução
 
@@ -23,6 +23,10 @@ $$\delta_{max} = \frac{\omega^2R}{2g} = \frac{(7{,}29\times10^{-5})^2\times6{,}3
 ```text
 delta max = 0.0990 graus em lambda = 44.8
 ```
+
+## Dossiê completo (LaTeX)
+
+[SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf) · [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

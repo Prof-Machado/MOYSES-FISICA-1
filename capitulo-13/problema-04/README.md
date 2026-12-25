@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um homem de 100 kg pesa-se numa balança de molas confiável enquanto sobe de elevador até o 14.º andar e constata, satisfeito, que a balança registra 85 kg. Qual é a aceleração do elevador?
+Uma pessoa com massa de 100 kg resolve se pesar usando uma balança de mola bem calibrada, justamente enquanto é levada por um elevador até o 14º pavimento de um prédio. Para seu espanto, o visor acusa somente 85 kg. Determine a aceleração do elevador nesse trecho do trajeto.
 
 ## Solução
 
@@ -27,3 +27,7 @@ a = -1.47 m/s²
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

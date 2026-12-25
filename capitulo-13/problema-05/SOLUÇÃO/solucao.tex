@@ -1,0 +1,51 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 13 · Problema 13.5}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Pesando $200$ kg, um caixote viaja sobre a carroceria de um caminhão que trafega a $90$ km/h por uma via plana e reta. Ao notar um obstáculo adiante, o motorista aciona os freios e reduz a velocidade de modo uniforme, numa taxa de $2{,}5$ m/s², até parar por completo. Só que o atrito entre o caixote e o piso da carroceria, cujo coeficiente vale $0{,}25$, não é suficiente para acompanhar essa frenagem, de modo que a carga desliza para a frente. (a) Que velocidade ainda tem o caixote no momento em que o caminhão termina de parar? (b) Partindo de sua posição original na carroceria, a que distância o caixote finalmente se imobiliza?
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item Velocidade inicial comum ao caminhão e ao caixote: $v_0 = 90$ km/h $= 25$ m/s.
+\item O caminhão desacelera a $A = 2{,}5$ m/s² (dado). O caixote só pode desacelerar pela força de atrito, de módulo máximo $\mu mg$, o que corresponde a uma desaceleração $a = \mu g = 0{,}25\times 9{,}8 = 2{,}45$ m/s².
+\item Como $a = 2{,}45$ m/s² $ < A = 2{,}5$ m/s², o atrito não é suficiente para frear o caixote no mesmo ritmo do caminhão: o caixote escorrega para a frente em relação à carroceria, e o atrito (cinético, já que há deslizamento) atua para a frente sobre ele, desacelerando-o a uma taxa constante de $2{,}45$ m/s² enquanto durar o deslizamento.
+\item \textbf{(a)} O caminhão para no instante $t_1 = v_0/A = 25/2{,}5 = 10$ s. Nesse instante, a velocidade do caixote (que desacelerou a $2{,}45$ m/s² desde o início) é
+\[
+v_{\text{caixote}}(t_1) = v_0 - a\,t_1 = 25 - 2{,}45\times 10 = 0{,}5\ \text{m/s}.
+\]
+\item Como o caminhão já está parado e o caixote ainda se move a $0{,}5$ m/s em relação ao solo (logo, também em relação ao caminhão), o deslizamento continua, e o atrito segue desacelerando o caixote a $2{,}45$ m/s² até ele também parar.
+\item \textbf{(b)} Para achar o deslocamento relativo, calcula-se a distância total percorrida por cada corpo, do início do frear até o repouso final de cada um. O caixote desacelera uniformemente de $v_0$ a $0$ à taxa $a$, percorrendo
+\[
+d_{\text{caixote}} = \frac{v_0^2}{2a} = \frac{25^2}{2\times 2{,}45} = 127{,}55\ \text{m}.
+\]
+\item O caminhão desacelera uniformemente de $v_0$ a $0$ à taxa $A$, percorrendo
+\[
+d_{\text{caminhão}} = \frac{v_0^2}{2A} = \frac{25^2}{2\times 2{,}5} = 125{,}00\ \text{m},
+\]
+e permanece parado dali em diante.
+\item O deslocamento do caixote em relação à carroceria é a diferença entre as duas distâncias totais percorridas no referencial do solo, já que o caminhão não se move mais após $d_{\text{caminhão}}$:
+\[
+\Delta x = d_{\text{caixote}} - d_{\text{caminhão}} = 127{,}55 - 125{,}00 = 2{,}55\ \text{m}.
+\]
+\item A simulação numérica (\texttt{solucao.py}) integra as duas posições no tempo e confirma $v(t_1) = 0{,}50$ m/s e $\Delta x = 2{,}55$ m.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{v(t_1) = 0{,}50\ \text{m/s} \qquad \Delta x = 2{,}55\ \text{m}}
+\]
+
+\end{document}

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um balde cilíndrico com água gira com velocidade angular $\omega$ em torno de um eixo vertical; atingido o equilíbrio, a água gira junto com o balde. Usando que um fluido em equilíbrio não suporta forças tangenciais à superfície (no referencial do balde a força em cada ponto da superfície é normal a ela), prove que a superfície é um paraboloide de revolução e ache sua equação, com origem onde a superfície corta o eixo $Oz$.
+Um balde cilíndrico contendo água é posto a girar com velocidade angular constante $\omega$ em relação a um eixo vertical fixo. Depois que o regime permanente se estabelece — isto é, quando toda a massa líquida passa a acompanhar a rotação do recipiente sem deslizamento relativo —, mostre que a forma adquirida pela superfície livre é um paraboloide de revolução. Para isso, lembre que um líquido em repouso relativo não resiste a tensões tangenciais, de modo que, no referencial não inercial solidário ao balde, a resultante das forças sobre cada ponto da superfície deve ser perpendicular a ela. Escreva a equação dessa superfície tomando a origem no ponto onde ela intercepta o eixo $Oz$.
 
 ## Solução
 
@@ -21,6 +21,10 @@ Girada em torno de $Oz$, essa parábola gera um paraboloide de revolução.
 ```text
 omega = 8.0 rad/s: desnível borda-centro = 7.35 cm
 ```
+
+## Dossiê completo (LaTeX)
+
+[SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf) · [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $m$ está em repouso sobre uma cunha de inclinação $\theta$. A cunha, inicialmente em repouso numa mesa horizontal, é posta em movimento com aceleração $A$ que cresce gradualmente, empurrando o bloco contra a rampa (figura). Sendo $\mu_e$ o coeficiente de atrito estático entre bloco e cunha, para que valor de $A$ o bloco começa a deslizar para cima?
+Um bloco de massa $m$ repousa sobre a face inclinada de uma cunha, que faz um ângulo $\theta$ com a horizontal. Essa cunha, parada sobre uma mesa plana, passa a se mover com uma aceleração cujo módulo $A$ vai sendo aumentado pouco a pouco. Sendo $\mu_e$ o coeficiente estático de atrito entre essas duas superfícies, qual deve ser o módulo mínimo de $A$ capaz de fazer o bloco começar a escorregar rampa acima?
 
 ## Solução
 
@@ -29,3 +29,7 @@ theta = 30, mu = 0,2: A = 8.61 m/s²
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $m = 1$ kg desliza sem atrito sobre um carrinho, preso a uma mola de constante $k = 25$ N/m, inicialmente relaxada. O carrinho é acelerado a partir do repouso com aceleração constante $\lvert\mathbf A\rvert = 2{,}5$ m/s². Mostre que o bloco executa um MHS e calcule: (a) a amplitude; (b) o período; (c) a compressão máxima da mola.
+Um corpo de massa $m = 1$ kg apoia-se sem atrito sobre um carrinho e está ligado a uma mola de constante elástica $k = 25$ N/m, inicialmente sem deformação alguma. A partir do repouso, o carrinho ganha uma aceleração constante cujo módulo é $|\mathbf A| = 2{,}5$ m/s². Demonstre que, em consequência disso, o bloco passa a oscilar em MHS, e obtenha: (a) a amplitude dessa oscilação; (b) o período do movimento; (c) o valor máximo atingido pela compressão da mola.
 
 ## Solução
 
@@ -29,3 +29,7 @@ x0 = 0.1 m; T = 1.257 s; xmax = 0.200 m
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

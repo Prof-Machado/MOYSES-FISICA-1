@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Admita que uma massa $M$ com aceleração $\mathbf a$ exerce sobre uma massa $m$ em repouso, à distância $r$, uma força gravitacional de módulo $GMma/(c^2r)$ (por analogia com a carga acelerada do eletromagnetismo). Se todas as demais massas do Universo têm aceleração $\mathbf a$ em relação a $m$ e somarmos os módulos das forças, a resultante é $\gamma ma$, com $\gamma = \sum_i GM_i/(c^2r_i)$; pelo princípio de Mach, deveríamos ter $\gamma \sim 1$. Supondo a massa $M_U$ do Universo distribuída uniformemente numa esfera de raio $R_U$ com $m$ no centro, mostre que $\gamma = \dfrac{3}{2}\dfrac{GM_U}{c^2R_U}$ e estime $\gamma$ com $M_U$ do Cap. 1, Probl. 8, e $R_U \sim 2\times10^{10}$ anos-luz.
+Em eletromagnetismo, uma carga $q_1$ submetida a aceleração $a$ produz sobre uma carga $q_2$ em repouso, a uma distância $r$, uma força elétrica de intensidade $kq_1q_2a/(c^2r)$. Postule, por analogia, que uma massa $M$ acelerada com aceleração $a$ gera sobre uma massa $m$ parada, à mesma distância $r$, uma força gravitacional de intensidade $GMma/(c^2r)$. Suponha agora que, no referencial de $m$, cada uma das demais massas do universo esteja sujeita a essa mesma aceleração $a$; somando escalarmente (em vez de vetorialmente) o módulo de cada contribuição, a força total sobre $m$ equivaleria a $\gamma ma$, com $\gamma = \sum_i GM_i/(c^2r_i)$ estendida a todo o cosmos. O Princípio de Mach exigiria $\gamma \sim 1$. Para estimar esse valor, distribua a massa $M_U$ do Universo de maneira uniforme numa esfera de raio $R_U$, com $m$ posicionada exatamente no centro. Mostre que, nessas condições, $\gamma = \dfrac{3}{2}\dfrac{GM_U}{c^2R_U}$, e calcule numericamente $\gamma$ usando o valor de $M_U$ obtido no Cap. 1, Probl. 8, e $R_U \sim 2\times10^{10}$ anos-luz.
 
 ## Solução
 
@@ -25,6 +25,10 @@ Não muito longe de 1, considerada a incerteza das estimativas cosmológicas.
 ```text
 integral: 1.5000 (3/2); R_U = 1.89e+26 m; gamma = 0.059
 ```
+
+## Dossiê completo (LaTeX)
+
+[SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf) · [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

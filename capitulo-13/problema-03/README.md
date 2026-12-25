@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Na traseira de um caminhão aberto que acelera uniformemente a 3 m/s² numa estrada horizontal, um estudante quer lançar uma bola para o ar de modo que ela volte às suas mãos sem que ele saia do lugar. Em que ângulo com a vertical a bola deve ser lançada?
+Um estudante distraído viaja de pé na parte traseira de uma caçamba aberta, que ganha velocidade de modo constante, numa taxa de 3 m/s², sobre uma pista reta e nivelada. Ele pretende arremessar uma bola para cima e recebê-la de volta sem sair do lugar onde está. Com que inclinação, tomada a partir da vertical, ele deve arremessar a bola?
 
 ## Solução
 
@@ -25,3 +25,7 @@ theta = 17.0 graus; retorno: x = 8.88e-16, y = 1.78e-15
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

@@ -1,0 +1,55 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 13 · Problema 13.6}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um bloco de massa $m$ repousa sobre a face inclinada de uma cunha, que faz um ângulo $\theta$ com a horizontal. Essa cunha, parada sobre uma mesa plana, passa a se mover com uma aceleração cujo módulo $A$ vai sendo aumentado pouco a pouco. Sendo $\mu_e$ o coeficiente estático de atrito entre essas duas superfícies, qual deve ser o módulo mínimo de $A$ capaz de fazer o bloco começar a escorregar rampa acima?
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item Trabalha-se no referencial da cunha (não inercial). A cunha acelera horizontalmente com módulo $A$, no sentido que empurra sua face inclinada contra o bloco; nesse referencial surge sobre o bloco a força de inércia horizontal $mA$, de sentido oposto ao da aceleração.
+\item Decompõe-se as forças sobre o bloco em componentes paralela e perpendicular à superfície da rampa. O peso $mg$ (vertical) tem componente $mg\cos\theta$ perpendicular à rampa (comprimindo-a contra a superfície) e $mg\sin\theta$ ao longo da rampa, apontando rampa abaixo.
+\item A força de inércia horizontal $mA$ tem componente $mA\sin\theta$ perpendicular à rampa (também comprimindo o bloco contra a superfície) e $mA\cos\theta$ ao longo da rampa, apontando rampa acima.
+\item Equilíbrio na direção perpendicular à rampa (o bloco não se descola da superfície):
+\[
+N = mg\cos\theta + mA\sin\theta.
+\]
+\item No limiar de começar a subir, o bloco está na iminência de deslizar rampa acima; a força de atrito estático, reagindo a essa tendência, aponta rampa abaixo, com módulo máximo $\mu_e N$. O equilíbrio ao longo da rampa nesse limiar é
+\[
+mA\cos\theta = mg\sin\theta + \mu_e N.
+\]
+\item Substituindo $N$ da equação perpendicular:
+\[
+mA\cos\theta = mg\sin\theta + \mu_e\left(mg\cos\theta + mA\sin\theta\right).
+\]
+\item Isolando $A$ (dividindo por $m\cos\theta$ e reagrupando os termos em $A$):
+\[
+A\left(\cos\theta - \mu_e\sin\theta\right) = g\left(\sin\theta + \mu_e\cos\theta\right)
+\ \Longrightarrow\
+A = g\,\frac{\sin\theta + \mu_e\cos\theta}{\cos\theta - \mu_e\sin\theta} = g\,\frac{\tan\theta + \mu_e}{1-\mu_e\tan\theta}.
+\]
+\item Esse valor de $A$ é o limiar mínimo: para $A$ maior que esse limiar, a componente ao longo da rampa da força de inércia supera a soma de gravidade e atrito máximo, e o bloco escorrega rampa acima. Se $\mu_e\tan\theta \geq 1$, o denominador se anula ou troca de sinal, e não existe valor finito de $A$ que faça o bloco subir: o atrito é grande o bastante para impedir esse deslizamento em qualquer aceleração.
+\item Verificação numérica (\texttt{solucao.py}) com $\theta = 30^\circ$ e $\mu_e = 0{,}2$: $\tan 30^\circ = 0{,}577$, logo
+\[
+A = 9{,}8\,\frac{0{,}577+0{,}2}{1-0{,}2\times 0{,}577} = 8{,}61\ \text{m/s}^2.
+\]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{A = g\,\frac{\tan\theta + \mu_e}{1-\mu_e\tan\theta} \qquad (\text{v\'alido se } \mu_e\tan\theta < 1)}
+\]
+
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 13 · Problema 13.2}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um corpo de massa $m = 1$ kg apoia-se sem atrito sobre um carrinho e está ligado a uma mola de constante elástica $k = 25$ N/m, inicialmente sem deformação alguma. A partir do repouso, o carrinho ganha uma aceleração constante cujo módulo é $|\mathbf A| = 2{,}5$ m/s². Demonstre que, em consequência disso, o bloco passa a oscilar em MHS, e obtenha: (a) a amplitude dessa oscilação; (b) o período do movimento; (c) o valor máximo atingido pela compressão da mola.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item Trabalhando no referencial não inercial do carrinho, surge sobre o bloco uma força de inércia $-m\mathbf A$, de módulo constante $mA$ e sentido oposto ao da aceleração do carrinho.
+\item Tomando $x$ como a compressão da mola (medida a partir do comprimento natural), a mola exerce força restauradora $-kx$. A equação de movimento do bloco nesse referencial é
+\[
+m\ddot x = mA - kx.
+\]
+\item Reorganizando em torno de um novo ponto de equilíbrio $x_0 = \dfrac{mA}{k}$:
+\[
+m\ddot x = -k\left(x - x_0\right) \ \Longrightarrow\ \ddot x + \omega^2\left(x - x_0\right) = 0,\qquad \omega = \sqrt{\frac{k}{m}}.
+\]
+Essa é a equação de um MHS em torno de $x_0$, o que prova a afirmação do enunciado.
+\item Com $m = 1$ kg, $k = 25$ N/m e $A = 2{,}5$ m/s²: $x_0 = \dfrac{(1)(2{,}5)}{25} = 0{,}1$ m.
+\item O bloco parte do repouso em $x=0$, ou seja, a $0{,}1$ m do novo equilíbrio $x_0$. Esse afastamento inicial é, por definição, a amplitude da oscilação: $\text{(a)}\ \ A_{\text{osc}} = x_0 = 0{,}1$ m.
+\item O período do MHS depende apenas de $m$ e $k$: $\text{(b)}\ \ T = \dfrac{2\pi}{\omega} = 2\pi\sqrt{\dfrac{m}{k}} = 2\pi\sqrt{\dfrac{1}{25}} = 1{,}257$ s.
+\item A compressão máxima ocorre no outro extremo da oscilação, simétrico a $x=0$ em torno de $x_0$: $\text{(c)}\ \ x_{\max} = 2x_0 = 0{,}2$ m.
+\item A simulação numérica (\texttt{solucao.py}) reproduz $x(t) = x_0\left(1-\cos\omega t\right)$ e confirma $x_0 = 0{,}1$ m, $T = 1{,}257$ s e $x_{\max}=0{,}200$ m.
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{A_{\text{osc}} = 0{,}1\ \text{m},\quad T = 1{,}257\ \text{s},\quad x_{\max} = 0{,}2\ \text{m}}
+\]
+
+\end{document}

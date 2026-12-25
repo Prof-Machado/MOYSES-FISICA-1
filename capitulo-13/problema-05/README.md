@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um caminhão transporta um caixote de 200 kg a 90 km/h numa estrada horizontal. Avistando um obstáculo, o motorista freia com desaceleração uniforme de 2,5 m/s² até parar. O caixote desliza então pela carroceria, com coeficiente de atrito 0,25. (a) Qual é a velocidade do caixote quando o caminhão para? (b) A que distância de sua posição inicial na carroceria o caixote para de deslizar?
+Pesando 200 kg, um caixote viaja sobre a carroceria de um caminhão que trafega a 90 km/h por uma via plana e reta. Ao notar um obstáculo adiante, o motorista aciona os freios e reduz a velocidade de modo uniforme, numa taxa de 2,5 m/s², até parar por completo. Só que o atrito entre o caixote e o piso da carroceria, cujo coeficiente vale 0,25, não é suficiente para acompanhar essa frenagem, de modo que a carga desliza para a frente. (a) Que velocidade ainda tem o caixote no momento em que o caminhão termina de parar? (b) Partindo de sua posição original na carroceria, a que distância o caixote finalmente se imobiliza?
 
 ## Solução
 
@@ -31,3 +31,7 @@ $$\Delta x = 2{,}55\ \text{m}$$
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

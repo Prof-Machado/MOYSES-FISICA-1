@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Para uma massa de ar girando em torno de um centro à latitude $\lambda$, com velocidade horizontal $v'$, mostre que a componente horizontal da força de Coriolis atua como força centrípeta. Com $\lambda = 45°$: (a) calcule a componente horizontal da força de Coriolis sobre 1 m³ de ar com $v' = 45$ km/h (densidade do ar 1,29 kg/m³); (b) estime o raio de curvatura do movimento circular associado.
+Considere uma parcela de ar que descreve uma trajetória circular em torno de um centro de baixa pressão, numa latitude $\lambda$, deslocando-se horizontalmente com rapidez $v'$. Demonstre que, nessa situação, a parcela horizontal da força de Coriolis desempenha o papel de força centrípeta do movimento. Adotando $\lambda = 45°$: (a) determine o módulo dessa força de Coriolis horizontal agindo sobre $1\,\text{m}^3$ de ar deslocando-se a $v' = 45$ km/h, sabendo que a densidade do ar vale $1{,}29\ \text{kg/m}^3$; (b) a partir desse resultado, obtenha o raio de curvatura da trajetória circular.
 
 ## Solução
 
@@ -23,6 +23,10 @@ $$F = 2m\omega v'\sin\lambda = 2\times1{,}29\times7{,}29\times10^{-5}\times12{,}
 ```text
 F = 1.662e-03 N; r = 121 km
 ```
+
+## Dossiê completo (LaTeX)
+
+[SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf) · [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

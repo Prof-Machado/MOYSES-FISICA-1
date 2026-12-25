@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Resolva o problema do caçador e do macaco (Cap. 3, Probl. 1) no referencial do macaco. A trajetória da bala é parabólica no referencial do caçador. Que forma ela assume no referencial do macaco? Que movimento a bala descreve nesse referencial? Quanto tempo leva para atingir o macaco?
+Retome o episódio envolvendo o caçador e o macaco, descrito no Capítulo 3, Problema 1, porém agora conduza a análise a partir do referencial do macaco, que cai livremente assim que ocorre o disparo. Já se sabe que, visto pelo caçador, o percurso da bala é uma parábola. A pergunta é: qual curva a bala percorre aos olhos do macaco? Que classificação cabe a esse movimento? E quanto tempo transcorre entre o disparo e o encontro da bala com o macaco?
 
 ## Solução
 
@@ -29,3 +29,7 @@ t = l/v0 = 0.750 s; distância final bala-macaco = 3.55e-15 m
 ```bash
 python solucao.py
 ```
+
+## Dossiê completo (LaTeX)
+
+[`SOLUÇÃO/solucao.pdf`](SOLUÇÃO/solucao.pdf) · [`SOLUÇÃO/solucao.tex`](SOLUÇÃO/solucao.tex)

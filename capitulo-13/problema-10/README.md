@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Com o raciocínio da Seç. 13.7(b) (princípio de equivalência), estime o ângulo de deflexão gravitacional $\theta$ de um raio de luz que, no vácuo, tangencia um corpo esfericamente simétrico de raio $R$ e massa $M$ e percorre depois um trajeto de comprimento $l \ll R$ (de modo que se possa desprezar a variação da gravidade ao longo de $l$). Estime $\theta$ para o Sol ($R = 6{,}95\times10^8$ m, $M = 1{,}99\times10^{30}$ kg) e $l = 10^4$ km.
+Usando o mesmo raciocínio do princípio de equivalência discutido na Seç. 13.7(b), obtenha uma estimativa do ângulo $\theta$ pelo qual um feixe de luz se desvia, ao passar no vácuo tangenciando a superfície de um corpo esférico de massa $M$ e raio $R$, enquanto percorre, em seguida, uma distância $l$ muito menor que $R$ — pequena o bastante para que a aceleração gravitacional possa ser tratada como aproximadamente constante nesse trecho. Calcule esse $\theta$ para o caso do Sol ($R = 6{,}95\times10^8$ m, $M \approx 1{,}99\times10^{30}$ kg), tomando $l = 10^4$ km.
 
 ## Solução
 
@@ -25,6 +25,10 @@ $$\theta = 1{,}5\times10^{-8}\ \text{rad} = 3\times10^{-3}\ \text{segundos de ar
 ```text
 g = 275.0 m/s²; theta = 1.53e-08 rad = 3.2e-03 segundos de arco
 ```
+
+## Dossiê completo (LaTeX)
+
+[SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf) · [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 
