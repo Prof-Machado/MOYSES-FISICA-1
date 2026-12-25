@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloquinho de 100 g está numa extremidade de uma prancha de 2 m e 0,5 kg. Os coeficientes de atrito estático e cinético entre bloquinho e prancha são 0,4 e 0,35. A prancha está sobre uma mesa horizontal lisa (atrito desprezível). Com que força máxima podemos empurrar a outra extremidade da prancha para que o bloquinho não deslize sobre ela? Se empurrarmos com 3 N, depois de quanto tempo o bloquinho cairá da prancha?
+Um bloquinho de 100 g está sobre a extremidade de uma prancha de 2 m e 0,5 kg; entre bloquinho e prancha os coeficientes de atrito valem 0,4 (estático) e 0,35 (cinético), e a prancha repousa sobre uma mesa horizontal sem atrito. Qual a maior força que se pode aplicar na outra ponta da prancha sem que o bloquinho deslize sobre ela? Aplicando, em vez disso, uma força de 3 N, em quanto tempo o bloquinho cai da prancha?
 
 ## Solução
 

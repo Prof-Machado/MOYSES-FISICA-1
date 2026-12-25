@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Qual é a frequência de cíclotron de um elétron no campo magnético da Terra, tomando seu valor típico de 0,5 gauss? Se um elétron acelerado por uma diferença de potencial de 250 V se move nesse campo, perpendicularmente a ele, qual é o raio de curvatura da órbita?
+Adotando 0,5 gauss como intensidade típica do campo magnético terrestre, obtenha a frequência de cíclotron de um elétron nesse campo. Em seguida, para um elétron acelerado por uma diferença de potencial de 250 V e que se move perpendicularmente a esse mesmo campo, calcule o raio de curvatura da trajetória.
 
 ## Solução
 

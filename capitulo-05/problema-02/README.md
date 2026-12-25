@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Com os dados do problema anterior, calcule que fração da distância Terra–Lua é preciso percorrer (a partir da Terra) para que a atração gravitacional da Terra seja compensada pela da Lua.
+Partindo dos mesmos dados de raio e densidade do problema anterior, encontre, ao longo da reta que une os centros da Terra e da Lua, a fração da distância total (medida a partir do centro terrestre) em que a força de atração da Terra se anula com a força de atração lunar.
 
 ## Solução
 

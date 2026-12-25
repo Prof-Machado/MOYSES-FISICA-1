@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco é lançado para cima, a 5 m/s, sobre uma rampa de 45°. O coeficiente de atrito cinético entre bloco e rampa é 0,3. (a) Qual é a distância máxima percorrida pelo bloco ao longo da rampa? (b) Quanto tempo ele leva para subir? (c) Quanto tempo leva para descer? (d) Com que velocidade chega ao pé da rampa?
+Com velocidade inicial de 5 m/s, um bloco sobe uma rampa inclinada a 45°; entre o bloco e a rampa há coeficiente de atrito cinético 0,3. Determine: (a) até onde, ao longo da rampa, o bloco consegue avançar; (b) quanto tempo dura essa subida; (c) quanto tempo o bloco gasta ao descer de volta; (d) com que rapidez ele retorna à base da rampa.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Na figura, as molas $M_1$ e $M_2$ têm massa desprezível, o mesmo comprimento relaxado $l_0$ e constantes $k_1$ e $k_2$. Mostre que o par pode ser substituído por uma mola única equivalente, de constante $k$, e calcule $k$ nos casos (a), molas em série, e (b), molas lado a lado ligadas à mesma ponta.
+As molas $M_1$ e $M_2$, de massa desprezível, compartilham o mesmo comprimento relaxado $l_0$, mas têm constantes elásticas distintas, $k_1$ e $k_2$. Mostre que o conjunto das duas, tanto (a) ligadas uma após a outra quanto (b) lado a lado com as pontas presas num mesmo ponto, equivale a uma única mola de constante $k$, e determine essa constante equivalente em cada arranjo.
 
 ## Solução
 

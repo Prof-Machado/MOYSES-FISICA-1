@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O coeficiente de atrito estático entre as roupas de uma pessoa e a parede cilíndrica de uma centrífuga de parque de diversões, de 2 m de raio, é 0,5. Qual é a velocidade angular mínima (em rpm) para que a pessoa fique colada à parede, suspensa acima do chão?
+Numa centrífuga de parque de diversões, de parede cilíndrica com 2 m de raio, o atrito estático entre a parede e as roupas de quem está dentro vale 0,5. Qual a menor velocidade angular, em rpm, necessária para manter uma pessoa colada à parede, com os pés fora do chão?
 
 ## Solução
 

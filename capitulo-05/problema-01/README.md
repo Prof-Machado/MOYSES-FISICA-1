@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um astronauta, com seu traje espacial, consegue pular a uma altura de 60 cm na Terra. A que altura conseguirá pular na Lua? Os raios médios da Terra e da Lua são 6371 km e 1738 km, e as densidades médias são 5,52 g/cm³ e 3,34 g/cm³, respectivamente.
+Com o traje espacial completo, um astronauta salta na Terra até uma altura máxima de 60 cm. Supondo o mesmo impulso na Lua, até que altura ele chegaria lá? Para os cálculos, use raio médio de 6371 km e densidade média de 5,52 g/cm³ para a Terra, e raio médio de 1738 km e densidade média de 3,34 g/cm³ para a Lua.
 
 ## Solução
 

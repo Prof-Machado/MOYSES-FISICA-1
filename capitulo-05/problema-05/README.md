@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Leve em conta a resistência do ar, supondo-a proporcional à magnitude da velocidade. Nessas condições, um pedregulho lançado verticalmente para cima, a partir de uma certa altura, demora mais, menos ou o mesmo tempo para subir até a altura máxima do que para voltar até a altura do lançamento? Explique.
+Considere que o ar resiste ao movimento com uma força proporcional à rapidez do corpo. Um pedregulho é lançado para cima a partir de certa altura: o tempo de subida até o ponto mais alto é maior, menor ou igual ao tempo que ele leva para descer de volta até essa altura? Justifique sua resposta.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Duas bolinhas de isopor, de 0,5 g cada, estão suspensas por fios de 30 cm amarrados no mesmo ponto. Comunica-se a mesma carga elétrica a cada bolinha; os fios se afastam até formar um ângulo de 60° entre si. Qual é o valor da carga?
+Duas esferinhas de isopor, com 0,5 g de massa cada, pendem de fios de 30 cm presos num ponto comum. Ao receberem a mesma carga elétrica, os fios se abrem até um ângulo de 60° entre eles. Determine essa carga.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco está numa extremidade de uma prancha de 2 m. Erguendo-se lentamente essa extremidade, o bloco começa a escorregar quando ela está a 1,03 m de altura, e então leva 2,2 s para deslizar até a outra extremidade, que ficou no chão. Qual é o coeficiente de atrito estático entre bloco e prancha? E o cinético?
+Uma extremidade de uma prancha de 2 m, com um bloco apoiado nela, é erguida devagar; o bloco passa a escorregar quando essa ponta atinge 1,03 m de altura, e nesse momento ele gasta 2,2 s para chegar à outra extremidade (que ficou no chão). Determine os coeficientes de atrito estático e cinético entre bloco e prancha.
 
 ## Solução
 

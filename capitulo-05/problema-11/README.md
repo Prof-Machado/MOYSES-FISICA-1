@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um pintor está sobre uma plataforma suspensa de uma polia (figura): a corda 1 prende a polia ao teto; a corda passa pela polia, com um lado (2) preso à plataforma e o outro (3) puxado pelo pintor. Puxando a corda em 3, ele faz a plataforma subir com aceleração $g/4$. O pintor tem 80 kg e a plataforma 40 kg. Calcule as tensões nas cordas 1, 2 e 3 e a força que o pintor exerce sobre a plataforma.
+Uma plataforma de 40 kg, com um pintor de 80 kg em pé sobre ela, está suspensa por uma polia: a corda 1 fixa a polia ao teto, enquanto a corda que passa sobre a polia tem uma ponta (corda 2) amarrada à plataforma e a outra (corda 3) nas mãos do pintor. Ao puxar a corda 3, o pintor eleva a plataforma com aceleração $g/4$. Encontre as trações nas três cordas e a força que o pintor aplica sobre a plataforma.
 
 ## Solução
 

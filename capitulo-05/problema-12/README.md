@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura, $m_1 = 20$ kg e $m_2 = 40$ kg estão num plano inclinado de 30°, ligados entre si pelo fio 1; o fio 2 liga $m_2$ a uma polia no topo, e o fio 3 desce da polia até $m_3 = 60$ kg, apoiado num plano de 60°. Desprezando as massas das polias e dos fios e o atrito, calcule a aceleração do sistema e as tensões nos fios 1, 2 e 3.
+Dois blocos, $m_1 = 20$ kg e $m_2 = 40$ kg, presos entre si pelo fio 1, estão sobre um plano inclinado de 30°; o fio 2 liga $m_2$ a uma polia no alto desse plano, de onde o fio 3 desce até $m_3 = 60$ kg, apoiado num segundo plano, de 60°. Ignorando o atrito e as massas de polias e fios, encontre a aceleração comum do sistema e as trações nos três fios.
 
 ## Solução
 

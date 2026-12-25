@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura, $m_1 = 1$ kg, $m_2 = 3$ kg e $m_3 = 2$ kg; polias e cordas têm massa desprezível. Uma única corda vai de $m_1$, passa por uma polia fixa, desce, passa por baixo da polia móvel que sustenta $m_3$, sobe, passa por outra polia fixa e desce até $m_2$. Calcule as acelerações $a_1$, $a_2$ e $a_3$ e a tensão $T$ da corda.
+Com polias e cordas de massa desprezível, um sistema tem $m_1 = 1$ kg, $m_2 = 3$ kg e $m_3 = 2$ kg. Uma única corda sai de $m_1$, sobe até uma polia fixa, desce e contorna por baixo a polia móvel de onde pende $m_3$, sobe de novo até outra polia fixa e desce até $m_2$. Encontre a tensão $T$ dessa corda e as acelerações $a_1$, $a_2$ e $a_3$ das três massas.
 
 ## Solução
 

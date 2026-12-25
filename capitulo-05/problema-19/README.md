@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura, a bolinha de massa $m$ está presa por dois fios de massa desprezível ao eixo vertical AB e gira com velocidade angular $\omega$ em torno dele. O fio superior faz 60° com o eixo em A; o inferior faz 30° com o eixo em B; $AB = l$. Calcule as tensões nos fios superior e inferior. Para que valor de $\omega$ o fio inferior ficaria frouxo?
+Presa por dois fios sem massa a um eixo vertical AB de comprimento $l$, uma bolinha de massa $m$ gira com velocidade angular $\omega$ em torno desse eixo; o fio de cima forma 60° com o eixo no ponto A, e o de baixo forma 30° com o eixo no ponto B. Encontre as trações nos dois fios e o valor de $\omega$ a partir do qual o fio de baixo fica bambo.
 
 ## Solução
 

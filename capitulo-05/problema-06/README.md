@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O sistema da figura está em equilíbrio: duas molas iguais, de comprimento relaxado 0,5 m e massa desprezível, ligam o ponto P a duas paredes separadas por $d = 1$ m. Uma massa $m = 1$ kg pendurada em P faz o ponto descer $h = 15$ cm. Calcule a constante $k$ das molas.
+Duas molas idênticas, sem massa e com 0,5 m de comprimento natural, prendem um ponto P a duas paredes afastadas por $d = 1$ m uma da outra; o sistema está em equilíbrio. Ao pendurar em P uma massa $m = 1$ kg, esse ponto desce $h = 15$ cm. Encontre a constante elástica $k$ das molas.
 
 ## Solução
 

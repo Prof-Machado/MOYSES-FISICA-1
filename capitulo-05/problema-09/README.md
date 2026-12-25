@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura (máquina de Atwood), mostre que a aceleração $a$ da massa $M$ e a tensão $T$ da corda (desprezando as massas da corda e da polia) são $a = \left(\dfrac{M-m}{M+m}\right)g$ e $T = \dfrac{2mM}{M+m}\,g$.
+Numa máquina de Atwood (polia e corda de massa desprezível), duas massas $M$ e $m$ pendem presas pelas extremidades da mesma corda. Demonstre que a aceleração $a$ comum aos dois blocos e a tensão $T$ da corda valem $a = \left(\dfrac{M-m}{M+m}\right)g$ e $T = \dfrac{2mM}{M+m}\,g$.
 
 ## Solução
 

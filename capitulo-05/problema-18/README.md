@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um trem atravessa uma curva de raio de curvatura 100 m a 30 km/h. A distância entre os trilhos é de 1 m. De que altura é preciso levantar o trilho externo para minimizar a pressão que o trem exerce sobre ele ao passar pela curva?
+A 30 km/h, um trem faz uma curva de 100 m de raio sobre trilhos separados por 1 m. Para que o trem deixe de pressionar o trilho externo nessa curva, de quanto é preciso elevá-lo?
 
 ## Solução
 

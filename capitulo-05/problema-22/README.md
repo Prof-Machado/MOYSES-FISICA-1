@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um feixe de prótons, movendo-se ao longo do eixo $Ox$ com velocidade de $10^{6}$ m/s, penetra numa região com campo magnético uniforme de 100 gauss dirigido ao longo de $Oz$. Calcule a deflexão do feixe na direção $y$ depois de penetrar 50 cm ao longo da direção $x$ na região do campo.
+Ao longo do eixo $Ox$, com velocidade de $10^{6}$ m/s, um feixe de prótons entra numa região onde há campo magnético uniforme de 100 gauss orientado ao longo de $Oz$. Depois de avançar 50 cm na direção $x$ dentro dessa região, qual o desvio do feixe na direção $y$?
 
 ## Solução
 

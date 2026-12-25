@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um feixe de elétrons de velocidade $3\times10^{6}$ m/s penetra horizontalmente na região entre duas placas defletoras de 2 cm de extensão, onde há um campo elétrico vertical de 1 kV/m. Calcule o ângulo de deflexão e a magnitude da velocidade do feixe ao sair da região entre as placas.
+Horizontalmente, com velocidade de $3\times10^{6}$ m/s, um feixe de elétrons atravessa uma região de 2 cm entre placas defletoras, onde atua um campo elétrico vertical de 1 kV/m. Determine o ângulo de desvio do feixe e sua rapidez ao deixar essa região.
 
 ## Solução
 

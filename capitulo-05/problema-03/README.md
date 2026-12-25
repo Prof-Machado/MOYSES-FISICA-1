@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No átomo de hidrogênio, a distância média entre o elétron e o próton é de aproximadamente 0,5 Å. Calcule a razão entre as atrações coulombiana e gravitacional das duas partículas no átomo. A que distância entre o elétron e o próton a atração coulombiana se tornaria igual à atração gravitacional existente entre eles no átomo? Compare com a distância Terra–Lua.
+No átomo de hidrogênio, próton e elétron ficam, em média, a cerca de 0,5 Å de distância. Determine o quociente entre as intensidades das forças coulombiana e gravitacional que agem entre essas duas partículas. Depois, encontre a separação entre elétron e próton na qual a força coulombiana teria a mesma intensidade da força gravitacional calculada para 0,5 Å, e compare esse valor com a distância média entre a Terra e a Lua.
 
 ## Solução
 

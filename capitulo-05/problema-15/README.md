@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura, o bloco 1, de 10 kg, está num plano inclinado de 45°, com coeficiente de atrito estático 0,5; um fio paralelo ao plano passa por uma polia no topo e sustenta o bloco 2, pendurado. Entre que valores mínimo e máximo pode variar a massa $m$ do bloco 2 para que o sistema permaneça em equilíbrio?
+Apoiado num plano inclinado de 45°, com coeficiente de atrito estático 0,5, está um bloco de 10 kg (bloco 1); um fio ligado a ele passa por uma polia no topo do plano e sustenta, do outro lado, um bloco 2 de massa $m$. Para que faixa de valores de $m$ (mínimo e máximo) o sistema continua em equilíbrio?
 
 ## Solução
 

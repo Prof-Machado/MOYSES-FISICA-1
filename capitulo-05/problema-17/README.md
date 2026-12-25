@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma curva semicircular horizontal numa estrada tem 30 m de raio. Se o coeficiente de atrito estático entre os pneus e o asfalto é 0,6, qual é a velocidade máxima (em km/h) com que um carro pode fazer a curva sem derrapar?
+Numa estrada, uma curva semicircular tem 30 m de raio, e o atrito estático entre pneu e asfalto vale 0,6. Até que velocidade máxima, em km/h, um carro consegue fazer essa curva sem derrapar?
 
 ## Solução
 
