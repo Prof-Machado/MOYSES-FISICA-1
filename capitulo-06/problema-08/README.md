@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula move-se ao longo de $x$ sob a força $F(x) = -kx + Kx^2$, com $k = 200$ N/m e $K = 300$ N/m². (a) Calcule a energia potencial $U(x)$, com $U(0) = 0$, e faça o gráfico de $U(x)$ para $-0{,}5\ \text{m} < x < 1$ m. (b) Ache as posições de equilíbrio e discuta sua estabilidade. (c) Para que valores de $x$ e da energia total $E$ a partícula pode ter movimento oscilatório? (d) Discuta qualitativamente o movimento nas demais regiões do eixo $x$. (Dado: $\int_0^x x'^n dx' = x^{n+1}/(n+1)$.)
+Uma força que depende da posição, $F(x) = -kx + Kx^2$ (com $k = 200$ N/m e $K = 300$ N/m²), atua sobre uma partícula que se move ao longo do eixo $x$. (a) Tomando $U(0) = 0$, obtenha a expressão de $U(x)$ e esboce seu gráfico no intervalo $-0{,}5$ m $< x < 1$ m. (b) Identifique as posições de equilíbrio e classifique cada uma quanto à estabilidade. (c) Em que faixa de $x$, e para qual intervalo de energia total $E$, o movimento resultante é oscilatório? (d) Descreva qualitativamente o comportamento esperado nas demais regiões do eixo. (Use, se preciso, $\int_0^x x'^n dx' = x^{n+1}/(n+1)$.)
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Resolva o problema 8 do Capítulo 4 (martelo que crava um prego a uma profundidade $l$; mostrar que a força média sobre o prego dividida pelo peso do martelo vale $h/l$, sendo $h$ a altura de queda livre que daria ao martelo a velocidade $v$) a partir da conservação de energia.
+Refaça o oitavo exercício do Capítulo 4, desta vez usando o princípio de conservação da energia: naquele contexto, um martelo crava um prego até certa profundidade $l$, e pede-se mostrar que a força média que o prego sofre, dividida pelo peso do martelo, é igual a $h/l$ — onde $h$ representa a altura equivalente de queda livre, isto é, a altura que, numa queda a partir do repouso, faria o martelo atingir a mesma velocidade $v$ de impacto.
 
 ## Solução
 

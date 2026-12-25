@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um sistema de duas lâminas delgadas de mesma massa $m$, ligadas por uma mola de constante $k$ e massa desprezível, está sobre uma mesa horizontal (a mola na vertical entre elas). (a) De quanto a mola está comprimida na posição de equilíbrio? (b) Comprime-se a lâmina superior, abaixando-a uma distância adicional $x$ a partir do equilíbrio, e solta-se. Até que distância acima do equilíbrio ela sobe, supondo que a lâmina inferior continue na mesa? (c) Qual é o valor mínimo de $x$ no item (b) para que a lâmina inferior salte da mesa?
+Sobre uma mesa horizontal repousam duas lâminas finas, cada uma de massa $m$, unidas verticalmente por uma mola (constante elástica $k$, massa desprezível) que fica entre elas. (a) Encontre o quanto essa mola fica comprimida quando o conjunto está em equilíbrio. (b) Partindo do equilíbrio, empurra-se a lâmina de cima para baixo, abaixando-a de um valor extra $x$, e em seguida ela é liberada; admitindo que a lâmina inferior nunca deixe a mesa, até onde acima do ponto de equilíbrio a lâmina superior chega a subir? (c) Para esse mesmo $x$, qual é o menor valor que faz a lâmina de baixo efetivamente se desprender da mesa?
 
 ## Solução
 

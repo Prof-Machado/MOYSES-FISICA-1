@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m = 1$ kg, lançada sobre um trilho retilíneo com velocidade de 3 m/s, está sujeita à força $F(x) = -a - bx$, com $a = 4$ N, $b = 1$ N/m e $x$ o deslocamento (em m) a partir da posição inicial. (a) Em que pontos do trilho a velocidade se anula? (b) Faça o gráfico da velocidade entre esses pontos. (c) A que tipo de lei de forças corresponde $F(x)$?
+Sobre um trilho retilíneo, uma partícula de 1 kg é lançada com rapidez inicial de 3 m/s, sofrendo a ação de uma força que depende da posição $x$ (medida a partir do ponto de partida) segundo $F(x) = -a - bx$, sendo $a = 4$ N e $b = 1$ N/m. (a) Localize os pontos do trilho em que a partícula fica momentaneamente parada. (b) Esboce como a rapidez varia entre esses pontos. (c) Classifique o tipo de força descrito por essa $F(x)$.
 
 ## Solução
 

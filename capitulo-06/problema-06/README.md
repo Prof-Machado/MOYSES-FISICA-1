@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma balança de mola é calibrada de modo que o prato desce 1 cm quando uma massa de 0,5 kg está em equilíbrio sobre ele. Uma bola de 0,5 kg de massa fresca de pão, guardada numa prateleira 1 m acima do prato, escorrega e cai sobre ele. Desprezando as massas do prato e da mola, de quanto desce o prato?
+Ao apoiar sobre o prato de uma balança de mola uma massa de 0,5 kg em repouso, o prato afunda exatamente 1 cm — é assim que a balança está calibrada. Agora, uma bola de pão fresco, também de 0,5 kg, que estava guardada numa prateleira a 1 m de altura acima do prato, escorrega dali e vem cair sobre a balança. Tratando o prato e a mola como objetos sem massa própria, qual é o afundamento total do prato nesse impacto?
 
 ## Solução
 

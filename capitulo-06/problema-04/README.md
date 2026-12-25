@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura (polias e fios de massa desprezível), um fio preso ao teto passa por baixo de uma polia móvel, que sustenta $m_1 = 1$ kg, sobe, passa por uma polia fixa no teto e desce até $m_2 = 2$ kg. (a) O sistema é solto do repouso quando as distâncias das massas ao teto são $l_1$ e $l_2$. Usando conservação da energia, calcule as velocidades de $m_1$ e $m_2$ depois que $m_2$ desceu uma distância $x_2$. (b) Calcule daí as acelerações $a_1$ e $a_2$. (c) Verifique os resultados usando as leis de Newton.
+Todas as polias e os fios do arranjo têm massa desprezível: um fio amarrado ao teto desce, contorna por baixo uma roldana móvel que carrega $m_1 = 1$ kg, volta a subir até uma roldana fixa presa ao teto e desce de novo, terminando em $m_2 = 2$ kg. Partindo do repouso, com as duas massas a distâncias $l_1$ e $l_2$ do teto, o conjunto é liberado. (a) Obtenha, pelo balanço de energia, com que rapidez cada massa se move no instante em que $m_2$ já tiver descido uma distância $x_2$. (b) A partir disso, determine as acelerações $a_1$ e $a_2$. (c) Confirme tudo isso aplicando diretamente as leis de Newton ao sistema.
 
 ## Solução
 

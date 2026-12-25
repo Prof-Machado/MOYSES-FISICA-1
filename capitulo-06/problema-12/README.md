@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um carrinho desliza do alto de uma montanha-russa de 5 m de altura, com atrito desprezível. Chegando ao ponto A, no sopé da montanha, ele é freado pelo terreno AB coberto de areia e para em 1,25 s. Qual é o coeficiente de atrito cinético entre o carrinho e a areia?
+Partindo do topo de uma montanha-russa situado a 5 m de altura, um carrinho desce sem sofrer resistência alguma até alcançar o pé do percurso, no ponto A. Dali em diante, ele atravessa um trecho arenoso, indicado por AB na figura, que o vai freando por atrito até imobilizá-lo completamente — processo que leva 1,25 s. A partir desses dados, obtenha o valor numérico que mede o atrito cinético entre a areia e o carrinho.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um garoto quer atirar um pedregulho de 50 g num passarinho pousado num galho 5 m à sua frente e 2 m acima do seu braço. Usa um estilingue em que cada elástico se estica 1 cm para uma força de 1 N. Ele aponta numa direção a 30° da horizontal. De que distância deve puxar os elásticos para acertar o passarinho?
+Mirando um passarinho pousado 5 m adiante e 2 m acima da altura de seu braço, um garoto prepara um estilingue cujos elásticos se alongam 1 cm para cada newton de força aplicada. Ele vai disparar um pedregulho de 50 g segundo uma direção que forma 30° com a horizontal. Quanto ele precisa esticar os elásticos para que o projétil atinja exatamente o passarinho?
 
 ## Solução
 

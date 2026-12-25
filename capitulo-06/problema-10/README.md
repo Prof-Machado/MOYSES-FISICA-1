@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um cabo uniforme, de massa $M$ e comprimento $L$, está equilibrado sobre uma pequena polia de massa desprezível, com metade do cabo pendente de cada lado. Por um pequeno desequilíbrio, o cabo começa a deslizar para um dos lados, com atrito desprezível. Com que velocidade o cabo está se movendo quando sua outra extremidade deixa a polia?
+Uma polia pequena e sem massa sustenta um cabo uniforme, de comprimento total $L$ e massa $M$, equilibrado de modo que trechos iguais, de $L/2$, pendam de cada um dos lados. Uma perturbação mínima faz esse equilíbrio se romper, e o cabo passa a escorregar, sem qualquer atrito, para um dos lados. No momento em que a última porção do cabo abandona a polia, com que rapidez o conjunto está se deslocando?
 
 ## Solução
 

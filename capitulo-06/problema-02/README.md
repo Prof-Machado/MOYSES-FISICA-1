@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura, $M = 3$ kg e $m = 1$ kg estão ligados por um fio que passa por uma polia fixa; $M$ está apoiado no suporte S a uma altura $d = 2$ m do chão e $m$ está no chão. O suporte é retirado num dado instante. (a) Usando conservação de energia, ache a velocidade com que $M$ chega ao chão. (b) Verifique o resultado calculando a aceleração do sistema pelas leis de Newton.
+Dois blocos, $M = 3$ kg e $m = 1$ kg, estão conectados por um fio ideal que passa sobre uma polia fixa. O bloco $m$ fica sobre o chão, enquanto $M$ repousa apoiado num suporte S, a $d = 2$ m de altura. De repente, em certo instante, o suporte é removido. (a) Determine, pela conservação de energia, com que rapidez $M$ atinge o solo. (b) Confirme esse valor obtendo a aceleração do sistema diretamente a partir das equações de Newton.
 
 ## Solução
 

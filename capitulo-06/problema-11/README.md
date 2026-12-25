@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m$ move-se em uma dimensão com a energia potencial $U(x)$ da figura: no "poço" entre $x_1$ e $x_2$ (largura $l$) o potencial é constante e igual a $V_0$; nas bordas ele sobe abruptamente até $V_1$ (idealização de um potencial que varia rapidamente). A partícula está dentro do poço com energia $E$, com $V_0 < E < V_1$. Mostre que o movimento será periódico e calcule o período.
+Considere uma partícula, de massa $m$, confinada a um movimento unidimensional descrito pela energia potencial $U(x)$ esquematizada na figura: entre as paredes em $x_1$ e $x_2$, separadas por uma largura $l$, $U$ permanece constante e igual a $V_0$, mas sobe de forma abrupta até $V_1$ assim que se atinge qualquer uma das bordas (essa subida brusca representa, de forma idealizada, um potencial que varia muito rapidamente numa região estreita). Supondo que a energia da partícula, $E$, satisfaça $V_0 < E < V_1$, enquanto ela está dentro desse poço, demonstre que o movimento resultante se repete em ciclos e determine a duração de cada ciclo.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $m = 5$ kg desliza sobre uma mesa horizontal com coeficientes de atrito cinético 0,5 e estático 0,6 e colide com uma mola de massa desprezível, de constante $k = 250$ N/m, inicialmente relaxada. O bloco atinge a mola a 1 m/s. (a) Qual é a deformação máxima da mola? (b) O que acontece depois que a mola atinge a deformação máxima? (c) Que fração da energia inicial é dissipada pelo atrito nesse processo?
+Deslizando por uma mesa horizontal onde atuam coeficientes de atrito 0,5 (cinético) e 0,6 (estático), um bloco de 5 kg vem a colidir com uma mola (massa desprezível, $k = 250$ N/m) que inicialmente não está nem esticada nem comprimida. No instante do choque, a rapidez do bloco é de 1 m/s. (a) Até onde a mola chega a se deformar? (b) Descreva o que ocorre ao bloco logo após esse ponto de deformação máxima. (c) Qual fração da energia cinética original acaba perdida para o atrito ao longo de todo o processo?
 
 ## Solução
 

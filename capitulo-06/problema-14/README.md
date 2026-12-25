@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um pêndulo é afastado da vertical de um ângulo de 60° e solto em repouso. Para que ângulo com a vertical sua velocidade será a metade da velocidade máxima atingida?
+Partindo do repouso, um pêndulo é liberado depois de deslocado até formar 60° com a vertical. Em qual ângulo, medido também a partir da vertical, a rapidez desse pêndulo corresponderá à metade do maior valor que ela chega a alcançar durante o movimento?
 
 ## Solução
 

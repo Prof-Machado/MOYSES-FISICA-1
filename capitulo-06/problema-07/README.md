@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de 2 kg desloca-se ao longo de uma reta. Entre $x = 0$ e $x = 7$ m está sujeita à força $F(x)$ do gráfico: $F = -2$ N de 0 a 2 m; cresce linearmente até $+2$ N em 4 m (anulando-se em 3 m); vale $+2$ N de 4 a 6 m; cai linearmente a zero em 7 m. Calcule a velocidade da partícula depois de percorrer 2, 3, 4, 6 e 7 m, sabendo que em $x = 0$ ela é 3 m/s.
+Um corpo de 2 kg desliza sobre um trilho retilíneo, deslocando-se de $x = 0$ até $x = 7$ m sob a ação de uma força $F(x)$ cujo gráfico, por partes, vale: $-2$ N entre 0 e 2 m; sobe linearmente, passando por zero em 3 m, até atingir $+2$ N em 4 m; mantém-se em $+2$ N de 4 a 6 m; e decai linearmente até se anular em 7 m. Partindo de $x=0$ com rapidez igual a 3 m/s, qual é o valor da velocidade do corpo nos pontos $x = 2$ m, $3$ m, $4$ m, $6$ m e $7$ m?
 
 ## Solução
 
