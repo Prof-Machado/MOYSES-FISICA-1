@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Usando o Problema 6 e a analogia com o movimento unidimensional num potencial (Seç. 6.5): (a) para a interação gravitacional do Probl. 6(c), calcule a distância $r_0$ do mínimo de $V_{ef}$ e a energia $E_0$ correspondente; mostre que $r_0$ é o raio da órbita circular de energia $E_0$. (b) Mostre que, para $0 > E > E_0$, $r$ oscila entre $r_p$ e $r_a$ (periélio e afélio da órbita elíptica de energia $E$); calcule o semieixo maior $a$ e mostre que $E$ só depende de $a$. (c) Calcule a velocidade numa órbita elíptica de semieixo $a$, à distância $r$ do centro. (d) Calcule a excentricidade $e$ em função de $a$, $E$ e $l$.
+Com base no potencial efetivo do problema anterior e explorando o paralelo com o movimento unidimensional sob um potencial (já discutido anteriormente no curso): (a) para a atração gravitacional entre duas massas tratada no item (c) do Problema 11.6, obtenha a distância $r_0$ onde $V_{ef}$ atinge seu mínimo e a energia $E_0$ associada a esse ponto; verifique que $r_0$ corresponde ao raio da órbita circular de energia $E_0$. (b) Mostre que, quando $0 > E > E_0$, o raio $r$ oscila entre dois valores extremos $r_p$ e $r_a$ — respectivamente o periélio e o afélio da trajetória elíptica correspondente; obtenha o semieixo maior $a$ dessa elipse e mostre que o valor de $E$ fica determinado unicamente por ele. (c) Determine a velocidade numa órbita elíptica de semieixo $a$, a uma distância $r$ do centro de força. (d) Obtenha a excentricidade $e$ em termos de $a$, $E$ e $l$.
 
 ## Solução
 
@@ -31,6 +31,10 @@ $$e = \sqrt{1 + \frac{l^2}{2ma^2E}}$$
 ```text
 r0 = 1, E0 = -0,5; E = -0.3: rp = 0.6126, ra = 2.7208, a = 1.6667 (-GMm/2E = 1.6667); e = 0.6325 = (ra-rp)/(ra+rp) = 0.6325
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

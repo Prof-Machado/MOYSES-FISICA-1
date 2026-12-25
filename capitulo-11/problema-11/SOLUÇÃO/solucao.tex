@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 11 · Problema 11.11}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um carro de massa $M$ descreve, no sentido anti-horário, uma trajetória circular horizontal de raio $R$, mantendo velocidade escalar constante $v$. Tomando como referência o centro de massa de uma dessas rodas — que coincide com seu centro geométrico —, o vetor momento angular $\mathbf L'$ resulta do produto entre o momento de inércia $I$ da roda nesse eixo e a velocidade angular própria $\boldsymbol\omega$ com que ela gira sobre si mesma, isto é, $\mathbf L' = I\boldsymbol\omega$. Determine módulo, direção e sentido do momento angular interno (de rotação própria), do momento angular externo (orbital, associado ao movimento do centro da roda ao longo da pista) e do momento angular total da roda, tudo em termos de $v$, $R$, $M$, $a$ (o raio da roda) e $I$.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+
+\item \textbf{Momento angular interno (de rotação própria).} A roda rola sem deslizar sobre a pista, de modo que sua velocidade angular de giro em torno do próprio eixo satisfaz $\omega = v/a$. O eixo da roda é horizontal e aponta radialmente (perpendicular à direção do movimento do carro). Usando a regra da mão direita, com o carro avançando e girando no sentido anti-horário visto de cima, $\boldsymbol\omega$ (e portanto $\mathbf L'$) aponta horizontalmente, \textbf{na direção do centro da pista}:
+\[
+|\mathbf L'| = I\omega = \frac{Iv}{a}.
+\]
+
+\item \textbf{Momento angular orbital (externo).} O centro da roda acompanha o centro de massa do carro, descrevendo um círculo de raio $R$ no sentido anti-horário, com velocidade $v$. Tratando essa parte da roda como uma massa pontual associada $M$ que percorre esse círculo, o momento angular orbital em relação ao centro da pista tem módulo
+\[
+|\mathbf L_{\text{orb}}| = MvR,
+\]
+e aponta na direção \textbf{vertical, para cima} (perpendicular ao plano da pista, consistente com o giro anti-horário visto de cima).
+
+\item \textbf{Momento angular total.} As duas contribuições, $\mathbf L'$ (horizontal, radial, apontando para o centro da pista) e $\mathbf L_{\text{orb}}$ (vertical), são mutuamente perpendiculares. O módulo do momento angular total resulta da soma vetorial dessas componentes ortogonais:
+\[
+|\mathbf L| = \sqrt{\big(MvR\big)^2 + \left(\frac{Iv}{a}\right)^2} = v\sqrt{M^2R^2+\left(\frac{I}{a}\right)^2}.
+\]
+O vetor $\mathbf L$ fica inclinado de um ângulo $\theta$ em relação à vertical, com
+\[
+\tan\theta = \frac{I/a}{MR} = \frac{I}{MRa},
+\]
+e sua componente horizontal aponta para dentro da pista (para o eixo de rotação do carro). Como essa orientação gira junto com a roda ao longo da volta completa, mantendo sempre o mesmo ângulo $\theta$ com a vertical, o vetor $\mathbf L$ varre a superfície de um cone de eixo vertical conforme o carro completa a trajetória.
+
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{|\mathbf L'| = \frac{Iv}{a}\ \text{(para o centro da pista)},\qquad |\mathbf L_{\text{orb}}| = MvR\ \text{(vertical, para cima)}}
+\]
+\[
+\boxed{|\mathbf L| = v\sqrt{M^2R^2+\left(\frac{I}{a}\right)^2},\qquad \tan\theta=\frac{I}{MRa}}
+\]
+
+\end{document}

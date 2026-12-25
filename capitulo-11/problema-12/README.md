@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bolinha presa a um fio de massa desprezível gira em torno de um eixo vertical com velocidade escalar constante, a $d = 0{,}5$ m do eixo, com o fio fazendo $\theta = 30°$ com a vertical. O fio passa sem atrito por um orifício $O$ numa placa e é puxado lentamente para cima até $\theta = 60°$. (a) Que comprimento de fio foi puxado? (b) De que fator variou a velocidade de rotação?
+Uma pequena esfera amarrada à ponta de um fio ideal (sem massa) descreve uma rotação de velocidade escalar constante ao redor de um eixo vertical, mantendo-se a uma distância fixa $d=0{,}5$ m desse eixo, com o fio inclinado de $\theta=30^\circ$ em relação à vertical. O fio atravessa, sem atrito, um pequeno orifício $O$ feito numa placa fixa, por onde é puxado de forma lenta e gradual até se atingir a inclinação $\theta=60^\circ$. (a) Determine quanto de fio foi recolhido através do orifício nesse processo. (b) Determine por qual fator a velocidade de rotação se modificou.
 
 ## Solução
 
@@ -27,6 +27,10 @@ $$L_2^{3/2} = L_1^{3/2}\,\frac{\sin^230°/\sqrt{\cos30°}}{\sin^260°/\sqrt{\cos
 ```text
 L2 = 0.4003 m; puxado = 0.600 m; omega2/omega1 = 2.080; v2/v1 = 1.442; l conservado: 0.8410 = 0.8410
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

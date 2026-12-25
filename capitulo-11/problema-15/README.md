@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Quatro discos iguais de massa $m$ ocupam os vértices de uma armação quadrada de quatro barras rígidas de comprimento $l$ e massa desprezível, sobre uma mesa de ar horizontal sem atrito. Transmite-se um impulso instantâneo $\mathbf P$ a uma das massas, na direção de uma das diagonais do quadrado (perpendicular à diagonal que passa por essa massa; figura). Descreva completamente o movimento subsequente.
+Quatro discos idênticos, cada um de massa $m$, ficam posicionados nos vértices de uma armação quadrada rígida, cujas quatro barras possuem comprimento $l$ e massa que pode ser ignorada. Apoiado horizontalmente sobre uma mesa de ar, esse conjunto desliza praticamente sem atrito. Em um dos discos aplica-se, de forma instantânea, um impulso $\mathbf P$ dirigido perpendicularmente à diagonal do quadrado que passa por esse disco (ou seja, ao longo da outra diagonal). Descreva por completo o movimento do sistema após esse impulso.
 
 ## Solução
 
@@ -25,6 +25,10 @@ O quadrado gira uniformemente em torno do centro enquanto este avança em linha 
 ```text
 V = 0.250; omega = 0.3536 = P/(2 sqrt2 m l) = 0.3536
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

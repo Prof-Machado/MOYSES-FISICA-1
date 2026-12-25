@@ -1,0 +1,66 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 11 · Problema 11.12}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma pequena esfera amarrada à ponta de um fio ideal (sem massa) descreve uma rotação de velocidade escalar constante ao redor de um eixo vertical, mantendo-se a uma distância fixa $d=0{,}5$ m desse eixo, com o fio inclinado de $\theta=30^\circ$ em relação à vertical. O fio atravessa, sem atrito, um pequeno orifício $O$ feito numa placa fixa, por onde é puxado de forma lenta e gradual até se atingir a inclinação $\theta=60^\circ$. (a) Determine quanto de fio foi recolhido através do orifício nesse processo. (b) Determine por qual fator a velocidade de rotação se modificou.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+
+\item \textbf{Relações do pêndulo cônico.} Para um pêndulo cônico de comprimento de fio $L$, inclinado de um ângulo $\theta$ com a vertical, o equilíbrio das forças (componente vertical da tração equilibra o peso; componente horizontal fornece a força centrípeta) fornece
+\[
+\omega^2 = \frac{g}{L\cos\theta},
+\]
+e o raio da trajetória circular da esfera é $d = L\sin\theta$.
+
+\item \textbf{Conservação do momento angular em torno do eixo.} Ao puxar o fio lentamente pelo orifício $O$, a tração do fio sempre passa pelo próprio eixo de rotação (não produz torque em torno dele), e o peso é vertical (também sem torque em torno do eixo vertical). Logo, o momento angular da esfera em relação ao eixo, $m\omega d^2$, permanece constante durante todo o processo:
+\[
+\omega d^2 = \text{constante}.
+\]
+Substituindo $d=L\sin\theta$ e $\omega = \sqrt{g/(L\cos\theta)}$:
+\[
+\omega d^2 = \sqrt{g}\,\frac{L^{3/2}\sin^2\theta}{\sqrt{\cos\theta}} = \text{constante}.
+\]
+
+\item \textbf{Comprimento inicial.} No início, $\theta_1=30^\circ$ e $d_1=0{,}5$ m:
+\[
+L_1 = \frac{d_1}{\sin30^\circ} = \frac{0{,}5}{0{,}5} = 1\ \text{m}.
+\]
+
+\item \textbf{Comprimento final.} Igualando a constante do item 2 nos estados inicial ($\theta_1=30^\circ$) e final ($\theta_2=60^\circ$):
+\[
+L_2^{3/2} = L_1^{3/2}\,\frac{\sin^2\theta_1/\sqrt{\cos\theta_1}}{\sin^2\theta_2/\sqrt{\cos\theta_2}}.
+\]
+Numericamente, isso dá $L_2 \approx 0{,}40$ m.
+
+\item \textbf{(a) Comprimento puxado.} A diferença entre o comprimento inicial e o final é o trecho de fio recolhido pelo orifício:
+\[
+\Delta L = L_1 - L_2 = 1 - 0{,}40 = 0{,}6\ \text{m}.
+\]
+
+\item \textbf{(b) Variação das velocidades.} A velocidade escalar da esfera é $v=\omega d$; calculando as razões entre os estados final e inicial, obtém-se que $v$ aumenta por um fator de aproximadamente $1{,}44$, enquanto a velocidade angular varia segundo
+\[
+\frac{\omega_2}{\omega_1} = \sqrt{\frac{L_1\cos\theta_1}{L_2\cos\theta_2}} \approx 2{,}08.
+\]
+
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\Delta L = L_1-L_2 \approx 0{,}6\ \text{m};\qquad \frac{v_2}{v_1}\approx 1{,}44,\qquad \frac{\omega_2}{\omega_1}\approx 2{,}08}
+\]
+
+\end{document}

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Na elipse, os semieixos $a$, $b$ e a semidistância focal $c$ satisfazem $a^2 = b^2 + c^2$, e a área é $\pi ab$. (a) Exprima o momento angular $l$ de um planeta em órbita elíptica em função da área $A$ e do período $T$, usando a 2ª lei de Kepler. (b) Identificando essa expressão com a relação entre $l$, $a$ e a excentricidade obtida no Probl. 7, demonstre a 3ª lei de Kepler: $T^2/a^3 = 4\pi^2/(GM_s)$. (c) O periélio e o afélio de Mercúrio são $4{,}59\times10^{7}$ km e $6{,}97\times10^{7}$ km, e $M_s \approx 1{,}99\times10^{30}$ kg. Calcule o período da órbita de Mercúrio.
+Numa elipse de semieixo maior $a$, semieixo menor $b$ e semidistância focal $c$, vale a relação $a^2=b^2+c^2$, e a área total delimitada é $\pi a b$. (a) Usando a lei das áreas (2ª lei de Kepler), obtenha quanto vale o momento angular de um planeta nessa trajetória elíptica, escrevendo o resultado em termos do período orbital $T$ e da área $A$ nela contida. (b) Comparando essa expressão com a fórmula de $l$ em função do semieixo $a$ e da excentricidade, já deduzida no problema anterior, estabeleça a 3ª lei de Kepler na forma $T^2/a^3 = 4\pi^2/(GM_s)$. (c) Sabendo que Mercúrio tem periélio $4{,}59\times10^{7}$ km e afélio $6{,}97\times10^{7}$ km, e que a massa do Sol é $M_s\approx 1{,}99\times10^{30}$ kg, calcule o período orbital de Mercúrio.
 
 ## Solução
 
@@ -25,6 +25,10 @@ $$T = 2\pi\sqrt{\frac{a^3}{GM_s}} = 7{,}58\times10^{6}\ \text{s} = 88\ \text{dia
 ```text
 a = 5.780e+10 m; T = 7.578e+06 s = 87.7 dias
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

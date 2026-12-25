@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um automóvel de massa $M$ percorre, em sentido anti-horário, uma pista circular horizontal de raio $R$, com velocidade escalar $v$ constante. O momento angular de uma roda em relação ao seu centro de massa é $\mathbf L' = I\boldsymbol\omega$, com $\boldsymbol\omega$ a velocidade angular da roda e $I$ o momento de inércia em relação ao CM (o centro da roda). Determine, em módulo, direção e sentido, os momentos angulares interno, externo (orbital) e total da roda, em função de $M$, $R$, $v$, $I$ e do raio $a$ da roda.
+Um carro de massa $M$ descreve, no sentido anti-horário, uma trajetória circular horizontal de raio $R$, mantendo velocidade escalar constante $v$. Tomando como referência o centro de massa de uma dessas rodas — que coincide com seu centro geométrico —, o vetor momento angular $\mathbf L'$ resulta do produto entre o momento de inércia $I$ da roda nesse eixo e a velocidade angular própria $\boldsymbol\omega$ com que ela gira sobre si mesma, isto é, $\mathbf L' = I\boldsymbol\omega$. Determine módulo, direção e sentido do momento angular interno (de rotação própria), do momento angular externo (orbital, associado ao movimento do centro da roda ao longo da pista) e do momento angular total da roda, tudo em termos de $v$, $R$, $M$, $a$ (o raio da roda) e $I$.
 
 ## Solução
 
@@ -27,6 +27,10 @@ inclinado de $\theta$ em relação à vertical, com $\tan\theta = I/(MRa)$, apon
 ```text
 interno = 80.0; orbital = 20000; total = 20000.2; theta = 0.229 graus
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

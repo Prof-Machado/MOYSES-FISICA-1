@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m$ move-se num campo central repulsivo, com força de módulo $F(r) = mA^2/r^3$ ($A$ constante). Ela vem de muito longe com parâmetro de choque $b$ e velocidade $v_0$. (a) Escreva o potencial efetivo $V_{ef}(r)$ em função de $b$ e $v_0$. (b) Calcule a distância $r_0$ de máxima aproximação.
+Considere uma partícula de massa $m$ sujeita a uma força central puramente repulsiva, cujo módulo a uma distância $r$ do centro vale $F(r)=mA^2/r^3$, sendo $A$ uma constante. A partícula parte de uma distância muito grande, com velocidade de módulo $v_0$ e parâmetro de impacto $b$. (a) Obtenha, tomando $b$ e $v_0$ como variáveis, a forma do potencial efetivo $V_{ef}(r)$ que governa esse movimento. (b) Determine qual é, em termos desses mesmos parâmetros, o valor de $r_0$ para o qual a distância da partícula até o centro de forças passa por seu mínimo.
 
 ## Solução
 
@@ -23,6 +23,10 @@ $$r_0 = \sqrt{b^2 + \frac{A^2}{v_0^2}}$$
 ```text
 r0 = 1.0966; V_ef(r0) = 2.0000 = mv0²/2 = 2.0000
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

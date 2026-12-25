@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um haltere de dois discos iguais (1 e 2), de massa $m$, unidos por uma barra rígida de massa desprezível e comprimento $l = 30$ cm, repousa sobre uma mesa de ar horizontal. Um terceiro disco de mesma massa $m$, com velocidade $v_0 = 3$ m/s perpendicular ao haltere, colide frontalmente com o disco 2 e fica colado a ele. Descreva completamente o movimento subsequente.
+Um haltere é formado por dois discos iguais, numerados 1 e 2, cada um de massa $m$, conectados por uma haste rígida cuja massa se despreza e cujo comprimento vale $l=30$ cm; apoiado horizontalmente sobre uma mesa de ar, esse haltere permanece em repouso, livre de atrito apreciável. Um terceiro disco, também de massa $m$, desloca-se com velocidade $v_0=3$ m/s numa direção perpendicular ao haltere, atinge o disco 2 de frente e gruda nele, permanecendo colado após a colisão. Descreva completamente como o sistema se move depois desse choque.
 
 ## Solução
 
@@ -27,6 +27,10 @@ O haltere avança a 1 m/s girando uniformemente a 5 rad/s em torno do ponto a 10
 ```text
 V = 1.00 m/s; L = 0.300 m; I = 0.060 m; omega = 5.00 rad/s
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

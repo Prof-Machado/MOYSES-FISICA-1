@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No modelo de Bohr do hidrogênio, o elétron (carga $-e$, $e = 1{,}60\times10^{-19}$ C, massa $m = 9{,}11\times10^{-31}$ kg) descreve órbitas circulares em torno do próton (carga $e$, massa $1840\,m$), tratado como centro de forças fixo; a única força é a atração coulombiana. A hipótese de Bohr é que o momento angular só pode valer $l_n = n\hbar$ ($n = 1, 2, 3, \ldots$), com $\hbar = 1{,}05\times10^{-34}$ J·s. (a) Calcule o raio $r_1$ da órbita com $n = 1$ e exprima $r_n$ em função de $r_1$. (b) Calcule, em eV, a energia $E_1$ e exprima $E_n$ em função de $E_1$. (c) Calcule $v_1/c$.
+No modelo atômico de Bohr para o hidrogênio, o elétron (carga $-e$, com $e=1{,}60\times10^{-19}$ C, e massa $m=9{,}11\times10^{-31}$ kg) orbita em círculos ao redor do próton (carga $+e$, massa $1840\,m$, tomado como um centro de força praticamente fixo), sob a única ação da atração coulombiana entre as cargas. O postulado de Bohr afirma que o momento angular orbital só assume os valores $l_n = n\hbar$, com $n=1,2,3,\ldots$ e $\hbar=1{,}05\times10^{-34}$ J·s. (a) Determine o raio $r_1$ da órbita correspondente a $n=1$ e escreva $r_n$ como função de $r_1$. (b) Obtenha, em elétron-volts, a energia $E_1$ dessa órbita fundamental e escreva $E_n$ como função de $E_1$. (c) Calcule a razão $v_1/c$ entre a velocidade do elétron em $n=1$ e a velocidade da luz.
 
 ## Solução
 
@@ -27,6 +27,10 @@ $$E_n = -\frac{mk^2e^4}{2n^2\hbar^2} = \frac{E_1}{n^2},\qquad E_1 = -13{,}7\ \te
 ```text
 r1 = 5.258e-11 m; E1 = -13.68 eV; v1/c = 7.306e-03 = 1/137
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

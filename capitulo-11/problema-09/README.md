@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O espalhamento Rutherford é a deflexão de uma partícula (massa $m$, carga $Ze$) por outra (massa $M \gg m$, carga $Z'e$), tratada como centro de forças fixo, sob a força coulombiana. Para $Z$ e $Z'$ de mesmo sinal e a partícula lançada de muito longe com velocidade $v_0$ e parâmetro de choque $b$, a órbita é uma hipérbole. (a) Escreva o potencial efetivo $V_{ef}(r)$ em função de $b$ e $v_0$. (b) Calcule a distância $r_0$ de máxima aproximação em função de $b$ e $v_0$.
+O espalhamento de Rutherford descreve o desvio que uma carga pontual (massa $m$, carga $Ze$) sofre ao se aproximar de uma segunda carga (massa $M$, carga $Z'e$) sob a ação exclusiva da interação coulombiana, considerando-se $M\gg m$ para que essa segunda partícula atue como centro de forças praticamente imóvel. Quando $Z$ e $Z'$ têm o mesmo sinal e a partícula incidente parte de uma distância muito grande, com rapidez $v_0$ e parâmetro de impacto $b$, sua trajetória descreve uma hipérbole. (a) Em função dos parâmetros $b$ e $v_0$ que caracterizam a trajetória, obtenha a expressão do potencial efetivo $V_{ef}(r)$ para esse sistema. (b) Determine, também como função de $b$ e $v_0$, qual é o valor $r_0$ que separa as duas partículas no instante de maior proximidade entre elas.
 
 ## Solução
 
@@ -25,6 +25,10 @@ Para $b = 0$ (choque frontal), $r_0 = 2\kappa/mv_0^2$.
 ```text
 b = 2.01: r0 = 3.2421; V_ef(r0) = 0.5000 = mv0²/2 = 0.5
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

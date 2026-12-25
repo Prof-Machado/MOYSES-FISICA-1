@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula de massa $m$ move-se num campo de forças centrais com energia potencial $U(r)$; o momento angular $l = \lvert\mathbf l\rvert$ em relação ao centro $O$ se conserva. Sejam $(r, \theta)$ as coordenadas polares. (a) Mostre que as componentes polares da velocidade são $v_r = dr/dt$ e $v_\theta = r\,d\theta/dt$, e que $l = mrv_\theta$. (b) Mostre que a energia total é $E = \tfrac{1}{2}mv_r^2 + V_{ef}(r)$, com $V_{ef} = U(r) + l^2/2mr^2$ (potencial efetivo; o termo $l^2/2mr^2$ é o "potencial centrífugo"). (c) Esboce $V_{ef}(r)$ para a atração gravitacional por uma massa $M \gg m$ fixa em $O$.
+Uma partícula de massa $m$ se desloca sob a ação de uma força central derivada da energia potencial $U(r)$, sendo $r$ a distância ao centro de forças $O$; nesse tipo de movimento, o módulo $l$ do momento angular em relação a $O$ permanece constante. Descreva a posição por coordenadas polares $(r,\theta)$. (a) Obtenha as componentes polares $v_r$ e $v_\theta$ da velocidade e mostre que $l = m\,r\,v_\theta$. (b) Prove que a energia mecânica total admite a forma $E = \tfrac12 m v_r^2 + V_{ef}(r)$, onde $V_{ef}(r) = U(r) + l^2/(2mr^2)$ é chamado potencial efetivo (o termo adicional é o "potencial centrífugo"). (c) Esboce o gráfico de $V_{ef}(r)$ para o caso em que $U(r)$ descreve a atração gravitacional exercida por uma massa fixa $M\gg m$ situada em $O$.
 
 ## Solução
 
@@ -25,6 +25,10 @@ $$\mathbf l = m\,\mathbf r\times\mathbf v = m\,r\,v_\theta\,(\hat{\mathbf r}\tim
 ```text
 mínimo de V_ef em r = 1.00 (esperado 1,00), V = -0.500
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

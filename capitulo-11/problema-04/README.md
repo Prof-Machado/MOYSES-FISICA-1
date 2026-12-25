@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Dois patinadores de 60 kg deslizam sem atrito sobre o gelo e se aproximam com velocidades iguais e opostas de 5 m/s, ao longo de retas paralelas separadas por 1,40 m. (a) Calcule o vetor momento angular do sistema e mostre que é o mesmo em relação a qualquer ponto e se conserva. (b) Quando chegam a 1,40 m um do outro, estendem os braços e dão-se as mãos, passando a girar em torno do CM comum. Calcule a velocidade angular.
+Duas pessoas patinando, cada uma com $60$ kg, deslocam-se sobre uma pista de gelo praticamente sem atrito, em trajetórias retilíneas e paralelas separadas por $1{,}40$ m, aproximando-se uma da outra com velocidades de mesmo módulo ($5$ m/s) e sentidos opostos. (a) Obtenha o momento angular do par e mostre que seu valor não muda conforme o ponto escolhido para calculá-lo, permanecendo também constante ao longo do movimento. (b) No instante em que a distância entre as duas se reduz a $1{,}40$ m, elas esticam os braços, dão as mãos e o par inteiro passa a descrever uma rotação conjunta ao redor desse centro de massa comum. Determine a velocidade angular dessa rotação.
 
 ## Solução
 
@@ -27,6 +27,10 @@ L em relação a [0. 0. 0.] = [   0.    0. -420.]
 L em relação a [ 3. -2.  0.] = [   0.    0. -420.]
 I = 58.8; omega = 7.14 rad/s
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

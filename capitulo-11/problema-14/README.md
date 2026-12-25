@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura (análogo a um regulador centrífugo), o anel $A$, de massa desprezível, pode deslizar ao longo do eixo vertical. Inicialmente as duas bolas de massa $m = 200$ g estão a $r = 15$ cm do eixo e o sistema gira a $\omega = 6$ rad/s. Pressiona-se o anel para baixo até a distância das bolas ao eixo passar a 25 cm. (a) Qual é a nova velocidade angular? (b) Qual é o trabalho realizado sobre o sistema?
+Considere um mecanismo semelhante a um regulador centrífugo: um pequeno anel $A$, de massa desprezível, desliza livremente sobre um eixo vertical, enquanto duas esferas de massa $m=200$ g estão presas a barras rígidas ligadas a esse anel, podendo variar sua distância ao eixo. Inicialmente, as duas esferas ficam a $r=15$ cm do eixo, e todo o conjunto gira com velocidade angular $\omega=6$ rad/s. Empurra-se o anel $A$ para baixo, de modo que a distância das esferas ao eixo aumente até $r'=25$ cm. (a) Qual passa a ser a velocidade angular do sistema? (b) Quanto vale o trabalho que essa manobra realiza sobre o conjunto?
 
 ## Solução
 
@@ -27,6 +27,10 @@ A energia cinética diminui: o trabalho sobre o sistema é negativo.
 ```text
 omega' = 2.160 rad/s; K1 = 0.1620 J; K2 = 0.0583 J; W = -0.1037 J
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

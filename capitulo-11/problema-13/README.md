@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Duas partículas de massa $m$ estão presas às extremidades de uma mola de massa desprezível e comprimento relaxado $l_0$. A mola é esticada até o dobro desse comprimento e solta depois de se comunicar às partículas velocidades iguais e opostas ($v_0$, $-v_0$), perpendiculares à mola, com $kl_0^2 = 6mv_0^2$. Calcule as componentes radial e transversal ($v_r$, $v_\theta$) da velocidade das partículas quando a mola volta a passar pelo comprimento relaxado.
+Duas partículas, ambas de massa $m$, estão ligadas às extremidades de uma mola sem massa, cujo comprimento natural (sem deformação) é $l_0$. Parte-se de uma situação em que a mola está esticada até o dobro de $l_0$; nesse instante, cada partícula recebe uma velocidade de módulo $v_0$, perpendicular ao eixo da mola, sendo os sentidos dessas duas velocidades opostos entre si. Sabe-se que a constante elástica satisfaz $kl_0^2=6mv_0^2$. Determine as componentes radial e transversal, $v_r$ e $v_\theta$, da velocidade de cada partícula no instante em que a mola volta a atingir seu comprimento natural $l_0$.
 
 ## Solução
 
@@ -25,6 +25,10 @@ $$mv_0^2 + 3mv_0^2 = m(v_r^2 + 4v_0^2) \Rightarrow v_r = 0$$
 ```text
 v_theta = 2.0; v_r² = 0.000000
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 11 · Problema 11.1}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Tome uma curva $C$, plana e fechada, com um sentido de percurso escolhido. Define-se o vetor área orientada $\mathbf S$ dessa curva como sendo perpendicular ao plano que a contém, com comprimento igual à área delimitada e sentido ajustado de forma que, olhando a partir da ponta de $\mathbf S$, a curva pareça percorrida no sentido anti-horário. (a) Explique qual é o significado geométrico do produto $\mathbf a\times\mathbf b$ à luz dessa ideia de área orientada. (b) Tome um tetraedro e escolha, em cada uma das suas quatro faces triangulares, um sentido de percurso tal que o vetor $\mathbf S$ correspondente aponte sempre para fora do sólido. Prove que, somados, os quatro vetores área se cancelam.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+
+\item \textbf{Interpretação de $\mathbf a\times\mathbf b$.} Dois vetores não paralelos $\mathbf a$ e $\mathbf b$, com origem comum, determinam um paralelogramo. Percorrendo o contorno desse paralelogramo partindo de $\mathbf a$ e seguindo até $\mathbf b$, o sentido de giro é justamente o da regra da mão direita associada ao produto vetorial. Logo
+\[
+\mathbf a\times\mathbf b = \mathbf S_{\text{paralelogramo}},
+\]
+isto é, o produto vetorial \emph{é} a área orientada do paralelogramo gerado por $\mathbf a$ e $\mathbf b$: seu módulo é $ab\sin\theta$ (a área geométrica) e sua direção é a normal ao plano do paralelogramo, no sentido dado pela regra da mão direita ao percorrer o contorno de $\mathbf a$ para $\mathbf b$.
+
+\item \textbf{Geometria do tetraedro.} Coloque um dos vértices, $O$, na origem, e sejam $\mathbf a$, $\mathbf b$, $\mathbf c$ os vetores que vão de $O$ aos outros três vértices, escolhidos de modo que $(\mathbf a\times\mathbf b)\cdot\mathbf c > 0$ (orientação à direita). As quatro faces são os triângulos $Oab$, $Obc$, $Oca$ e $abc$.
+
+\item \textbf{Área orientada de um triângulo.} A área orientada de um triângulo de lados $\mathbf u$ e $\mathbf v$ (saindo do mesmo vértice, percorrido de $\mathbf u$ para $\mathbf v$) é metade da área do paralelogramo correspondente:
+\[
+\mathbf S_{\triangle} = \tfrac{1}{2}\,\mathbf u\times\mathbf v.
+\]
+
+\item \textbf{Orientando as normais para fora.} Para que a normal de cada face das três que contêm $O$ aponte para fora do tetraedro (longe do vértice oposto), o percurso deve ser invertido em relação ao usado em $\mathbf a\times\mathbf b$:
+\[
+\mathbf S_1 = -\tfrac{1}{2}\,\mathbf a\times\mathbf b \quad(\text{face } Oab),\qquad
+\mathbf S_2 = -\tfrac{1}{2}\,\mathbf b\times\mathbf c \quad(\text{face } Obc),\qquad
+\mathbf S_3 = -\tfrac{1}{2}\,\mathbf c\times\mathbf a \quad(\text{face } Oca).
+\]
+Para a face oposta a $O$, com vértices $a$, $b$, $c$, dois lados saindo de $\mathbf a$ são $(\mathbf b - \mathbf a)$ e $(\mathbf c - \mathbf a)$, e a normal externa corresponde a
+\[
+\mathbf S_4 = \tfrac{1}{2}(\mathbf b - \mathbf a)\times(\mathbf c - \mathbf a)
+= \tfrac{1}{2}\big(\mathbf b\times\mathbf c + \mathbf c\times\mathbf a + \mathbf a\times\mathbf b\big).
+\]
+
+\item \textbf{Soma das quatro áreas.} Somando as quatro expressões, os termos $\mathbf a\times\mathbf b$, $\mathbf b\times\mathbf c$ e $\mathbf c\times\mathbf a$ aparecem uma vez com sinal negativo (em $\mathbf S_1$, $\mathbf S_2$, $\mathbf S_3$) e uma vez com sinal positivo (dentro de $\mathbf S_4$), cancelando-se exatamente:
+\[
+\mathbf S_1 + \mathbf S_2 + \mathbf S_3 + \mathbf S_4 =
+-\tfrac{1}{2}\mathbf a\times\mathbf b -\tfrac{1}{2}\mathbf b\times\mathbf c -\tfrac{1}{2}\mathbf c\times\mathbf a
++\tfrac{1}{2}\big(\mathbf b\times\mathbf c + \mathbf c\times\mathbf a + \mathbf a\times\mathbf b\big) = \mathbf 0.
+\]
+
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\mathbf a\times\mathbf b \text{ é a área orientada do paralelogramo de lados } \mathbf a,\mathbf b;\qquad
+\mathbf S_1+\mathbf S_2+\mathbf S_3+\mathbf S_4 = \mathbf 0}
+\]
+
+\end{document}

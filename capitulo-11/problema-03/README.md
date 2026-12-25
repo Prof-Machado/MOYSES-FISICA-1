@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Considere um sistema isolado de duas partículas de massas $m_1$ e $m_2$. Exprima o momento angular total relativo ao CM em função da massa reduzida $\mu$, do vetor posição $\mathbf r$ de $m_2$ em relação a $m_1$ e da velocidade relativa $\mathbf v$ de $m_2$ em relação a $m_1$.
+Pense num sistema isolado formado por apenas duas partículas, de massas $m_1$ e $m_2$. Escreva o momento angular total desse par, calculado em relação ao centro de massa comum, usando a massa reduzida $\mu$, o vetor posição relativo $\mathbf r$ (de $m_2$ relativamente a $m_1$) e a velocidade relativa $\mathbf v$ (de $m_2$ relativamente a $m_1$).
 
 ## Solução
 
@@ -19,6 +19,10 @@ $$\mathbf L = m_1\mathbf r_1'\times\mathbf v_1' + m_2\mathbf r_2'\times\mathbf v
 ```text
 L = [-2.631464 -2.974731 -0.008631] ; mu r x v = [-2.631464 -2.974731 -0.008631]
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

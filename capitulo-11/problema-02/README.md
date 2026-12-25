@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um dipolo elétrico é um par de cargas $+q$ e $-q$ separadas por $d$; seu momento de dipolo é $\mathbf p = q\mathbf d$, com $\mathbf d$ apontando de $-q$ para $+q$. O dipolo está num campo elétrico uniforme $\mathbf E$. (a) Mostre que a resultante das forças é nula, mas o torque resultante é $\boldsymbol\tau = \mathbf p\times\mathbf E$ (em relação a qualquer ponto). (b) Mostre que a energia potencial do dipolo no campo é $U = -\mathbf p\cdot\mathbf E$. Identifique os equilíbrios estável e instável.
+Chama-se dipolo elétrico o conjunto formado por duas cargas pontuais de mesmo valor absoluto e sinais opostos, $+q$ e $-q$, afastadas uma da outra por um vetor $\mathbf d$ (apontando de $-q$ para $+q$). Associa-se a esse par o momento de dipolo $\mathbf p = q\mathbf d$. Suponha o dipolo imerso num campo elétrico uniforme $\mathbf E$. (a) Verifique que a força total exercida sobre o dipolo se anula, embora exista um torque líquido, dado por $\boldsymbol\tau = \mathbf p\times\mathbf E$, qualquer que seja o ponto escolhido para calculá-lo. (b) Obtenha a expressão $U = -\mathbf p\cdot\mathbf E$ para a energia potencial do dipolo nesse campo e indique as posições de equilíbrio estável e instável.
 
 ## Solução
 
@@ -27,6 +27,10 @@ Mínimo em $\theta = 0$: **estável com $\mathbf p$ paralelo a $\mathbf E$**; m�
 ```text
 torque em theta = 90 graus: p E sin = 1; U(0) = -1 (mínimo), U(pi) = +1 (máximo)
 ```
+
+## Dossiê completo (LaTeX)
+
+[Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 
