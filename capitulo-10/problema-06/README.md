@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Supondo que a atração da galáxia (massa $M_g$, raio $R_g$) aja como se toda a massa estivesse no centro, e comparando a órbita circular de uma estrela na beirada da galáxia, de velocidade $v_g$, com a da Terra em torno do Sol (raio $R$, velocidade $v$), mostre que $M_g/M_s = (R_gv_g^2)/(Rv^2)$. O Sistema Solar gira em torno do centro galáctico a cerca de 200 km/s, a uma distância de cerca de $(3/5)R_g$. (a) Estime $v_g$ usando o resultado (b) do Problema 3. (b) Estime $M_g/M_s$, sabendo que $R_g \sim 5\times10^{4}$ anos-luz.
+Admitindo que toda a massa da nossa galáxia, $M_g$, com raio $R_g$, se concentre no núcleo central, e tomando como referência o movimento de uma estrela na borda galáctica (velocidade $v_g$) frente ao deslocamento do nosso planeta ao redor do Sol (velocidade $v$, raio médio $R$, massa solar $M_s$), demonstre que $M_g/M_s = (R_gv_g^2)/(Rv^2)$. Considerando que o Sistema Solar se desloca a cerca de 200 km/s em torno do núcleo galáctico, numa distância de aproximadamente $(3/5)R_g$: (a) obtenha $v_g$ com base na resposta do item (b) do Problema 3; (b) determine a razão $M_g/M_s$, adotando para $R_g$ o valor de $5\times10^{4}$ anos-luz.
 
 ## Solução
 

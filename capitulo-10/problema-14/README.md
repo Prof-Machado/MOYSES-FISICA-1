@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Dentro de uma esfera de raio $R$ e densidade $\rho$ há uma cavidade esférica de raio $a$; os centros $O$ (esfera) e $O'$ (cavidade) estão a uma distância $d$ (figura). (a) Para um ponto $P$ externo, alinhado com $O$ e $O'$ e a uma distância $r$ de $O$ (do lado de $O'$), calcule a razão entre o campo da esfera com cavidade e o da esfera maciça. (b) Calcule o campo num ponto $P'$ qualquer dentro da cavidade. Sugestão: superponha duas situações.
+Imagine uma esfera de raio $R$ e densidade $\rho$ que contém, em seu interior, uma cavidade esférica de raio $a$, cujo centro $O'$ dista $d$ do centro $O$ da esfera (ver figura). (a) Para um ponto externo $P$, alinhado com $O$ e $O'$, situado a uma distância $r$ de $O$ (do lado de $O'$), compare o campo gerado pela esfera com a cavidade com o campo que existiria caso a esfera fosse inteiramente maciça, expressando o resultado como uma razão. (b) Encontre o campo gravitacional, especificando módulo, direção e sentido, para um ponto $P'$ arbitrário no interior da cavidade. Dica: combine, por superposição, duas configurações diferentes.
 
 ## Solução
 

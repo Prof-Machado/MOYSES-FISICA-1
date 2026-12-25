@@ -15,7 +15,7 @@
 \maketitle
 
 \section*{Enunciado}
-Uma esfera maciça de raio $R$ e densidade $\rho$ contém em seu interior uma cavidade esférica de raio $a$; os centros $O$ (da esfera) e $O'$ (da cavidade) distam $d$ um do outro. (a) Para um ponto externo $P$, alinhado com $O$ e $O'$ e a uma distância $r$ de $O$ (do lado de $O'$), obtenha a razão entre o campo gravitacional dessa esfera com cavidade e o campo que existiria se a esfera fosse totalmente maciça, sem cavidade. (b) Determine o campo gravitacional, em módulo, direção e sentido, num ponto $P'$ qualquer localizado dentro da cavidade. Sugestão: combine duas distribuições de massa por superposição.
+Uma esfera maciça de raio $R$ e densidade $\rho$ contém em seu interior uma cavidade esférica de raio $a$; os centros $O$ (da esfera) e $O'$ (da cavidade) distam $d$ um do outro. (a) Para um ponto externo $P$, alinhado com $O$ e $O'$ e a uma distância $r$ de $O$ (do lado de $O'$), compare o campo gravitacional dessa esfera com cavidade com o campo que haveria caso a esfera não tivesse cavidade alguma (sendo totalmente maciça), expressando o resultado como uma razão. (b) Dê o campo gravitacional, especificando módulo, direção e sentido, para um ponto $P'$ qualquer localizado dentro da cavidade. Sugestão: combine duas distribuições de massa por superposição.
 
 \section*{Solução}
 \begin{enumerate}
@@ -25,14 +25,14 @@ Uma esfera maciça de raio $R$ e densidade $\rho$ contém em seu interior uma ca
   \[
   g = \frac{GM}{r^2} - \frac{Gm_a}{(r-d)^2} = \frac43\pi\rho G\left[\frac{R^3}{r^2}-\frac{a^3}{(r-d)^2}\right].
   \]
-  O campo da esfera maciça sem cavidade seria $g_{maciça} = \tfrac43\pi\rho G\,R^3/r^2$. A razão pedida é
+  O campo da esfera maciça sem cavidade seria $g_{\text{maciça}} = \tfrac43\pi\rho G\,R^3/r^2$. A razão pedida é
   \[
-  \frac{g}{g_{maciça}} = 1 - \frac{a^3/(r-d)^2}{R^3/r^2} = 1 - \left(\frac{a}{R}\right)^3\frac{1}{\left(1-\dfrac{d}{r}\right)^2}.
+  \frac{g}{g_{\text{maciça}}} = 1 - \frac{a^3/(r-d)^2}{R^3/r^2} = 1 - \left(\frac{a}{R}\right)^3\frac{1}{\left(1-\dfrac{d}{r}\right)^2}.
   \]
 
   \item \textbf{Item (b) --- ponto interno $P'$ na cavidade.} Dentro de uma esfera maciça e homogênea, o campo cresce linearmente com a distância ao centro (resultado-padrão, caso particular do Problema 10.13 com $a\to0$):
   \[
-  \mathbf g_{maciça}(\mathbf r) = -\frac43\pi\rho G\,\mathbf r,
+  \mathbf g_{\text{maciça}}(\mathbf r) = -\frac43\pi\rho G\,\mathbf r,
   \]
   onde $\mathbf r$ é medido a partir de $O$. Como $P'$ está dentro da cavidade, ele também está dentro da esfera fictícia $(ii)$ de densidade $-\rho$, cujo campo (medido a partir de $O'$, com vetor posição $\mathbf r'$) é
   \[
@@ -47,7 +47,7 @@ Uma esfera maciça de raio $R$ e densidade $\rho$ contém em seu interior uma ca
 
 \section*{Resultado}
 \[
-\boxed{\frac{g}{g_{maciça}} = 1-\left(\frac{a}{R}\right)^3\frac{1}{(1-d/r)^2}; \qquad \mathbf g_{cavidade} = -\frac43\pi\rho G\,\mathbf d\ \text{(campo uniforme)}}
+\boxed{\frac{g}{g_{\text{maciça}}} = 1-\left(\frac{a}{R}\right)^3\frac{1}{(1-d/r)^2}; \qquad \mathbf g_{\text{cavidade}} = -\frac43\pi\rho G\,\mathbf d\ \text{(campo uniforme)}}
 \]
 
 \end{document}

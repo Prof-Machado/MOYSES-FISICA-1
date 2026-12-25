@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Três partículas de massa $m$ ocupam os vértices de um triângulo equilátero de lado $d$. (a) Calcule a força gravitacional sobre cada partícula (módulo, direção e sentido). (b) Mostre que elas podem manter essa configuração descrevendo órbitas circulares em torno do CM com velocidade angular $\omega$, e calcule $\omega$. (Caso particular do problema de três corpos estudado por Laplace.)
+Num triângulo equilátero de lado $d$, três partículas de massa $m$ ocupam os três vértices. (a) Determine o módulo, a direção e o sentido da força gravitacional resultante sobre cada partícula. (b) Prove que esse arranjo triangular pode girar em torno do centro de massa comum, mantendo a forma, com velocidade angular $\omega$ igual para as três massas; calcule esse $\omega$. (Esta é uma solução conhecida, historicamente associada a Laplace, para o problema gravitacional de três corpos.)
 
 ## Solução
 

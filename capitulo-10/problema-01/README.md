@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Em 1968 a Apolo 8 foi colocada numa órbita circular em torno da Lua, a 113 km de altitude. O período observado foi de 1 h 59 min. Sabendo que o raio da Lua é 1738 km, calcule a massa da Lua.
+Em 1968, a sonda Apolo 8 orbitou a Lua numa trajetória circular, $113$ km acima da superfície lunar, levando $1$ h $59$ min para completar cada volta. Considerando o raio lunar de $1738$ km, obtenha a massa do satélite natural da Terra.
 
 ## Solução
 

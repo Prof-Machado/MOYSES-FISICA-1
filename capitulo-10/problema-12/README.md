@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o período de oscilação de uma partícula no túnel hipotético que atravessa a Terra pelo centro (Seç. 10.9 c). Com que velocidade a partícula passaria pelo centro? Compare com os resultados do Problema 2.
+Imaginando um túnel reto e hipotético, escavado através do centro da Terra (conforme discutido na Seç. 10.9c), calcule quanto tempo dura cada vaivém de uma partícula largada nesse túnel, bem como sua rapidez ao cruzar o centro. Compare esses dois resultados com os obtidos no Problema 2.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Em 1795 Laplace antecipou a existência de buracos negros: "Uma estrela luminosa de mesma densidade que a Terra, cujo diâmetro fosse 250 vezes maior que o do Sol, não permitiria, em consequência de sua atração, que os seus raios luminosos nos atingissem". Embora o raciocínio não-relativístico não se justifique, deduza o resultado: calcule a velocidade de escape de uma estrela hipotética com a densidade da Terra em função do diâmetro e ache o diâmetro crítico.
+Em 1795, Laplace foi o primeiro a cogitar, em termos qualitativos, que um astro luminoso suficientemente denso e grande poderia reter a própria luz, tornando-se invisível a um observador externo — uma ideia pioneira do que hoje chamamos buraco negro. Ele considerou, como exemplo, um corpo com a densidade da Terra, porém com diâmetro cerca de 250 vezes superior ao solar. Esse argumento clássico carece de rigor relativístico, mas seu resultado pode ser reobtido com mecânica newtoniana: encontre a velocidade de escape de um astro hipotético com densidade terrestre, escrita em função do diâmetro, e identifique o diâmetro para o qual essa velocidade iguala a da luz.
 
 ## Solução
 

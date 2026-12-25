@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Considere um satélite em órbita circular rente à superfície de um planeta. (a) Mostre que o período $T$ só depende da densidade média $\rho$ do planeta, e não de sua massa total. (b) Calcule $T$ para a Terra, com $\rho = 5{,}52$ g/cm³, desprezando a atmosfera. (c) Calcule a velocidade do satélite nessa órbita.
+Um satélite descreve uma trajetória circular bem próxima à superfície de um corpo planetário. (a) Prove que o período $T$ depende apenas da densidade média $\rho$ do astro, sendo independente de sua massa total. (b) Para o caso da Terra, adotando $\rho = 5{,}52$ g/cm³ e ignorando a atmosfera, determine esse período. (c) Nessa mesma órbita terrestre, obtenha a rapidez do satélite.
 
 ## Solução
 

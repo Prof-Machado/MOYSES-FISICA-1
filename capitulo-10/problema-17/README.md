@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um fio homogêneo de massa $M$ tem a forma de um anel circular de raio $a$. Calcule a força que ele exerce sobre uma partícula de massa $m$ situada sobre o eixo do anel, à distância $D$ do centro.
+Um anel circular homogêneo, de raio $a$ e massa $M$, atrai gravitacionalmente uma partícula de massa $m$ posicionada sobre o eixo que passa pelo centro do anel, perpendicular ao seu plano, a uma distância $D$ desse centro. Calcule o módulo dessa força de atração gravitacional.
 
 ## Solução
 

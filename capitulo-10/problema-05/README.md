@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O diâmetro angular aparente do Sol visto da Terra é 0,55°, e $G = 6{,}67\times10^{-11}$ N·m²/kg². Usando apenas esses dados e o período da órbita (circular) da Terra em torno do Sol, calcule a densidade média $\mu$ do Sol.
+Observado da Terra, o Sol tem diâmetro angular de $0{,}55°$, sendo $G = 6{,}67\times10^{-11}$ N·m²/kg² a constante gravitacional. Com apenas essas informações e o período da órbita, aproximadamente circular, do nosso planeta ao redor do Sol, determine a densidade média $\mu$ do Sol.
 
 ## Solução
 

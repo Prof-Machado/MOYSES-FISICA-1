@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Para uma partícula em órbita circular em torno de um centro de força gravitacional, demonstre que: (a) a energia total é a metade da energia potencial associada à órbita; (b) a velocidade é inversamente proporcional à raiz quadrada do raio.
+Para um corpo em movimento circular ao redor de um ponto que exerce força gravitacional, mostre que: (a) a energia mecânica total vale metade da energia potencial da órbita; (b) a rapidez do corpo cai com o inverso da raiz quadrada do raio orbital.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Duas partículas de massas $m_1$ e $m_2$ são soltas em repouso a uma distância $r_0$ e se movem apenas sob a atração mútua. Calcule as velocidades das duas quando a distância entre elas for $r < r_0$.
+Duas massas pontuais, $m_1$ e $m_2$, partem do repouso separadas por uma distância $r_0$, interagindo unicamente através da força gravitacional entre elas. Determine a rapidez de cada uma no momento em que a distância entre as duas cai para um valor $r$, menor que $r_0$.
 
 ## Solução
 

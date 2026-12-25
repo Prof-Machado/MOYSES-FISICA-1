@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule a energia potencial gravitacional total (Seç. 10.11) de uma esfera homogênea de raio $R$ e massa $M$. Sugestão: imagine a esfera construída por camadas sucessivas, como cascas de cebola; considere a variação de energia quando uma camada de espessura $dr$ é agregada a uma esfera de raio $r$, e integre em $r$.
+Obtenha a energia potencial gravitacional acumulada no interior de uma esfera homogênea de massa $M$ e raio $R$ (consulte a Seç. 10.11). Dica: pense na esfera sendo montada camada por camada, como as cascas de uma cebola, e calcule quanto de energia se acrescenta ao adicionar uma casca infinitesimal de espessura $dr$ sobre uma esfera parcial de raio $r$; em seguida, some essa contribuição para todos os valores de $r$.
 
 ## Solução
 

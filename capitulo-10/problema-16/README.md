@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um fio retilíneo homogêneo de massa $M$ e comprimento $L$ e uma partícula de massa $m$ estão alinhados, com a partícula à distância $D$ da extremidade mais afastada $A$ (e $D - L$ da extremidade $B$). Mostre que a força do fio sobre a partícula é a mesma que haveria se toda a massa estivesse num ponto à distância $d = \sqrt{D(D - L)}$ de $m$, média geométrica das distâncias às extremidades. (Use $\int_a^b dx/x^2 = 1/a - 1/b$.)
+Um segmento retilíneo e homogêneo, de massa $M$ e comprimento $L$, tem numa de suas extremidades o ponto $A$; uma partícula de massa $m$ situa-se alinhada com esse segmento, a uma distância $D$ do ponto $A$ (e, portanto, $D - L$ do outro extremo, $B$). Mostre que a atração gravitacional desse fio sobre a partícula equivale à de um ponto de massa $M$ colocado a uma distância $d = \sqrt{D(D - L)}$ da partícula — a média geométrica entre as distâncias de $m$ aos extremos $A$ e $B$. (Use $\int_a^b dx/x^2 = 1/a - 1/b$.)
 
 ## Solução
 

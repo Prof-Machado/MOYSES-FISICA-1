@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o campo gravitacional (força por unidade de massa) de uma camada esférica homogênea de densidade $\rho$, raio interno $a$ e raio externo $b$, num ponto dentro da camada, à distância $r$ do centro ($a \le r \le b$). Mostre que, para uma camada delgada, o campo varia linearmente (com boa aproximação) entre as superfícies interna e externa.
+Considere uma casca esférica homogênea, de densidade $\rho$, cujos raios interno e externo valem $a$ e $b$, respectivamente. Obtenha a intensidade do campo gravitacional, isto é, a força por unidade de massa, num ponto qualquer localizado dentro do próprio material da casca, situado a $r$ do centro (com $a \le r \le b$). Demonstre também que, no caso de uma casca fina, esse campo cresce de maneira praticamente linear ao longo do intervalo entre as duas superfícies.
 
 ## Solução
 

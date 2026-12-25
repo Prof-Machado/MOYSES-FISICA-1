@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule, em kgf, a força de atração gravitacional entre duas esferas idênticas de chumbo de 50 cm de raio, encostadas uma na outra. A densidade do chumbo é 11,3 g/cm³.
+Duas esferas de chumbo perfeitamente iguais, cada qual com 50 cm de raio, estão em contato uma com a outra; a densidade do material é 11,3 g/cm³. Obtenha, em kgf, o valor da força gravitacional entre elas.
 
 ## Solução
 

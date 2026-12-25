@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Considere um satélite em órbita circular rente à superfície de um planeta de raio $R_p$, onde a gravidade vale $g_p$. (a) Calcule a velocidade de escape do satélite partindo dessa órbita. (b) Aplique o resultado à Terra, desprezando a atmosfera.
+Um satélite percorre uma órbita circular bem colado ao solo de um astro de raio $R_p$, cuja aceleração gravitacional local vale $g_p$. (a) Obtenha, partindo dessa órbita, a rapidez necessária para escapar. (b) Particularize para a Terra, sem considerar a atmosfera.
 
 ## Solução
 

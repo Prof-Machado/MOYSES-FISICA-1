@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Numa estrela binária de componentes $m_1$ e $m_2$, separadas por $r$, as órbitas circulares em torno do CM têm período $T$. Seja $T_s$ o período da Terra (raio médio $R$) em torno do Sol (massa $M_s$). (a) Mostre que $(T/T_s)^2 = [M_s/(m_1 + m_2)]\,(r/R)^3$. (b) Aplique a Sirius A–Sirius B: massas $2{,}2\,M_s$ e $0{,}9\,M_s$, separação 19,9 UA (despreze a excentricidade). (c) Calcule os raios $r_A$ e $r_B$ das órbitas.
+Numa estrela dupla com componentes de massas $m_1$ e $m_2$, afastados entre si por $r$, cada um descreve uma órbita circular de período $T$ ao redor do centro de massa comum. Tomando a Terra como referência, cuja órbita solar tem raio médio $R$ e período $T_s$, com $M_s$ indicando a massa solar: (a) demonstre que $(T/T_s)^2 = [M_s/(m_1 + m_2)]\,(r/R)^3$. (b) Use essa relação para o par Sirius A e Sirius B, cujas massas valem $2{,}2\,M_s$ e $0{,}9\,M_s$ respectivamente, com separação orbital de 19,9 UA e excentricidade desprezível, e encontre o período do par. (c) Determine os raios $r_A$ e $r_B$ de cada órbita individual em torno do centro comum.
 
 ## Solução
 
