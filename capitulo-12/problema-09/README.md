@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o efeito da massa $M$ da polia (raio $R$) sobre o sistema do Cap. 4, Probl. 12: a massa $m$, que desliza sem atrito sobre a mesa, está ligada à massa suspensa $m'$ por um fio que passa pela polia. Determine (a) a aceleração $a$; (b) as tensões $T$ e $T'$ nos fios ligados a $m$ e a $m'$.
+Retomamos a montagem descrita no Capítulo 4 (Problema 12): um bloco de massa $m$, apoiado sem atrito sobre uma mesa horizontal, é preso por um fio a um segundo bloco, de massa $m'$, que pende verticalmente fora da borda da mesa; o fio passa por uma roldana presa à quina da mesa. Nesta versão a roldana deixa de ser ideal: ela possui massa $M$ e raio $R$ e gira solidária ao fio, sem escorregamento entre os dois. Pede-se (a) a aceleração $a$ do conjunto e (b) as trações $T$, no trecho junto a $m$, e $T'$, no trecho junto a $m'$.
 
 ## Solução
 
@@ -25,6 +25,11 @@ $$a = \frac{m'g}{m + m' + M/2}$$
 ```text
 a = 2.8000 (fórmula 2.8000); T = 5.6000; T' = 7.0000 (fórmula 7.0000)
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

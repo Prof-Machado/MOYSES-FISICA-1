@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.16}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Um brinquedo do tipo ioiô --- massa $M$, raio do eixo $r$, raio externo $R$, momento de inércia $I_{CM}$ em torno do seu centro --- está apoiado sobre uma mesa horizontal e se desloca sempre rolando sem escorregar. Ele é arrastado por um barbante enrolado no seu eixo central, puxado com uma força de módulo $F$ que forma um ângulo $\varphi$ com a mesa (o barbante sai por baixo do eixo). (a) Qual condição $F$ deve obedecer para que o ioiô não se levante da mesa? (b) Obtenha a aceleração angular $\alpha$ do ioiô em função de $\varphi$. (c) Mostre que há um ângulo particular $\varphi_0$ que separa dois comportamentos --- para um lado o barbante se solta e o ioiô avança, para o outro o barbante se recolhe e o ioiô recua --- e diga o que ocorre exatamente quando $\varphi = \varphi_0$.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{(a)} As forças verticais sobre o ioiô são o peso $Mg$ (para baixo), a normal $N$ da mesa (para cima) e a componente vertical de $F$, igual a $F\sin\varphi$ (para cima, já que o barbante sai por baixo do eixo e é puxado obliquamente para cima). Como não há aceleração vertical,
+\[
+N + F\sin\varphi = Mg \;\Longrightarrow\; N = Mg - F\sin\varphi.
+\]
+Para o ioiô permanecer em contato com a mesa é preciso $N \geq 0$, ou seja
+\[
+F\sin\varphi \leq Mg \;\Longrightarrow\; F \leq \frac{Mg}{\sin\varphi}.
+\]
+\item \textbf{(b)} É conveniente tomar torques em relação ao ponto de contato $P$ entre o ioiô e a mesa, pois em torno dele o atrito estático (desconhecido a priori) não produz torque. Como o ioiô rola sem escorregar, $P$ é o eixo instantâneo de rotação, e o momento de inércia efetivo em torno de $P$ é, pelo teorema de Steiner,
+\[
+I_P = I_{CM} + MR^2.
+\]
+\item A linha de ação de $F$ passa pelo eixo central do ioiô, a uma altura $r$ acima do centro (medida ao longo da direção perpendicular ao barbante) --- mas o que importa é a distância perpendicular dessa linha de ação até o ponto de contato $P$. Tomando o centro do ioiô como origem auxiliar, o ponto de contato está a uma distância $R$ diretamente abaixo do centro, e o ponto onde o barbante sai do eixo está a uma distância $r$ do centro, na direção perpendicular ao barbante. Projetando sobre a direção da força, a distância perpendicular de $F$ até $P$ resulta
+\[
+d = R\cos\varphi - r.
+\]
+\item O torque de $F$ em torno de $P$ vale $\tau = Fd = F(R\cos\varphi - r)$, e a equação de rotação em torno de $P$ fornece a aceleração angular:
+\[
+I_P\,\alpha = F\,(R\cos\varphi - r) \;\Longrightarrow\; \alpha = \frac{F\,(R\cos\varphi - r)}{I_{CM} + MR^2}.
+\]
+Convenciona-se aqui $\alpha > 0$ no sentido de rotação que faz o ioiô recuar (afastar-se de quem puxa o barbante), de modo que o sinal de $\alpha$ coincide com o de $(R\cos\varphi - r)$.
+\item \textbf{(c)} O sinal de $\alpha$ muda exatamente quando $R\cos\varphi - r$ troca de sinal, isto é, quando a linha de ação de $F$ passa pelo próprio ponto de contato $P$ (torque nulo em torno de $P$). Isso define o ângulo crítico $\varphi_0$ por
+\[
+\cos\varphi_0 = \frac{r}{R}.
+\]
+\begin{itemize}
+\item Se $\varphi < \varphi_0$ (barbante mais próximo da horizontal): $\cos\varphi > r/R$, logo $R\cos\varphi - r > 0$ e $\alpha > 0$: o ioiô gira no sentido que o faz recuar, mas como a linha de ação de $F$ está do lado do eixo que favorece o enrolamento, o efeito observado é o ioiô avançar na direção de quem puxa, enrolando o barbante no eixo.
+\item Se $\varphi > \varphi_0$ (barbante mais próximo da vertical): $\cos\varphi < r/R$, logo $\alpha < 0$: o ioiô gira no sentido oposto, desenrolando o barbante e recuando, afastando-se de quem puxa.
+\item Se $\varphi = \varphi_0$: o torque em torno do ponto de contato é nulo. Como também o ponto de contato é o eixo instantâneo de rotação, o ioiô não acelera angularmente em torno dele: permanece girando (ou em repouso) sem variar sua velocidade angular, isto é, fica em equilíbrio de rotação --- a força $F$ é inteiramente "absorvida" pela reação de atrito no ponto de contato, sem produzir rolamento acelerado.
+\end{itemize}
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{F \leq \dfrac{Mg}{\sin\varphi}, \qquad \alpha = \dfrac{F\,(R\cos\varphi - r)}{I_{CM} + MR^2}, \qquad \cos\varphi_0 = \dfrac{r}{R}}
+\]
+
+\end{document}

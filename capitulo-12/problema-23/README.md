@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Empilham-se $N$ blocos idênticos de comprimento $l$ sobre uma mesa horizontal. Qual é a distância $d$ máxima entre as extremidades do último e do primeiro bloco (figura) para que a pilha não desabe? Sugestão: imponha as condições de equilíbrio de cima para baixo.
+Sobre uma mesa plana e horizontal, monta-se uma pilha com $N$ blocos iguais, cada um de comprimento $l$. Até que distância horizontal $d$, medida entre a ponta do bloco mais alto e a ponta do bloco da base, a pilha ainda se sustenta sem tombar? Sugestão: analise o equilíbrio de cada conjunto de blocos, começando pelo topo e descendo um a um.
 
 ## Solução
 
@@ -23,6 +23,11 @@ A série harmônica diverge: com blocos suficientes o avanço pode ser tão gran
 ```text
 N = 6: d = 1.1417 l = (l/2) H_5 = 1.1417 l
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

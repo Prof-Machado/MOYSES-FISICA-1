@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma fita leve está enrolada num disco de massa $m$ e raio $r$, que rola sem deslizar sobre um plano inclinado áspero de inclinação $\theta$. A fita sai do topo do disco paralela ao plano, passa por uma roldana fixa de massa desprezível e está presa a um corpo suspenso de massa $m'$ (figura). Calcule (a) a aceleração $a$ de $m'$; (b) a tensão $T$ na fita.
+Em torno de um disco homogêneo (massa $m$, raio $r$) está enrolada uma fita leve; o disco está apoiado sobre um plano inclinado de ângulo $\theta$, com atrito suficiente para impedir qualquer escorregamento entre disco e plano. A fita sai tangente ao topo do disco, segue paralela à rampa, contorna uma roldana sem massa fixada no alto do plano e, do outro lado, sustenta um corpo pendurado de massa $m'$. Determine (a) a aceleração $a$ de $m'$ e (b) a tração $T$ na fita.
 
 ## Solução
 
@@ -26,6 +26,11 @@ Somando: $\ 2T - mg\sin\theta = \tfrac{3}{2}ma_c = \tfrac{3}{4}ma$. Com $T = m'(
 ```text
 a = 4.6926; T = 7.6611 (fórmula 7.6611); confere translação: 4.6926 = 4.6926
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

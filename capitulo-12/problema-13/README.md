@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma haste delgada de comprimento $d$ e massa $M$ pode girar livremente em torno de um eixo horizontal perpendicular a ela, a $d/4$ de uma extremidade. É solta do repouso na posição horizontal. (a) Calcule o momento de inércia $I$ em relação ao eixo. (b) Calcule a velocidade angular $\omega$ depois de cair um ângulo $\theta$ e a aceleração angular $\alpha$.
+Uma barra fina, homogênea, de comprimento $d$ e massa $M$, está montada num mancal horizontal que a atravessa transversalmente a um quarto do seu comprimento, contado a partir de uma das pontas, e em torno do qual ela pode girar livremente. Inicialmente nivelada, a barra é largada a partir do repouso. Pede-se (a) o momento de inércia $I$ dessa barra relativo ao eixo do mancal; (b) a velocidade angular $\omega$ e a aceleração angular $\alpha$ da barra quando ela já girou de um ângulo $\theta$ a partir da posição inicial.
 
 ## Solução
 
@@ -25,6 +25,11 @@ $$\alpha = \frac{Mg\frac{d}{4}\cos\theta}{\frac{7}{48}Md^2} = \frac{12g}{7d}\cos
 ```text
 theta = 90: omega = 5.797 rad/s; theta = 0: alfa = 16.800 rad/s²; derivada: 11.8481 = 11.8481
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

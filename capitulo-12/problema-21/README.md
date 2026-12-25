@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma escada uniforme de comprimento $l$ e massa $M$ apoia-se no chão, com coeficiente de atrito estático $\mu_e$, e encosta numa parede lisa, fazendo ângulo $\theta$ com a parede. Para que valores de $\theta$ a escada não escorrega?
+Uma escada homogênea, massa $M$ e comprimento $l$, tem o pé apoiado num piso com atrito estático $\mu_e$ e a ponta superior recostada contra uma parede sem atrito, formando ângulo $\theta$ com essa parede. Em que faixa de $\theta$ a escada permanece em equilíbrio, sem deslizar?
 
 ## Solução
 
@@ -23,6 +23,11 @@ $$\tan\theta \le 2\mu_e$$
 ```text
 mu = 0.4: theta máximo = 38.7 graus com a parede
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

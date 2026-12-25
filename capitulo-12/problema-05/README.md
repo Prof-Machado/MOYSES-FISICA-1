@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o momento de inércia de um cone circular reto homogêneo, de massa $M$ e raio da base $R$, em relação ao seu eixo. Sugestão: considere o cone uma pilha de discos de espessura infinitesimal e raios decrescentes.
+Deduza o momento de inércia em torno do próprio eixo de simetria de um cone circular reto, maciço e homogêneo (massa $M$, raio da base $R$). Dica: fatie o sólido em discos finíssimos de espessura infinitesimal, cujos raios diminuem do círculo da base até o vértice.
 
 ## Solução
 
@@ -19,6 +19,10 @@ $$I = \int\tfrac{1}{2}\rho^2\,dm = \frac{\rho_v\pi}{2}\frac{R^4}{h^4}\int_0^h z^
 ```text
 I/(M R²) = 0.30000; 3/10 = 0.3
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

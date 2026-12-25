@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o módulo da força horizontal $\mathbf F$, aplicada na altura do eixo $O$ e na direção dele, necessária para que um tambor cilíndrico de massa $M$ e raio $R$ suba um degrau de altura $d < R$ (figura).
+Determine a intensidade da força horizontal $F$, dirigida ao eixo central $O$, exigida para que um tambor cilíndrico (massa $M$, raio $R$) consiga vencer um degrau cuja altura $d$ é menor que $R$.
 
 ## Solução
 
@@ -19,6 +19,11 @@ $$F(R - d) = Mg\sqrt{d(2R - d)} \Rightarrow F = \frac{Mg\sqrt{d(2R - d)}}{R - d}
 ```text
 d = R/2: F/Mg = 1.732
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

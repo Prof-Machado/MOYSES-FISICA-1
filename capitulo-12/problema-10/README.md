@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $m$ desliza sem atrito sobre um plano inclinado de ângulo $\theta$, ligado por um fio que passa por uma polia de raio $R$ e massa $M$ a uma massa suspensa $m' > m$. O sistema é solto do repouso. Calcule, por conservação da energia, a velocidade $v$ de $m'$ depois de cair uma altura $h$.
+Considere um corpo de massa $m$ apoiado, sem atrito, sobre uma rampa que faz ângulo $\theta$ com a horizontal. Um fio liga esse corpo a um segundo corpo, de massa $m' > m$, que pende livremente ao lado da rampa; entre os dois trechos do fio há uma roldana real, de raio $R$ e massa $M$, que gira junto com o fio. Partindo-se tudo do repouso, obtenha, usando um balanço de energia, a rapidez $v$ com que $m'$ se move depois de descer uma altura $h$.
 
 ## Solução
 
@@ -21,6 +21,11 @@ $$v^2 = \frac{2gh\,(m' - m\sin\theta)}{m + m' + M/2}$$
 ```text
 v = 3.2697 m/s; por dinâmica sqrt(2ah) = 3.2697
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

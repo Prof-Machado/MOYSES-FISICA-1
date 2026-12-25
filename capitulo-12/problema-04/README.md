@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o momento de inércia de um cubo homogêneo de massa $M$ e aresta $a$ em relação a um diâmetro (eixo que passa pelos centros de duas faces opostas).
+Encontre o momento de inércia relativo a um diâmetro de um cubo maciço e homogêneo (massa $M$, aresta $a$), tomando esse diâmetro como o eixo que une os centros de duas faces diametralmente opostas do cubo.
 
 ## Solução
 
@@ -19,6 +19,10 @@ $$I = \frac{1}{12}M(a^2 + a^2) = \frac{1}{6}Ma^2$$
 ```text
 I/(M a²) numérico = 0.16944; 1/6 = 0.16667
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

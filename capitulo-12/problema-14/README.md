@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma roda cilíndrica homogênea de raio $R$ e massa $M$ rola sem deslizar sobre um plano horizontal com velocidade $v$ e sobe um plano inclinado de ângulo $\theta$, continuando a rolar sem deslizar. Até que altura $h$ (acima do chão) o centro da roda subirá?
+Um disco cilíndrico maciço e homogêneo, de massa $M$ e raio $R$, desloca-se rolando sem escorregar sobre um piso plano com rapidez $v$, até alcançar o pé de uma rampa de ângulo $\theta$; ele continua a subir essa rampa ainda rolando sem escorregar. Determine a que altura $h$, medida a partir do piso, chega o centro do disco antes de parar.
 
 ## Solução
 
@@ -21,6 +21,11 @@ $$\tfrac{3}{4}Mv^2 = Mg\,(h - R) \Rightarrow h = R + \frac{3v^2}{4g}$$
 ```text
 h = 1.524 m (centro sobe 1.224 m)
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

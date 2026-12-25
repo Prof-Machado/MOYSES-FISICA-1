@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o momento de inércia de uma lâmina homogênea de massa $M$ em forma de anel circular, de raio interno $r_1$ e externo $r_2$: (a) em relação ao eixo perpendicular ao plano pelo centro; (b) em relação a um diâmetro. Verifique os casos limites do disco e do aro.
+Determine o momento de inércia de uma coroa circular homogênea (massa $M$, raio interno $r_1$, raio externo $r_2$) relativo (a) ao eixo normal ao seu plano pelo centro; (b) a uma linha diametral. Em seguida confirme que as expressões recaem corretamente no disco maciço e no aro fino nos limites apropriados.
 
 ## Solução
 
@@ -23,6 +23,10 @@ $$I_z = \int_{r_1}^{r_2}\sigma\,2\pi r\,r^2\,dr = \frac{\sigma\pi}{2}(r_2^4 - r_
 ```text
 Iz/M = 0.58000; (r1²+r2²)/2 = 0.58000
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

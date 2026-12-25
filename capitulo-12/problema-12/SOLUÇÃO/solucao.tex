@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.12}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Em torno de um disco homogêneo (massa $m$, raio $r$) está enrolada uma fita leve; o disco está apoiado sobre um plano inclinado de ângulo $\theta$, com atrito suficiente para impedir qualquer escorregamento entre disco e plano. A fita sai tangente ao topo do disco, segue paralela à rampa, contorna uma roldana sem massa fixada no alto do plano e, do outro lado, sustenta um corpo pendurado de massa $m'$. Determine (a) a aceleração $a$ de $m'$ e (b) a tração $T$ na fita.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item \emph{Cinemática do ponto de saída da fita.} O disco rola sem escorregar: o ponto de contato com o plano tem velocidade nula, de modo que o centro do disco tem velocidade $v_c = \omega r$ e o ponto mais alto do disco (de onde sai a fita) tem velocidade $2v_c$ (o dobro da do centro), pois está a uma distância $2r$ do eixo instantâneo de rotação. Como a roldana é ideal (sem massa) e a fita é inextensível, a aceleração de $m'$ é igual à aceleração desse ponto mais alto:
+\[
+a = 2a_c, \qquad \text{onde } a_c = \alpha r \text{ é a aceleração do centro do disco.}
+\]
+\item \emph{Dinâmica de $m'$.} A fita puxa $m'$ para cima com tração $T$:
+\[
+m'g - T = m'a \;\Longrightarrow\; T = m'(g-a).
+\]
+\item \emph{Dinâmica de translação do disco}, ao longo do plano (sentido positivo: subindo), com a tração $T$ puxando para cima do plano e o atrito estático $f$ atuando no ponto de contato (sentido a determinar):
+\[
+T + f - mg\sin\theta = ma_c.
+\]
+\item \emph{Dinâmica de rotação do disco}, em torno do seu centro ($I = \tfrac12 mr^2$). A tração $T$ atua no topo do disco (braço $r$, no mesmo sentido do torque que faz o disco rolar para cima) e o atrito $f$ atua no ponto de contato (braço $r$, sentido oposto):
+\[
+(T - f)r = I\alpha = \tfrac12 mr^2\,\frac{a_c}{r} \;\Longrightarrow\; T - f = \tfrac12 ma_c.
+\]
+\item Somando as equações de translação e rotação do disco, o atrito $f$ se cancela:
+\[
+2T - mg\sin\theta = \tfrac32 ma_c = \tfrac34 ma,
+\]
+usando $a_c = a/2$.
+\item Substituindo $T = m'(g-a)$ nessa equação:
+\[
+2m'(g-a) - mg\sin\theta = \tfrac34 ma \;\Longrightarrow\; 2m'g - mg\sin\theta = \Big(2m' + \tfrac34 m\Big)a.
+\]
+\item \textbf{(a)} Isolando $a$:
+\[
+a = g\,\frac{2m' - m\sin\theta}{2m' + \dfrac34 m} = g\,\frac{m' - \dfrac{m}{2}\sin\theta}{m' + \dfrac{3}{8}m}.
+\]
+\item \textbf{(b)} Da relação $T = m'(g-a)$, substituindo o valor de $a$:
+\[
+T = m'g\left(1 - \frac{m' - \frac{m}{2}\sin\theta}{m' + \frac{3}{8}m}\right) = m'g\,\frac{\frac{3}{8}m + \frac{m}{2}\sin\theta}{m' + \frac{3}{8}m} = \frac{mm'g\left(\frac34 + \sin\theta\right)}{2m' + \frac34 m}.
+\]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{a = \dfrac{g\left(m' - \dfrac{m}{2}\sin\theta\right)}{m' + \dfrac{3}{8}m}, \qquad T = \dfrac{mm'g\left(\dfrac34 + \sin\theta\right)}{2m' + \dfrac34 m}}
+\]
+
+\end{document}

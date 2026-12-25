@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Qual é a distância $d$ máxima que um homem de massa $m$ pode subir ao longo da escada do Probl. 21 sem que ela escorregue?
+Retomando a escada do problema 21, até que distância $d$, medida ao longo dela a partir da base, uma pessoa de massa $m$ pode caminhar sem que o conjunto perca o equilíbrio e escorregue?
 
 ## Solução
 
@@ -25,6 +25,11 @@ $$d \le \frac{M}{m}\,l\left[\mu_e\cot\theta\left(1 + \frac{m}{M}\right) - \frac{
 ```text
 d = 3.717 m; atrito necessário = 36.000 = mu(M+m) = 36.000 (em unidades de g)
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

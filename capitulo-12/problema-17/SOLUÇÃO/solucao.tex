@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.17}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Lança-se horizontalmente, com rapidez inicial $v_0$ e nenhuma rotação, uma bola de boliche (esfera uniforme) sobre uma pista plana cujo coeficiente de atrito cinético vale $\mu_c$. Pede-se: (a) o percurso $d$ percorrido pela bola antes de passar a rolar sem deslizar; (b) o instante $t$, contado do lançamento, em que isso acontece; (c) a rapidez $v$ da bola nesse momento.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item Enquanto a bola desliza, o atrito cinético atua para trás no ponto de contato, freando a translação e criando um torque que acelera a rotação. Com $I = \tfrac{2}{5}mR^2$ (esfera maciça uniforme):
+\[
+v(t) = v_0 - \mu_c g t, \qquad \omega(t) = \frac{\mu_c m g R}{I}\,t = \frac{5}{2}\frac{\mu_c g}{R}\,t.
+\]
+\item O deslizamento cessa quando a velocidade do ponto de contato se anula, isto é, quando $v = \omega R$:
+\[
+v_0 - \mu_c g t = \frac{5}{2}\mu_c g t \;\Longrightarrow\; v_0 = \frac{7}{2}\mu_c g t.
+\]
+\item Isolando o instante de transição:
+\[
+t = \frac{2}{7}\,\frac{v_0}{\mu_c g}.
+\]
+\item A velocidade nesse instante:
+\[
+v = v_0 - \mu_c g t = v_0\left(1 - \frac{2}{7}\right) = \frac{5}{7}v_0.
+\]
+\item O percurso percorrido até aí sai do movimento uniformemente retardado:
+\[
+d = v_0 t - \frac{1}{2}\mu_c g t^2 = \frac{2v_0^2}{7\mu_c g} - \frac{2v_0^2}{49\mu_c g} = \frac{12}{49}\,\frac{v_0^2}{\mu_c g}.
+\]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{t = \dfrac{2}{7}\dfrac{v_0}{\mu_c g}, \qquad v = \dfrac{5}{7}v_0, \qquad d = \dfrac{12}{49}\,\dfrac{v_0^2}{\mu_c g}}
+\]
+
+\end{document}

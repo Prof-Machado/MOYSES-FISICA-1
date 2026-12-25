@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Demonstre o teorema dos eixos perpendiculares: o momento de inércia de uma placa plana delgada, de forma arbitrária, em relação a um eixo $Oz$ perpendicular ao seu plano (com $O$ no plano da placa) é a soma dos momentos de inércia em relação aos eixos $Ox$ e $Oy$, que formam com $Oz$ um sistema ortogonal.
+Mostre, para uma lâmina plana e fina com forma qualquer situada no plano $xy$ e origem $O$ nesse plano, que o momento de inércia relativo ao eixo normal $Oz$ equivale à soma dos momentos relativos aos eixos $Ox$ e $Oy$ contidos na lâmina, formando os três um terno ortogonal com vértice em $O$.
 
 ## Solução
 
@@ -21,6 +21,10 @@ $$I_z = \int(x^2 + y^2)\,dm = \int y^2\,dm + \int x^2\,dm = I_x + I_y$$
 ```text
 placa irregular: Ix = 0.18685, Iy = 0.35189, Ix + Iy = 0.53874, Iz = 0.53874
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

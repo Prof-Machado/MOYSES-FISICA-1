@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bola de boliche esférica uniforme é lançada com velocidade inicial $v_0$ horizontal, sem rotação, sobre uma cancha horizontal com coeficiente de atrito cinético $\mu_c$. (a) Que distância $d$ a bola percorre até começar a rolar sem deslizar? (b) Quanto tempo $t$ depois do lançamento isso ocorre? (c) Qual é a velocidade $v$ nesse instante?
+Lança-se horizontalmente, com rapidez inicial $v_0$ e nenhuma rotação, uma bola de boliche (esfera uniforme) sobre uma pista plana cujo coeficiente de atrito cinético vale $\mu_c$. Pede-se: (a) o percurso $d$ percorrido pela bola antes de passar a rolar sem deslizar; (b) o instante $t$, contado do lançamento, em que isso acontece; (c) a rapidez $v$ da bola nesse momento.
 
 ## Solução
 
@@ -25,6 +25,11 @@ Rolamento puro quando $v = \omega R$:
 ```text
 t = 2.332 s; v = 5.714 m/s; d = 15.993 m = 12/49 v0²/mu g = 15.993
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

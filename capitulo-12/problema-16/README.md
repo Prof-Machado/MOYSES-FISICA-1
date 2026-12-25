@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um ioiô de massa $M$, raio interno $r$, raio externo $R$ e momento de inércia $I_{CM}$ é puxado pelo fio enrolado no eixo central, rolando sem deslizar sobre uma mesa horizontal, por uma força $\mathbf F$ que faz ângulo $\varphi$ com a horizontal (o fio sai por baixo do eixo; figura). (a) Que condição deve satisfazer $F$ para o ioiô continuar em contato com a mesa? (b) Calcule a aceleração angular $\alpha$. (c) Mostre que existe um ângulo crítico $\varphi_0$ tal que, conforme $\varphi$ seja maior ou menor, o fio se desenrola ou enrola e o ioiô avança ou recua. O que acontece para $\varphi = \varphi_0$?
+Um brinquedo do tipo ioiô — massa $M$, raio do eixo $r$, raio externo $R$, momento de inércia $I_{CM}$ em torno do seu centro — está apoiado sobre uma mesa horizontal e se desloca sempre rolando sem escorregar. Ele é arrastado por um barbante enrolado no seu eixo central, puxado com uma força de módulo $F$ que forma um ângulo $\varphi$ com a mesa (o barbante sai por baixo do eixo). (a) Qual condição $F$ deve obedecer para que o ioiô não se levante da mesa? (b) Obtenha a aceleração angular $\alpha$ do ioiô em função de $\varphi$. (c) Mostre que há um ângulo particular $\varphi_0$ que separa dois comportamentos — para um lado o barbante se solta e o ioiô avança, para o outro o barbante se recolhe e o ioiô recua — e diga o que ocorre exatamente quando $\varphi = \varphi_0$.
 
 ## Solução
 
@@ -31,6 +31,11 @@ $$\alpha = \frac{F\,(r - R\cos\varphi)}{I_{CM} + MR^2}$$
 ```text
 phi0 = 70.53 graus; alfa(0) = -37.04; alfa(80) = 8.87 rad/s²
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

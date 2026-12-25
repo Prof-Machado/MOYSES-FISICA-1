@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma mesa de coquetel tem um tampo giratório: uma tábua circular de raio $R$ e massa $M$ que gira sem atrito em torno do eixo vertical. Uma bala de massa $m \ll M$ e velocidade $v$, disparada horizontalmente, crava-se na periferia da tábua (tangencialmente). (a) Qual é a velocidade angular adquirida pela tábua? (b) Que fração da energia cinética inicial se perde no impacto?
+O tampo de uma mesa de bar é um disco maciço de madeira (massa $M$, raio $R$) que gira livremente, com atrito desprezível, em torno do eixo vertical que passa pelo seu centro. Um projétil de massa $m$ (com $m \ll M$) é disparado horizontalmente, com velocidade $v$, por um convidado desatento, e vai se cravar na borda externa do disco, tangencialmente ao seu contorno. (a) Obtenha a velocidade angular final do conjunto após o impacto. (b) Calcule a fração da energia cinética inicial que se dissipa nesse choque.
 
 ## Solução
 
@@ -25,6 +25,10 @@ praticamente toda a energia vira calor e deformação.
 ```text
 omega = 2.9880 (aprox 3.0000); perdida = 0.99602 (aprox 0.99600)
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

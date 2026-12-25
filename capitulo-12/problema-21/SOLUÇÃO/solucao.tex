@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.21}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+Uma escada homogênea, massa $M$ e comprimento $l$, tem o pé apoiado num piso com atrito estático $\mu_e$ e a ponta superior recostada contra uma parede sem atrito, formando ângulo $\theta$ com essa parede. Em que faixa de $\theta$ a escada permanece em equilíbrio, sem deslizar?
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item As forças externas sobre a escada são: o peso $Mg$, aplicado no ponto médio; a normal do piso $N$, vertical; o atrito do piso $f$, horizontal; e a normal da parede $N_p$, horizontal (a parede é lisa, sem componente de atrito).
+\item O equilíbrio vertical dá imediatamente $N = Mg$.
+\item O equilíbrio horizontal exige que o atrito equilibre a normal da parede: $f = N_p$.
+\item Tomando torques em relação ao pé da escada (eliminando $N$ e $f$, que atuam nesse ponto): o peso, a uma distância horizontal $\tfrac{l}{2}\sin\theta$ do pé (pois $\theta$ é medido em relação à parede, isto é, à vertical), produz torque $Mg\cdot\tfrac{l}{2}\sin\theta$. A normal da parede, aplicada no topo a uma altura $l\cos\theta$, produz torque $N_p\cdot l\cos\theta$. Em equilíbrio, esses torques se igualam:
+\[
+N_p\,l\cos\theta = Mg\,\frac{l}{2}\sin\theta.
+\]
+\item Isolando $N_p$ (e, portanto, $f$):
+\[
+f = N_p = \frac{Mg}{2}\tan\theta.
+\]
+\item A condição para que a escada não escorregue é que o atrito necessário não exceda o atrito estático máximo, $f \le \mu_e N = \mu_e Mg$:
+\[
+\frac{Mg}{2}\tan\theta \le \mu_e Mg \;\Longrightarrow\; \tan\theta \le 2\mu_e.
+\]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{0 \le \theta \le \arctan(2\mu_e)}
+\]
+Caso-limite: se $\mu_e \to 0$ (piso sem atrito), só $\theta = 0$ (escada vertical, encostada na parede) seria estável, consistente com a intuição física.
+
+\end{document}

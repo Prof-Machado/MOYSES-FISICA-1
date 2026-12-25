@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bola homogênea de raio $r$ rola sem deslizar desde o topo de um domo hemisférico de raio $R$. (a) Depois de percorrer que ângulo $\theta$ em relação à vertical a bola deixa a superfície? (b) Com que velocidade $v$?
+No topo de uma cúpula hemisférica lisa, de raio $R$, repousa uma bola homogênea de raio $r$; a bola começa então a rolar, sem escorregar, descendo pela superfície curva da cúpula. (a) Determine o ângulo $\theta$, medido a partir da vertical que passa pelo centro da cúpula, no instante em que a bola perde contato com a superfície. (b) Obtenha a rapidez $v$ da bola nesse instante.
 
 ## Solução
 
@@ -25,6 +25,11 @@ $$v^2 = \frac{10}{17}\,g\,(R + r)$$
 ```text
 theta = 54.0 graus; v²/g(R+r) = 0.5882; partícula sem rolar: 48.2 graus
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

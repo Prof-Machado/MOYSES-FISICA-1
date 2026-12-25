@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um alçapão quadrado, de lado $a$ e massa $M$, está levantado verticalmente, em equilíbrio sobre as dobradiças, quando uma ligeira trepidação o faz cair. Desprezando o atrito, que velocidade angular terá ao bater no chão?
+Um alçapão de forma quadrada (lado $a$, massa $M$) permanece em pé, na posição vertical, equilibrado sobre suas dobradiças, até que uma pequena vibração o desequilibra e o faz tombar. Supondo atrito nulo nas dobradiças, determine a velocidade angular que ele atinge no instante em que sua face se choca com o piso.
 
 ## Solução
 
@@ -19,6 +19,10 @@ $$Mg\frac{a}{2} = \tfrac{1}{2}\cdot\tfrac{1}{3}Ma^2\,\omega^2 \Rightarrow \omega
 ```text
 a = 0.8 m: omega = 6.062 rad/s; energia: 3.9200 = 3.9200
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 

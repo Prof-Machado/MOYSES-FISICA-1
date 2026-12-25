@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.15}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+No topo de uma cúpula hemisférica lisa, de raio $R$, repousa uma bola homogênea de raio $r$; a bola começa então a rolar, sem escorregar, descendo pela superfície curva da cúpula. (a) Determine o ângulo $\theta$, medido a partir da vertical que passa pelo centro da cúpula, no instante em que a bola perde contato com a superfície. (b) Obtenha a rapidez $v$ da bola nesse instante.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item O centro da bola descreve um arco de círculo de raio $R + r$ em torno do centro da cúpula. Seja $\theta$ o ângulo entre a vertical (que passa pelo topo da cúpula) e a linha que une o centro da cúpula ao centro da bola.
+\item Enquanto a bola permanece em contato, a queda de altura do seu centro, a partir do topo, é $(R+r)(1-\cos\theta)$. Como a bola é homogênea, $I_{cm} = \tfrac25 mr^2$, e a condição de rolamento sem escorregar é $\omega = v/r$, de modo que a energia cinética total é
+\[
+K = \frac12 mv^2 + \frac12 I_{cm}\omega^2 = \frac12 mv^2 + \frac12\Big(\frac25 mr^2\Big)\Big(\frac{v}{r}\Big)^2 = \frac{7}{10}mv^2.
+\]
+\item Conservação de energia, partindo do repouso no topo:
+\[
+mg(R+r)(1-\cos\theta) = \frac{7}{10}mv^2 \;\Longrightarrow\; v^2 = \frac{10}{7}g(R+r)(1-\cos\theta).
+\]
+\item Enquanto a bola está em contato, a resultante das forças radiais (componente do peso menos a normal $N$) fornece a aceleração centrípeta do centro de massa, que se move em círculo de raio $R+r$:
+\[
+mg\cos\theta - N = \frac{mv^2}{R+r}.
+\]
+\item A bola perde contato com a cúpula exatamente quando a normal se anula, $N = 0$:
+\[
+mg\cos\theta = \frac{mv^2}{R+r} \;\Longrightarrow\; v^2 = g(R+r)\cos\theta.
+\]
+\item \textbf{(a)} Igualando as duas expressões de $v^2$ (a da energia e a da condição de perda de contato):
+\[
+g(R+r)\cos\theta = \frac{10}{7}g(R+r)(1-\cos\theta) \;\Longrightarrow\; \cos\theta = \frac{10}{7}(1-\cos\theta).
+\]
+Resolvendo para $\cos\theta$:
+\[
+\cos\theta + \frac{10}{7}\cos\theta = \frac{10}{7} \;\Longrightarrow\; \frac{17}{7}\cos\theta = \frac{10}{7} \;\Longrightarrow\; \cos\theta = \frac{10}{17}.
+\]
+Logo $\theta = \arccos(10/17) \approx 54^\circ$.
+\item \textbf{(b)} Da condição de perda de contato, $v^2 = g(R+r)\cos\theta = \dfrac{10}{17}g(R+r)$, de modo que
+\[
+v = \sqrt{\frac{10}{17}g(R+r)}.
+\]
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\cos\theta = \dfrac{10}{17}\ \left(\theta \approx 54^\circ\right), \qquad v = \sqrt{\dfrac{10}{17}\,g(R+r)}}
+\]
+Vale notar que, para uma partícula puntiforme deslizando sem atrito (sem rotação), o resultado clássico é $\cos\theta = 2/3$ ($\theta \approx 48{,}2^\circ$); o momento de inércia da bola rolante atrasa o instante de separação.
+
+\end{document}

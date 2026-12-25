@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Prende-se ao teto a ponta de uma fita métrica leve, enrolada num estojo circular de massa $m$ e raio $r$, e solta-se o estojo do repouso. (a) Calcule a aceleração linear do estojo. (b) Calcule a tensão da fita. (c) Calcule a velocidade do estojo depois de desenrolar um comprimento $s$ de fita. Verifique a conservação da energia.
+Uma extremidade de uma fita métrica flexível e de massa desprezível é fixada no teto; a outra extremidade está enrolada num estojo cilíndrico (massa $m$, raio $r$), que fica pendurado e é então largado, partindo do repouso. Pede-se: (a) a aceleração, ao longo da vertical, do centro do estojo; (b) a tração que a fita suporta enquanto isso ocorre; (c) a rapidez do estojo no instante em que já se desenrolou um trecho de comprimento $s$ da fita — e a confirmação, por balanço energético, desse último resultado.
 
 ## Solução
 
@@ -23,6 +23,11 @@ $$mg - T = ma,\qquad Tr = \tfrac{1}{2}mr^2\frac{a}{r}$$
 ```text
 a = 6.533; T = 0.980 N; v² = 10.4533; 3/4 m v² = 2.3520 = mgs = 2.3520
 ```
+
+## Dossiê completo (LaTeX)
+
+- [solucao.pdf](SOLUÇÃO/solucao.pdf)
+- [solucao.tex](SOLUÇÃO/solucao.tex)
 
 ## Como rodar
 

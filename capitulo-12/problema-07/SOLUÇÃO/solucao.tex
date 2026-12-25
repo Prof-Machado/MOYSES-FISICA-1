@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{siunitx}
+\usepackage{enumitem}
+
+\author{MSc. Prof. Manuela Yasmin Menezes Machado\\Universidade Federal do Pará (UFPA)}
+\title{Curso de Física Básica 1 --- Mecânica\\Capítulo 12 · Problema 12.7}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Enunciado}
+O tampo de uma mesa de bar é um disco maciço de madeira (massa $M$, raio $R$) que gira livremente, com atrito desprezível, em torno do eixo vertical que passa pelo seu centro. Um projétil de massa $m$ (com $m \ll M$) é disparado horizontalmente, com velocidade $v$, por um convidado desatento, e vai se cravar na borda externa do disco, tangencialmente ao seu contorno. (a) Obtenha a velocidade angular final do conjunto após o impacto. (b) Calcule a fração da energia cinética inicial que se dissipa nesse choque.
+
+\section*{Solução}
+\begin{enumerate}[leftmargin=*]
+\item \textbf{(a)} Antes do impacto, o momento angular do sistema em torno do eixo vertical do disco é apenas o do projétil, que se desloca tangencialmente à borda, a uma distância $R$ do eixo:
+\[
+L_i = m\,v\,R
+\]
+\item Depois do impacto, o projétil está grudado na borda do disco e ambos giram juntos com velocidade angular $\omega$. O momento de inércia do conjunto é o do disco, $\tfrac{1}{2}MR^2$, somado ao do projétil tratado como massa pontual na borda, $mR^2$:
+\[
+L_f = \left(\frac{1}{2}MR^2 + mR^2\right)\omega
+\]
+\item Não há torque externo no instante do choque (o impacto é interno ao sistema disco+projétil), então $L_i=L_f$:
+\[
+mvR = \left(\frac{1}{2}MR^2+mR^2\right)\omega \ \Rightarrow\ \omega = \frac{mv}{R\left(\tfrac{1}{2}M+m\right)}
+\]
+\item Como $m \ll M$, pode-se desprezar $m$ frente a $\tfrac{1}{2}M$ no denominador:
+\[
+\omega \approx \frac{2mv}{MR}
+\]
+\item \textbf{(b)} A energia cinética inicial é só a do projétil, $K_i = \tfrac{1}{2}mv^2$. A energia cinética final é a de rotação do conjunto:
+\[
+K_f = \frac{1}{2}\left(\frac{1}{2}MR^2+mR^2\right)\omega^2 = \frac{1}{2}\,\frac{(mvR)^2}{\tfrac{1}{2}MR^2+mR^2} = \frac{m^2v^2}{M+2m}
+\]
+\item A razão entre as energias é
+\[
+\frac{K_f}{K_i} = \frac{m^2v^2/(M+2m)}{\tfrac{1}{2}mv^2} = \frac{2m}{M+2m}
+\]
+\item A fração perdida no choque é
+\[
+1 - \frac{K_f}{K_i} = 1 - \frac{2m}{M+2m} = \frac{M}{M+2m}
+\]
+\item Como $m \ll M$, essa fração é aproximadamente
+\[
+\frac{M}{M+2m} \approx 1 - \frac{2m}{M} \approx 1
+\]
+ou seja, quase toda a energia cinética inicial se converte em calor e deformação no impacto (colisão perfeitamente inelástica).
+\end{enumerate}
+
+\section*{Resultado}
+\[
+\boxed{\omega \approx \frac{2mv}{MR}, \qquad \text{fração perdida} \approx 1 - \frac{2m}{M}}
+\]
+
+\end{document}

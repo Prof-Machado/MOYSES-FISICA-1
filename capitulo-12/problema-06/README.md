@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma porta de 15 kg e 70 cm de largura, em dobradiças bem azeitadas, está aberta de 90°. Ela leva um empurrão na beirada aberta, com impacto equivalente ao de uma massa de 1 kg a 2,5 m/s. Quanto tempo leva para fechar?
+Uma porta de massa 15 kg e largura 70 cm gira sobre dobradiças praticamente sem atrito; ela se encontra totalmente aberta, a 90°, com a folha perpendicular à parede onde fica o batente. Na extremidade livre, ela recebe uma pancada cujo efeito equivale ao choque de um corpo de 1 kg deslocando-se a 2,5 m/s. Determine quanto tempo essa porta demora até se fechar por completo.
 
 ## Solução
 
@@ -21,6 +21,10 @@ $$\omega = \frac{L}{I} = 0{,}714\ \text{rad/s},\qquad t = \frac{\pi/2}{\omega} =
 ```text
 I = 2.450; omega = 0.7143 rad/s; t = 2.20 s
 ```
+
+## Dossiê completo (LaTeX)
+
+Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
 ## Como rodar
 
