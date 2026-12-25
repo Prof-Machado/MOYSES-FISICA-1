@@ -9,6 +9,9 @@
 <img src="https://img.shields.io/badge/Python-Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge" />
 </p>
+<p align="center">
+<a href="https://github.com/Prof-Machado/MOYSES-FISICA-1/actions/workflows/compile-latex.yml"><img src="https://github.com/Prof-Machado/MOYSES-FISICA-1/actions/workflows/compile-latex.yml/badge.svg" /></a>
+</p>
 
 Soluções dos problemas propostos no **Curso de Física Básica 1 — Mecânica** (H. Moysés Nussenzveig, 4ª ed., Blucher), organizadas por capítulo. Cada problema tem enunciado, solução, código em Python e o resultado em gráfico, tabela ou equação.
 
