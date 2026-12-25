@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O dispositivo da figura gira em torno do eixo vertical com velocidade angular $\omega$. Um braço horizontal de comprimento $d$ sai do eixo, e da sua ponta pende um fio de comprimento $l$ com uma bolinha de massa $m$. (a) Qual deve ser $\omega$ para que o fio faça um ângulo $\theta$ com a vertical? (b) Qual é a tensão $T$ no fio nessa situação?
+Um braço horizontal de comprimento $d$, fixado a um eixo vertical em torno do qual todo o dispositivo gira com velocidade angular $\omega$, sustenta na sua extremidade um fio de comprimento $l$ preso a uma bolinha de massa $m$. (a) Determine o valor de $\omega$ necessário para que esse fio se incline de um ângulo $\theta$ em relação à vertical. (b) Qual passa a ser, nessas condições, o valor da tensão $T$ no fio?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Em vez de aplicar a força $\mathbf F$ com esforço muscular (experiência da pág. 69), ela pode ser aplicada ao disco D, de massa $m$, pelo peso de uma massa $m'$ suspensa, ligada a D por um fio que passa por uma polia (massas do fio e da polia desprezíveis). (a) Calcule a aceleração $a$ do disco e mostre que, se $m'$ é desprezível em confronto com $m$, $a$ é diretamente proporcional a $m'$ e inversamente proporcional a $m$. (b) Calcule a tensão $T$ no fio (força aplicada a D) e mostre que, nas mesmas condições, ela se aproxima da força-peso de $m'$.
+No lugar do esforço muscular usado na experiência da pág. 69 para gerar a força $\mathbf F$, é possível obter esse mesmo efeito sobre o disco D (massa $m$) por meio do peso de uma massa $m'$: um fio, cujo peso se despreza assim como o da polia por onde ele desliza, conecta D a essa massa suspensa. (a) Determine a aceleração $a$ do disco e verifique que ela varia diretamente com $m'$ e inversamente com $m$ quando $m'$ é muito menor que $m$. (b) Encontre a tensão $T$ no fio — a força de fato transmitida a D — e mostre que, nesse mesmo limite, ela tende ao peso de $m'$.
 
 ## Solução
 

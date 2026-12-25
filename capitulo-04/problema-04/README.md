@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O sistema da figura está em equilíbrio: um fio passa pela polia $P_1$ e sustenta 1,5 kg; outro passa pela polia $P_2$ e sustenta 2,0 kg; os dois se unem num nó do qual pende 2,5 kg. Desprezando as massas dos fios e das polias, calcule os ângulos $\theta_1$ e $\theta_2$ que os fios fazem com a horizontal no nó.
+O sistema ilustrado na figura permanece em equilíbrio: um fio que passa pela polia $P_1$ sustenta uma massa de 1,5 kg, enquanto outro, passando pela polia $P_2$, sustenta 2,0 kg; ambos se encontram num nó de onde pende uma massa de 2,5 kg. Sem considerar o peso dos fios nem das polias, obtenha os valores dos ângulos $\theta_1$ e $\theta_2$ que esses fios formam com a horizontal nesse nó.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma pulga de 2 mg salta verticalmente até 50 cm de altura. No impulso (muito curto) em que estica as patas, ela se eleva 1 mm antes que as patas "decolem" do solo. Calcule a força média (em kgf) exercida pela pulga sobre o solo ao pular e compare-a com o peso dela.
+Uma pulga de 2 mg consegue saltar verticalmente, atingindo 50 cm de altura. Durante o breve intervalo em que as patas se esticam para gerar o impulso do salto, seu corpo sobe 1 mm antes que elas deixem o solo. Obtenha, em kgf, a força média que a pulga exerceu sobre o chão nesse salto, e confronte esse valor com o peso do inseto.
 
 ## Solução
 

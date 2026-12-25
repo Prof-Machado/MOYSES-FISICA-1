@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um martelo atinge um prego com velocidade $v$, fazendo-o penetrar uma profundidade $l$ numa prancha de madeira. Mostre que a razão entre a força média exercida sobre o prego e o peso do martelo é igual a $h/l$, onde $h$ é a altura de queda livre que daria ao martelo a velocidade $v$. Estime a ordem de grandeza dessa razão para valores típicos de $v$ e $l$.
+Um martelo, com velocidade $v$, atinge um prego e o faz avançar uma distância $l$ dentro de uma tábua de madeira. Demonstre que o quociente entre a força média aplicada ao prego e o peso do martelo vale $h/l$, sendo $h$ a altura de uma queda livre capaz de conferir ao martelo essa mesma velocidade $v$. Avalie, para valores usuais de $v$ e $l$, a ordem de grandeza desse quociente.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula está em equilíbrio sob a ação de três forças $\mathbf F_1$, $\mathbf F_2$ e $\mathbf F_3$. Mostre que $\dfrac{|\mathbf F_1|}{\sin\theta_{23}} = \dfrac{|\mathbf F_2|}{\sin\theta_{31}} = \dfrac{|\mathbf F_3|}{\sin\theta_{12}}$, onde $\theta_{ij}$ é o ângulo entre $\mathbf F_i$ e $\mathbf F_j$.
+Três forças, $\mathbf F_1$, $\mathbf F_2$ e $\mathbf F_3$, atuam sobre uma partícula que permanece em repouso sob o efeito conjunto delas. Demonstre a relação $\dfrac{|\mathbf F_1|}{\sin\theta_{23}} = \dfrac{|\mathbf F_2|}{\sin\theta_{31}} = \dfrac{|\mathbf F_3|}{\sin\theta_{12}}$, sendo $\theta_{ij}$ o ângulo formado entre as forças $\mathbf F_i$ e $\mathbf F_j$.
 
 ## Solução
 

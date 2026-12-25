@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um automóvel estacionado no alto de uma ladeira molhada pela chuva, com 100 m de comprimento e 25 m de altura, perde os freios e desliza pela ladeira (despreze o atrito). Com que velocidade, em km/h, ele chega ao pé da ladeira?
+Parado no topo de uma rua em declive, molhada pela chuva, com 100 m de extensão e 25 m de desnível, um automóvel tem seus freios falhando e passa a descer livremente (o atrito deve ser ignorado). A que velocidade, em km/h, ele alcança a base dessa rua?
 
 ## Solução
 

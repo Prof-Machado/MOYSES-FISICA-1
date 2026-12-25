@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bala de fuzil de 20 g atinge uma árvore a 500 m/s e penetra nela 10 cm. Calcule a força média (em N e em kgf) exercida sobre a bala durante a penetração.
+Uma bala de fuzil, de 20 g, incide sobre uma árvore com velocidade de 500 m/s e se aloja a 10 cm de profundidade no tronco. Determine, em N e em kgf, a força média que atuou sobre o projétil ao longo dessa penetração.
 
 ## Solução
 

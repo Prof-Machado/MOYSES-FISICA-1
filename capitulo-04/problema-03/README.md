@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No sistema da figura do livro, um bloco de 100 kg pende da corda vertical A, presa ao topo de uma viga C apoiada no chão a 45°; o topo da viga é preso ao chão pela corda B, que faz 30° com o chão (B fica do mesmo lado da viga, abaixo dela). Calcule as tensões nas cordas A e B e a compressão na viga C, desprezando as massas da viga e das cordas.
+No sistema da figura, um corpo de 100 kg está suspenso por uma corda vertical A presa ao topo de uma viga C, que se apoia no chão formando 45° com ele; o mesmo topo da viga é fixado ao solo por uma segunda corda B, inclinada 30° em relação ao chão e situada do mesmo lado da viga, por baixo dela. Determine, sem considerar os pesos da viga nem das cordas, as trações em A e em B, bem como a força de compressão suportada pela viga C.
 
 ## Solução
 

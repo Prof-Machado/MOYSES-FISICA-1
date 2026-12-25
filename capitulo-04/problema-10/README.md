@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma criança desliza, para mergulhar numa piscina, do alto de uma escorregadeira de 3 m de comprimento e 30° de inclinação. A extremidade inferior da escorregadeira está 3 m acima da água. A que distância horizontal dessa extremidade a criança mergulha?
+Para se jogar numa piscina, uma criança desce por um escorregador de 3 m de extensão, inclinado 30° em relação ao plano horizontal; a ponta inferior desse escorregador situa-se 3 m acima do nível da água. Calcule a que distância horizontal dessa ponta a criança cai na água.
 
 ## Solução
 

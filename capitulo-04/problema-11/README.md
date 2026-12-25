@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $M$ é puxado ao longo de uma superfície horizontal lisa por uma corda de massa $m$, sobre a qual se exerce uma força horizontal $\mathbf F$. Determine a aceleração $\mathbf a$ do bloco e da corda e a força $\mathbf T$ exercida pela corda sobre o bloco. Qual é o valor de $T$ se desprezarmos $m$ em confronto com $M$?
+Uma corda de massa $m$, sob a ação de uma força horizontal $\mathbf F$ aplicada numa de suas pontas, puxa um bloco de massa $M$ sobre uma superfície horizontal sem atrito. Obtenha a aceleração $\mathbf a$ comum ao bloco e à corda, assim como a força $\mathbf T$ com que a corda atua sobre o bloco. Para que valor tende $T$ quando a massa $m$ é desprezível diante de $M$?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um acrobata de 60 kg se equilibra no centro de uma corda bamba de 20 m de comprimento. O centro desceu 30 cm em relação às extremidades, presas em suportes fixos. Qual é a tensão em cada metade da corda?
+Um equilibrista de 60 kg caminha até o meio de uma corda bamba de 20 m de extensão, presa em suas duas extremidades a apoios fixos; nesse ponto central, a corda cede 30 cm abaixo do nível das extremidades. Determine o valor da tração que atua em cada um dos dois trechos da corda.
 
 ## Solução
 

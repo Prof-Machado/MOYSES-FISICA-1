@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O sistema da figura está em equilíbrio: o fio 1 vai do teto, fazendo 30° com ele, até um nó do qual pende 100 kg; o fio 2, horizontal, liga esse nó a um segundo nó, do qual pende 300 kg; o fio 3 liga o segundo nó ao teto, fazendo ângulo $\theta$ com ele. Determine as tensões nos fios 1, 2 e 3 e o ângulo $\theta$.
+O sistema ilustrado na figura permanece em equilíbrio: o fio 1, inclinado 30° em relação ao teto, liga-se a um nó do qual está suspensa uma massa de 100 kg; a partir desse nó, o fio 2, na horizontal, conecta-se a um segundo nó, de onde pende uma massa de 300 kg; por fim, o fio 3 une esse segundo nó ao teto, formando com ele um ângulo $\theta$. Obtenha as trações nos três fios e o valor de $\theta$.
 
 ## Solução
 
