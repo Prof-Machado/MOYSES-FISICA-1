@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Mostre que o trabalho necessário para remover um objeto da atração gravitacional da Terra é igual ao necessário para elevá-lo ao topo de uma montanha de altura igual ao raio da Terra, se a força gravitacional permanecesse constante, igual ao seu valor na superfície, durante a escalada.
+Um corpo de massa $m$ encontra-se na superfície terrestre. De um lado, calcule o trabalho exigido para libertá-lo por completo do campo gravitacional do planeta, conduzindo-o até uma distância infinita. De outro, imagine que o peso do corpo não diminuísse com a altura, mantendo-se sempre igual ao valor que tem ao nível do mar, e que ele fosse erguido até o topo de uma montanha fictícia cuja altura coincide com o raio $R$ da Terra. Demonstre que os dois trabalhos calculados são numericamente idênticos.
 
 ## Solução
 

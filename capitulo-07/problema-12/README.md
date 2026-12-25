@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule a velocidade de escape de um corpo a partir da superfície da Lua.
+Determine a velocidade de escape de um corpo lançado da superfície da Lua, isto é, a velocidade inicial mínima necessária para que ele se afaste indefinidamente da atração gravitacional lunar.
 
 ## Solução
 

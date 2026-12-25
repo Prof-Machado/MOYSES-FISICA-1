@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula se move no plano $xy$ sob a ação da força $\mathbf F_1 = 10(y\,\mathbf i - x\,\mathbf j)$ ($F$ em N, $x$ e $y$ em m). (a) Calcule o trabalho realizado por $\mathbf F_1$ ao longo do quadrado de lado 1 m da figura, percorrido de $O$ a $(1,0)$, $(1,1)$, $(0,1)$ e de volta a $O$. (b) Faça o mesmo para $\mathbf F_2 = 10(y\,\mathbf i + x\,\mathbf j)$. (c) O que você conclui de (a) e (b) sobre o caráter conservativo de $\mathbf F_1$ e $\mathbf F_2$? (d) Se uma delas parece conservativa, obtenha a energia potencial $U$ tal que $\mathbf F = -\operatorname{grad} U$.
+Uma partícula se move no plano $xy$ sob a ação de uma força $\mathbf F_1 = 10\,(y\,\mathbf i - x\,\mathbf j)$ (com $F$ em newtons e $x,y$ em metros). (a) Calcule o trabalho de $\mathbf F_1$ ao longo de um quadrado de lado $1$ m, percorrido na sequência $O=(0,0) \to (1,0) \to (1,1) \to (0,1) \to O$. (b) Repita o cálculo para a força $\mathbf F_2 = 10\,(y\,\mathbf i + x\,\mathbf j)$, no mesmo percurso fechado. (c) Com base nesses dois resultados, discuta se $\mathbf F_1$ e $\mathbf F_2$ podem ser forças conservativas. (d) Para a força que se mostrar conservativa, determine a energia potencial $U$ associada, tal que $\mathbf F = -\operatorname{grad} U$.
 
 ## Solução
 

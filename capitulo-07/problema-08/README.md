@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula está confinada ao semiespaço $z \ge 0$, sob a ação de forças conservativas de energia potencial $U(x, y, z) = F_0z + \tfrac12k(x^2 + y^2)$, com $F_0$ e $k$ positivos. (a) Calcule as componentes da força. (b) Que tipo de força atua ao longo do eixo $Oz$? (c) Que tipo de forças atuam no plano $xy$? (d) Qual é a forma das superfícies equipotenciais?
+Considere uma partícula confinada à região $z\ge0$, submetida a um campo de forças conservativo cuja energia potencial é dada por $U(x,y,z) = F_0z + \tfrac12k(x^2+y^2)$, com $F_0$ e $k$ constantes positivas. A partir dessa expressão, obtenha: (a) as três componentes cartesianas da força resultante; (b) ao longo da direção $Oz$, classifique como se comporta essa força; (c) já no plano $xy$, diga a que categoria ela pertence; (d) qual é o formato geométrico assumido pelas superfícies de potencial constante.
 
 ## Solução
 

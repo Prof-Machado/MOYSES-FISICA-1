@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um vagão de massa $m_1 = 4$ t está num plano inclinado de 45°, ligado a uma massa suspensa $m_2 = 500$ kg pelo sistema de cabo e polias da figura: o cabo, preso a um suporte no alto, desce paralelo ao plano, passa por uma polia presa ao vagão, sobe até uma polia fixa no topo e desce até $m_2$. O cabo é inextensível e as massas do cabo e das polias são desprezíveis. O coeficiente de atrito cinético entre o vagão e o plano é 0,5 e o sistema é solto do repouso. (a) Determine as relações entre os deslocamentos $s_1$ e $s_2$ e as velocidades $v_1$ e $v_2$ de $m_1$ e $m_2$. (b) Usando a conservação da energia, calcule a distância percorrida pelo vagão ao longo do plano quando sua velocidade atingir 4,5 km/h.
+Um vagão de massa $m_1=4$ t repousa sobre um plano inclinado de $45^\circ$ e está conectado, por um sistema de cabo e polias, a uma massa suspensa $m_2=500$ kg. O cabo, preso a um suporte fixo no alto do plano, desce paralelo a ele, passa por uma polia móvel acoplada ao vagão, sobe até uma polia fixa no topo e desce verticalmente até a massa $m_2$. O cabo é inextensível e as massas de cabo e polias são desprezíveis. O coeficiente de atrito cinético entre o vagão e o plano vale $0{,}5$, e o sistema parte do repouso. Determine: (a) a relação entre os deslocamentos $s_1,s_2$ e entre as velocidades $v_1,v_2$ do vagão e da massa suspensa; (b) a distância percorrida pelo vagão ao longo do plano no instante em que sua velocidade atinge $4{,}5$ km/h, usando conservação de energia.
 
 ## Solução
 

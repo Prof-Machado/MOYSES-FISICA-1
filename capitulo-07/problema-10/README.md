@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma estrutura rígida triangular é feita de três hastes iguais (triângulo equilátero), num plano vertical, com a base horizontal. Nos dois lados inclinados estão enfiadas duas bolinhas idênticas de massa $m$, atravessadas por um arame rígido e leve AB, de modo que deslizam sobre as hastes sem atrito, mantendo o arame horizontal. As bolinhas também estão ligadas por uma mola leve de constante $k$ e comprimento relaxado $l_0$. (a) Mostre que a energia potencial do sistema em função do comprimento $l$ da mola é $U(l) = \tfrac12k(l - l_0)^2 - mg\sqrt3\,l$. (b) Para que valor de $l$ o sistema está em equilíbrio? (c) Soltando o sistema com a mola relaxada, quais são o menor e o maior valor de $l$ no movimento? (d) Que tipo de movimento o sistema realiza no caso (c)?
+Uma armação rígida em forma de triângulo equilátero, feita de três hastes iguais, está num plano vertical com a base na horizontal. Sobre os dois lados inclinados deslizam, sem atrito, duas bolinhas idênticas de massa $m$, mantidas sempre à mesma altura por um arame leve e rígido $AB$ que as une horizontalmente. Uma mola leve de constante $k$ e comprimento relaxado $l_0$ liga as duas bolinhas entre si. Pede-se: (a) mostrar que a energia potencial total do sistema, em função do comprimento $l$ da mola, é $U(l) = \tfrac12k(l-l_0)^2 - \sqrt3\,mg\,l$; (b) o valor de $l$ na posição de equilíbrio; (c) partindo do repouso com a mola relaxada, os valores extremos de $l$ durante o movimento; (d) o tipo de movimento executado pelo sistema nesse caso.
 
 ## Solução
 

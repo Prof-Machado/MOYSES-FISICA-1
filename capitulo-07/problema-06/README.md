@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um corpo de massa $m = 300$ g, enfiado num aro circular de raio $R = 1$ m num plano vertical, está preso por uma mola de constante $k = 200$ N/m ao ponto $C$, no topo do aro. Com a mola relaxada, o corpo fica em $B$, no ponto mais baixo. Soltando o corpo do repouso no ponto $A$, a 60° de $B$ (medido no centro $O$), com que velocidade ele chega a $B$?
+Um pequeno corpo de massa $m = 300$ g está enfiado, sem atrito, num aro circular de raio $R = 1$ m, contido num plano vertical. Esse corpo é mantido preso a uma mola de constante elástica $k = 200$ N/m, cuja outra extremidade está fixa no ponto mais alto $C$ do aro. Quando a mola está relaxada, o corpo repousa no ponto mais baixo $B$ do aro. Erguendo o corpo até o ponto $A$, que forma um ângulo de $60^\circ$ com $B$ (medido a partir do centro $O$ do aro), e soltando-o em seguida a partir do repouso, pergunta-se com que velocidade o corpo chega a $B$.
 
 ## Solução
 

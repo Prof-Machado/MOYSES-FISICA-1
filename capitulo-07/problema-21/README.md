@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma escada rolante liga um andar de uma loja a outro 7,5 m acima. A escada tem 12 m de comprimento e se move a 0,60 m/s. (a) Qual deve ser a potência mínima do motor para transportar até 100 pessoas por minuto, com massa média de 70 kg? (b) Um homem de 70 kg sobe a escada (andando) em 10 s. Que trabalho o motor realiza sobre ele? (c) Se o homem, chegando ao meio, passa a descer a escada de modo a ficar sempre no meio dela, isso exige que o motor realize trabalho? Em caso afirmativo, com que potência?
+Uma escada rolante conecta dois andares de uma loja, situados a $7{,}5$ m de desnível vertical. A escada tem $12$ m de comprimento total e se desloca a $0{,}60$ m/s. Pede-se: (a) a potência mínima que o motor deve fornecer para transportar até $100$ pessoas por minuto, cada uma com massa média de $70$ kg; (b) o trabalho que o motor realiza sobre um homem de $70$ kg que sobe a escada andando, levando $10$ s para completar o percurso; (c) se, ao chegar à metade da escada, o homem passa a descer os degraus de modo a permanecer sempre na mesma altura (no meio da escada), se isso exige trabalho do motor e, em caso afirmativo, com que potência.
 
 ## Solução
 

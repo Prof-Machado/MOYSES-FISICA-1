@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Use o Princípio dos Trabalhos Virtuais (Seç. 7.3) para obter as condições de equilíbrio (a) da alavanca, com massas $m_1$ e $m_2$ a distâncias $l_1$ e $l_2$ do apoio, e (b) do plano inclinado duplo, com $m_1$ no lado de inclinação $\theta_1$ e $m_2$ no lado $\theta_2$, ligadas por um fio que passa por uma polia no topo. Imagine um pequeno deslocamento compatível com os vínculos e imponha que o trabalho realizado (trabalho virtual) seja nulo.
+Dois sistemas mecânicos em equilíbrio estático são descritos a seguir; para cada um, deduza a condição de equilíbrio avaliando como a energia se comportaria sob uma perturbação infinitesimal compatível com os vínculos (o método do trabalho virtual). (a) Uma alavanca ideal sustenta massas $m_1$ e $m_2$, presas a distâncias $l_1$ e $l_2$ do ponto de apoio, respectivamente. (b) Duas faces de um plano inclinado duplo, com inclinações $\theta_1$ e $\theta_2$, sustentam massas $m_1$ e $m_2$ conectadas por um fio inextensível que passa por uma polia comum, situada no vértice superior.
 
 ## Solução
 

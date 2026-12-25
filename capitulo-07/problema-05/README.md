@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma conta de massa $m$, enfiada num aro circular de raio $R$ num plano vertical, desliza sem atrito da posição $A$, no topo do aro, até a posição $B$, descrevendo um ângulo $\theta$ (figura). (a) Qual é o trabalho realizado pela força de reação do aro sobre a conta? (b) Qual é a velocidade da conta em $B$?
+Imagine uma conta de massa $m$ montada, sem atrito, sobre um aro circular de raio $R$ disposto verticalmente. Ela inicia seu movimento em repouso no ponto mais elevado $A$ e escorrega ao longo do aro até atingir um ponto $B$, deslocado de um ângulo $\theta$ em relação a $A$ (medido a partir do centro). Determine: (a) quanto a força normal exercida pelo aro contribui, em termos de trabalho, para esse deslocamento; (b) com que velocidade a conta chega a $B$.
 
 ## Solução
 

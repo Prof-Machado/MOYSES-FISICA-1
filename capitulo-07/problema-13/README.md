@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um satélite síncrono da Terra tem período de revolução de 24 h, de modo que permanece sempre acima do mesmo ponto da superfície. (a) Para uma órbita circular, a que distância do centro da Terra (em km e em raios terrestres) ele precisa ser colocado? (b) Que velocidade mínima seria preciso dar a um corpo na superfície da Terra para que ele atingisse essa órbita (desprezando a atmosfera)?
+Um satélite geoestacionário completa uma volta em torno da Terra a cada 24 h, permanecendo sempre sobre o mesmo ponto da superfície. (a) Supondo órbita circular, calcule a que distância do centro da Terra ele deve ser colocado, em quilômetros e em raios terrestres. (b) Desprezando a atmosfera, qual é a velocidade mínima que um corpo deveria receber a partir da superfície terrestre para alcançar essa distância?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um garotinho esquimó desastrado escorrega do alto do seu iglu, um domo hemisférico de gelo de 3 m de altura. (a) De que altura acima do solo ele cai (perde contato com o domo)? (b) A que distância da parede do iglu ele atinge o solo?
+Um menino inuit escorrega, sem querer, a partir do repouso no topo do seu iglu, um domo de gelo de formato hemisférico com $3$ m de altura (raio $r=3$ m). Determine: (a) a altura acima do solo em que ele perde contato com a superfície do domo; (b) a que distância horizontal da parede do iglu ele atinge o chão.
 
 ## Solução
 

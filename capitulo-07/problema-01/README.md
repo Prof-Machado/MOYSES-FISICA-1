@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-No Exemplo 1 da Seç. 5.3 (bloco de peso $P$ puxado sobre um plano horizontal com atrito por uma corda que faz ângulo $\theta$ com o plano), considere a situação em que $|\mathbf F|$ tem o valor mínimo necessário para manter o bloco deslizando com velocidade constante. Para um deslocamento $l$ do bloco, exprima o trabalho $W$ realizado pela força $\mathbf F$ em função de $P$, $\theta$, $l$ e do coeficiente $\mu_c$. Que acontece com esse trabalho?
+Volte ao exemplo, já discutido no capítulo das leis de Newton, de um bloco de peso $P$ arrastado sobre um piso horizontal com atrito cinético $\mu_c$, puxado por uma corda que faz um ângulo $\theta$ com a horizontal. Considere agora o caso particular em que o módulo da força aplicada $\mathbf F$ é o menor possível para manter o bloco deslizando com velocidade constante. Determine o trabalho $W$ realizado por $\mathbf F$ para um deslocamento $l$ do bloco, em termos de $P$, $\theta$, $l$ e $\mu_c$, e discuta o destino desse trabalho.
 
 ## Solução
 

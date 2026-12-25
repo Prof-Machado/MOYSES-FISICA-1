@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Dois vetores $\mathbf a$ e $\mathbf b$ são tais que $|\mathbf a + \mathbf b| = |\mathbf a - \mathbf b|$. Qual é o ângulo entre $\mathbf a$ e $\mathbf b$?
+Dois vetores $\mathbf a$ e $\mathbf b$ satisfazem a condição de que o módulo de sua soma é igual ao módulo de sua diferença, isto é, $|\mathbf a + \mathbf b| = |\mathbf a - \mathbf b|$. Determine o ângulo formado entre $\mathbf a$ e $\mathbf b$.
 
 ## Solução
 

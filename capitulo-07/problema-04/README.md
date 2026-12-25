@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Calcule o ângulo entre duas diagonais internas (que passam por dentro) de um cubo, usando o produto escalar de vetores.
+Empregando o produto escalar de vetores, determine o ângulo formado entre duas diagonais internas de um cubo (as diagonais que cruzam o interior do sólido, ligando vértices opostos).
 
 ## Solução
 

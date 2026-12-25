@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um automóvel de massa $m$ e velocidade inicial $v_0$ é acelerado com a potência máxima $P_M$ do motor durante um intervalo de tempo $T$. Calcule a velocidade do automóvel ao fim desse intervalo.
+Suponha um automóvel de massa $m$ cujo motor opera, do início ao fim de um intervalo de tempo $T$, no limite de potência disponível, um valor fixo $P_M$. Esse automóvel já trafega com velocidade $v_0$ quando o motorista passa a exigir esse regime máximo do motor. Que velocidade o carro atinge quando esse intervalo $T$ se encerra?
 
 ## Solução
 

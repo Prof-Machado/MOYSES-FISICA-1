@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula carregada penetra num campo magnético uniforme com velocidade inicial perpendicular ao campo. Calcule o trabalho realizado pela força magnética sobre a partícula ao longo da trajetória.
+Considere uma partícula eletricamente carregada cuja velocidade $\mathbf v_0$, no instante em que ela ingressa numa região onde existe um campo magnético uniforme $\mathbf B$, é ortogonal a esse campo. Qual é o trabalho líquido realizado pela força magnética sobre essa partícula, somado ao longo de todo o percurso que ela descreve dentro da região?
 
 ## Solução
 

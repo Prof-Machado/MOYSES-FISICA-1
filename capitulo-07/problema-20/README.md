@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Num parque de diversões, um carrinho desce de uma altura $h$ para dar a volta no "loop" de raio $R$ (figura). (a) Desprezando o atrito, qual é o menor valor $h_1$ de $h$ que permite ao carrinho dar a volta toda? (b) Se $R < h < h_1$, o carrinho cai do trilho num ponto $B$, quando ainda falta percorrer um ângulo $\theta$ até o topo $A$. Calcule $\theta$. (c) O que acontece com o carrinho para $h < R$?
+Num brinquedo de parque de diversões, um carrinho desce de uma altura $h$ (medida a partir do ponto mais baixo do trilho) para percorrer um laço circular vertical de raio $R$. Despreze o atrito em todos os itens. Pede-se: (a) o menor valor $h_1$ de $h$ que permite ao carrinho completar o laço inteiro sem perder contato com o trilho; (b) se $R<h<h_1$, o ângulo $\theta$, medido a partir do topo $A$ do laço, em que o carrinho se desprende do trilho num ponto $B$ antes de completar a volta; (c) o comportamento do carrinho quando $h<R$.
 
 ## Solução
 

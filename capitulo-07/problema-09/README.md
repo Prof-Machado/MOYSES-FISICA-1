@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um oscilador harmônico tridimensional isotrópico é uma partícula sob forças associadas à energia potencial $U(x, y, z) = \tfrac12k(x^2 + y^2 + z^2)$, com $k$ positivo. Mostre que a força correspondente é central e calcule-a. De que tipo é a força obtida?
+Considere uma partícula cuja energia potencial obedece a $U(x,y,z) = \tfrac12k(x^2+y^2+z^2)$, com $k>0$, o que caracteriza um oscilador harmônico isotrópico em três dimensões. Prove que, em decorrência dessa energia potencial, a força sobre a partícula aponta sempre para um único ponto fixo, obtenha sua forma explícita e diga que tipo de força ela representa.
 
 ## Solução
 

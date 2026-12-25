@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bolinha amarrada a um fio de comprimento $l = 1$ m gira num plano vertical. (a) Qual deve ser a velocidade da bolinha no ponto mais baixo $B$ para que ela descreva o círculo completo? (b) Com essa velocidade, a tensão do fio em $B$ difere em 4,41 N da tensão quando a bolinha passa pela posição horizontal $A$. Qual é a massa da bolinha?
+Um fio de comprimento $l=1$ m tem uma de suas pontas fixa, e na outra está amarrada uma pequena bolinha que gira, completando voltas inteiras, num plano vertical. Determine: (a) qual a menor velocidade que essa bolinha pode ter, exatamente no ponto mais baixo de sua trajetória, para que o fio nunca fique frouxo durante a volta; (b) se, nessa situação-limite, a tensão do fio nesse ponto mais baixo for $4{,}41$ N maior do que a tensão medida quando a bolinha passa pela posição horizontal $A$, qual é a massa da bolinha.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um bloco de massa $m = 10$ kg é solto do repouso no alto de um plano inclinado de 45°, com coeficiente de atrito cinético 0,5. Depois de percorrer $d = 2$ m ao longo do plano, colide com uma mola de constante $k = 800$ N/m e massa desprezível, inicialmente relaxada. (a) Qual é a compressão sofrida pela mola? (b) Qual é a energia dissipada pelo atrito no trajeto do alto do plano até a compressão máxima? Que fração ela representa da variação total de energia potencial (gravitacional) no trajeto? (c) Se o coeficiente de atrito estático com o plano é 0,8, o que acontece com o bloco depois de comprimir a mola?
+No alto de uma rampa inclinada a $45^\circ$, solta-se, a partir do repouso, um bloco de $m=10$ kg; entre o bloco e a rampa há atrito cinético de coeficiente $0{,}5$. A uma distância $d=2$ m desse ponto de partida, medida sobre a própria rampa, está fixada uma mola ideal de constante elástica $k=800$ N/m, sem massa e sem deformação inicial, que o bloco encontra em seu trajeto. Pergunta-se: (a) de quanto a mola chega a se comprimir, no máximo; (b) quanta energia o atrito dissipa entre a largada e essa compressão máxima, e que fração representa da energia potencial gravitacional perdida pelo bloco nesse percurso; (c) considerando agora um coeficiente de atrito estático de $0{,}8$ entre bloco e rampa, o que acontece com o bloco logo após o instante de compressão máxima.
 
 ## Solução
 
