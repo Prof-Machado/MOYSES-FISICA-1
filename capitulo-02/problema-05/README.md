@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O gráfico da Fig. 2.18 do livro dá a velocidade marcada pelo velocímetro de um automóvel em função do tempo. Lido na figura: $v$ sobe de 0 a 45 km/h entre 0 e 0,5 min; fica em 45 km/h até 2 min; cai a 0 em 2,5 min; fica parado até 3 min; sobe a 75 km/h em 3,5 min; fica em 75 km/h até 4,5 min; e cai a 0 em 5 min. Trace os gráficos da aceleração e do espaço percorrido em função do tempo. Qual é a aceleração média entre $t = 0$ e $t = 1$ min? E entre $t = 2$ min e $t = 3$ min?
+O velocímetro de um automóvel registra, conforme a Fig. 2.18 do livro, a seguinte evolução: a velocidade cresce de 0 a 45 km/h entre os instantes 0 e 0,5 min, permanece nesse valor até 2 min, cai a zero em 2,5 min, mantém-se nula até 3 min, volta a subir até 75 km/h em 3,5 min, permanece nesse patamar até 4,5 min e por fim decresce a zero em 5 min. A partir desses dados, esboce os gráficos da aceleração e da distância percorrida ao longo do tempo, e calcule o valor médio da aceleração nos intervalos de $t = 0$ a $t = 1$ min e de $t = 2$ min a $t = 3$ min.
 
 ## Solução
 

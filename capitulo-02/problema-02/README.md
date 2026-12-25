@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um carro de corridas pode ir de 0 a 100 km/h em 4 s. Compare a aceleração média correspondente com a aceleração da gravidade. Se a aceleração é constante, que distância o carro percorre até atingir 100 km/h?
+Um carro de corrida sai do repouso e chega a 100 km/h em apenas 4 s. Supondo aceleração constante nesse intervalo, encontre a distância percorrida até alcançar essa velocidade e confronte o valor da aceleração média obtida com o da aceleração da gravidade.
 
 ## Solução
 

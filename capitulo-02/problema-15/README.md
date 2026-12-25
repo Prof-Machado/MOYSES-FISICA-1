@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um vaso com plantas cai do alto de um edifício e passa pelo 3º andar, 20 m acima do chão, 0,5 s antes de se espatifar no chão. (a) Qual é a altura do edifício? (b) Com que velocidade (em m/s e em km/h) o vaso atinge o chão?
+Um vaso de plantas despenca do topo de um prédio, cruzando a altura do 3º andar — a 20 m do solo — meio segundo antes de se chocar contra o chão. (a) Que altura tem o edifício? (b) A que rapidez — convertida tanto em m/s quanto em km/h — ele se choca com a calçada?
 
 ## Solução
 

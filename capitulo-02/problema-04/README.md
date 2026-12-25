@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um avião a jato de grande porte precisa atingir 500 km/h para decolar e tem aceleração de 4 m/s². Quanto tempo ele leva para decolar e que distância percorre na pista até a decolagem?
+Uma aeronave comercial de grande porte, movida a motores a jato, precisa alcançar 500 km/h para deixar o solo; partindo do repouso, ela ganha velocidade com aceleração constante de 4 m/s². Calcule quanto tempo dura essa corrida de decolagem e qual é o comprimento de pista consumido nesse intervalo.
 
 ## Solução
 

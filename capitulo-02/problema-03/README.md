@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um motorista percorre 10 km a 40 km/h, os 10 km seguintes a 80 km/h e mais 10 km a 30 km/h. Qual é a velocidade média do percurso? Compare-a com a média aritmética das velocidades.
+Um motorista percorre três trechos de 10 km cada: o primeiro a 40 km/h, o segundo a 80 km/h e o último a 30 km/h. Determine a velocidade média de toda a viagem e confronte esse resultado com a simples média aritmética das três velocidades.
 
 ## Solução
 

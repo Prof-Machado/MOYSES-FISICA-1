@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Deixa-se cair uma pedra num poço profundo. O barulho da queda é ouvido 2 s depois. Sabendo que a velocidade do som no ar é de 330 m/s, calcule a profundidade do poço.
+Uma pedra é solta dentro de um poço bastante fundo, e o som do impacto no fundo chega aos ouvidos do observador 2 s mais tarde. Considerando que o som se propaga no ar a 330 m/s, determine a profundidade do poço.
 
 ## Solução
 

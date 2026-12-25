@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O tempo médio de reação de um motorista (entre perceber um perigo súbito e aplicar os freios) é da ordem de 0,7 s. Um carro com bons freios, em estrada seca, pode ser freado a 6 m/s². Calcule a distância mínima que o carro percorre depois que o motorista avista o perigo, a 30 km/h, a 60 km/h e a 90 km/h. Estime a quantos comprimentos do carro corresponde cada distância.
+Entre o instante em que percebe um risco repentino e o momento em que aciona o freio, um motorista leva em média cerca de 0,7 s. Supondo que o veículo, em boas condições e sobre pista seca, consiga desacelerar a 6 m/s², determine a menor distância percorrida desde que o perigo é avistado até a parada total, nos casos de 30 km/h, 60 km/h e 90 km/h. Expresse, ainda, cada uma dessas distâncias em múltiplos do comprimento do carro.
 
 ## Solução
 

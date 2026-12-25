@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um trem com aceleração máxima $a$ e desaceleração máxima $f$ (módulo da aceleração de freada) tem de percorrer uma distância $d$ entre duas estações. O maquinista pode (a) acelerar ao máximo até certo ponto e então frear ao máximo até chegar; ou (b) acelerar até certa velocidade, mantê-la constante durante algum tempo e depois frear até a chegada. Mostre que a opção (a) minimiza o tempo de percurso (sugestão: use gráficos $v \times t$) e calcule o tempo mínimo em função de $a$, $f$ e $d$.
+Um trem pode acelerar no máximo com módulo $a$ e frear no máximo com módulo $f$, e deve ir de uma estação a outra separadas por uma distância $d$. Duas estratégias de condução são possíveis: (a) ele pisa fundo no acelerador só até um certo ponto da viagem, e a partir dali passa a usar toda a força de frenagem disponível, parando certinho na estação seguinte; (b) acelera apenas até alcançar uma velocidade de cruzeiro, mantém-se nessa velocidade por um trecho, e só então começa a desacelerar. Usando diagramas de velocidade em função do tempo, mostre que a estratégia (a) sempre leva menos tempo, e encontre essa duração mínima como função dos parâmetros $a$, $f$ e $d$.
 
 ## Solução
 

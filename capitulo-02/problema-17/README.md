@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-A Fig. 2.19 do livro dá a velocidade de uma partícula que parte da origem e se move ao longo de $Ox$. Lido na figura: $v$ cresce linearmente de 0 a 12 m/s entre 0 e 8 s; cai linearmente de 12 m/s a −12 m/s entre 8 s e 12 s; e fica em −12 m/s de 12 s a 16 s. (a) Trace os gráficos de $a(t)$ e $x(t)$ para $0 \le t \le 16$ s. (b) Quantos metros a partícula terá percorrido ao todo (para a frente e para trás) ao fim de 12 s? (c) Qual é o valor de $x$ nesse instante?
+A Fig. 2.19 do livro apresenta a velocidade, em função do tempo, de uma partícula que começa seu movimento exatamente na origem e se desloca sobre o eixo $Ox$. Lido na figura: $v$ cresce linearmente de 0 a 12 m/s entre 0 e 8 s; cai linearmente de 12 m/s a −12 m/s entre 8 s e 12 s; e fica em −12 m/s de 12 s a 16 s. (a) Esboce os gráficos de $a(t)$ e $x(t)$ no intervalo $0 \le t \le 16$ s. (b) Somando os trechos percorridos para a frente e para trás, que distância total a partícula cobre até os 12 s? (c) Em que posição $x$ ela se encontra nesse mesmo instante?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Na corrida entre a lebre e a tartaruga, a lebre corre a 30 km/h e a tartaruga a 1,5 m/min. A distância é de 600 m, e a lebre corre durante 0,5 min antes de parar para uma soneca. Qual é a duração máxima da soneca para que a lebre não perca a corrida? Resolva analiticamente e graficamente.
+A lebre desta corrida desenvolve 30 km/h, enquanto a tartaruga avança a apenas 1,5 m/min, num percurso de 600 m. Depois de correr por 0,5 min, a lebre para para tirar uma soneca. Determine, tanto por via analítica quanto por meio de gráficos, o tempo máximo de soneca que ainda permite à lebre vencer a corrida.
 
 ## Solução
 

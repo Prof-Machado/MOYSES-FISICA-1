@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-O sinal amarelo de um cruzamento fica ligado durante 3 s. A largura do cruzamento é de 15 m. Um carro está a 30 m do cruzamento quando o sinal muda para amarelo; sua aceleração máxima é de 3 m/s² e ele pode ser freado a 5 m/s². Que velocidade mínima o carro precisa ter na mudança para o amarelo para atravessar ainda no amarelo? Qual é a velocidade máxima que ainda lhe permite parar antes de atingir o cruzamento?
+Um cruzamento com 15 m de largura tem seu sinal amarelo aceso por apenas 3 s. Nesse instante, um veículo encontra-se a 30 m da faixa, podendo acelerar no máximo a 3 m/s² ou ser freado a até 5 m/s². Determine a menor velocidade com que o carro, no momento em que o sinal muda, ainda consegue cruzar antes de fechar, e também a maior velocidade com que ele ainda é capaz de parar a tempo, sem invadir o cruzamento.
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Você quer treinar para malabarista, mantendo duas bolas no ar e fazendo-as subir até uma altura máxima de 2 m. De quanto em quanto tempo e com que velocidade tem de mandar as bolas para cima?
+No treino de malabarismo com duas bolas, cada uma deve subir até no máximo 2 m de altura antes de ser relançada. Com que intervalo de tempo e com qual velocidade inicial as bolas precisam ser lançadas para cima?
 
 ## Solução
 

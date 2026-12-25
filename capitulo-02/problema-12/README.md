@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um método para medir $g$: lança-se uma bolinha para cima num tubo com vácuo e medem-se com precisão os instantes $t_1$ e $t_2$ em que ela passa (subindo e descendo) por uma altura $z$ conhecida, contados a partir do lançamento. Mostre que $g = \dfrac{2z}{t_1 t_2}$.
+Existe uma forma de determinar $g$ soltando uma bolinha, de baixo para cima, dentro de um tubo mantido sob vácuo, e cronometrando os instantes $t_1$ e $t_2$, contados desde o lançamento, nos quais ela atravessa — na ida e na volta — um ponto situado a uma altura $z$ já conhecida. Demonstre que, nessas condições, $g = \dfrac{2z}{t_1 t_2}$.
 
 ## Solução
 

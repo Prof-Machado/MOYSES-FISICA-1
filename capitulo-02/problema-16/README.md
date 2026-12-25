@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Um foguete para pesquisas meteorológicas é lançado verticalmente para cima. O combustível, que lhe imprime uma aceleração de 1,5 $g$ durante a queima, esgota-se após 1/2 min. (a) Qual seria a altitude máxima atingida, desprezando a resistência do ar? (b) Com que velocidade (em m/s e km/h) e depois de quanto tempo ele voltaria a atingir o solo?
+Lançado na vertical, um foguete de pesquisa meteorológica recebe do combustível, enquanto este é queimado por 1/2 min, uma aceleração constante de 1,5 $g$; passado esse tempo, o combustível se esgota. (a) Se não houvesse resistência do ar, a que altura o foguete teria subido? (b) Qual a rapidez do impacto final, expressa em m/s e em km/h, e quanto tempo transcorre, a partir do lançamento, até essa queda tocar o solo de novo?
 
 ## Solução
 

@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Numa rodovia de mão dupla, um carro está 15 m atrás de um caminhão (distância entre pontos médios), ambos a 80 km/h. O carro tem aceleração máxima de 3 m/s². O motorista quer ultrapassar o caminhão e voltar para sua mão 15 m adiante dele. No momento em que começa a ultrapassagem, avista um carro vindo em sentido oposto, também a 80 km/h. A que distância mínima precisa estar o outro carro para que a ultrapassagem seja segura?
+Em uma via de mão dupla, um automóvel mantém-se a 15 m de distância (entre os pontos centrais dos veículos) atrás de um caminhão, trafegando ambos a 80 km/h, e o carro é capaz de acelerar no máximo a 3 m/s². O condutor pretende ultrapassar o caminhão e retornar à sua faixa deixando 15 m de folga à frente dele. Exatamente quando inicia a manobra, nota um veículo se aproximando em sentido contrário, também a 80 km/h. Qual deve ser, no mínimo, a distância desse veículo para que a ultrapassagem possa ser concluída com segurança?
 
 ## Solução
 

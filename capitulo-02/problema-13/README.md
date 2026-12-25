@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma bola de vôlei lançada verticalmente para cima, de um ponto próximo do chão, passa pela altura da rede 0,3 s depois, subindo, e volta a passar por ela, descendo, 1,7 s depois do arremesso. (a) Qual é a velocidade inicial da bola? (b) Até que altura máxima ela sobe? (c) Qual é a altura da rede?
+Uma pessoa arremessa uma bola de vôlei para cima, soltando-a de uma posição bem rente ao solo. Subindo, a bola passa pela altura em que estaria a rede 0,3 s após o lançamento; descendo, ela cruza essa mesma altura de novo 1,7 s depois de ter sido solta. (a) Com que velocidade a bola saiu das mãos de quem a lançou? (b) Qual é a altura máxima, medida a partir do chão, que ela atinge nesse percurso? (c) A que altura do chão fica a rede?
 
 ## Solução
 

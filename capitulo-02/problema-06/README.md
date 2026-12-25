@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-Uma partícula, inicialmente em repouso na origem, move-se durante 10 s em linha reta com aceleração crescente segundo a lei $a = bt$, com $b = 0{,}5\ \text{m/s}^3$. Trace os gráficos da velocidade $v$ e da posição $x$ em função do tempo. Qual é a expressão analítica de $v(t)$?
+Partindo do repouso na origem, uma partícula percorre uma trajetória retilínea durante 10 s, submetida a uma aceleração que cresce linearmente conforme $a = bt$, sendo $b = 0{,}5\ \text{m/s}^3$. Esboce, em função do tempo, os gráficos da velocidade $v$ e da posição $x$, e determine a forma analítica de $v(t)$.
 
 ## Solução
 

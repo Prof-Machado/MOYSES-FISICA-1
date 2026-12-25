@@ -4,7 +4,7 @@
 
 ## Enunciado
 
-A integral com limite inferior $a$ fixo e limite superior $x$ variável define uma função de $x$: $F(x) = \int_a^x f(x')\,dx'$. Mostre que $dF/dx = f(x)$. Assim, a integração pode ser vista como a operação inversa da derivação. Sugestão: use a interpretação geométrica da integral.
+Fixando o limite inferior em $a$ e deixando o limite superior $x$ variar, a integral define a função $F(x) = \int_a^x f(x')\,dx'$. Demonstre que a derivada dessa função satisfaz $dF/dx = f(x)$, o que mostra ser a integração a operação inversa da derivada. Dica: recorra ao significado geométrico da integral.
 
 ## Solução
 
