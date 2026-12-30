@@ -40,6 +40,10 @@ Ep = 5.843 MeV; Et = 1.157 MeV; |pt|² /2mt = 1.157; ângulo = -66.6 graus
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

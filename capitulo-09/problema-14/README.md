@@ -36,6 +36,10 @@ theta = 30.0; lambda = 2.000; v = 0.5774 u; theta_m' = 120.0; theta_M' = 300.0
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

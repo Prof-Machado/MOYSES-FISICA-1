@@ -24,6 +24,10 @@ I/(M a²) numérico = 0.16944; 1/6 = 0.16667
 
 Derivação completa, em formato acadêmico: [SOLUÇÃO/solucao.tex](SOLUÇÃO/solucao.tex) · [SOLUÇÃO/solucao.pdf](SOLUÇÃO/solucao.pdf)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

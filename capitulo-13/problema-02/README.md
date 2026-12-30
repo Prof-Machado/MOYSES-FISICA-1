@@ -24,6 +24,10 @@ MHS em torno de $x_0 = mA/k = 0{,}1$ m, partindo do repouso em $x = 0$.
 x0 = 0.1 m; T = 1.257 s; xmax = 0.200 m
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

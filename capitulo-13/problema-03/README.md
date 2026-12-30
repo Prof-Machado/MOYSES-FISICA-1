@@ -20,6 +20,10 @@ $$\tan\theta = \frac{A}{g} = \frac{3}{9{,}8} \Rightarrow \theta \approx 17°$$
 theta = 17.0 graus; retorno: x = 8.88e-16, y = 1.78e-15
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

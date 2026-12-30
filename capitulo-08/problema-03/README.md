@@ -28,6 +28,10 @@ $$d = \frac{V^2}{2\mu_cg} = \frac{2{,}6^2}{2\times0{,}7\times9{,}8} = 0{,}49\ \t
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

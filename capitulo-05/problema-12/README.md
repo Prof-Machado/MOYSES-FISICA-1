@@ -30,6 +30,10 @@ a = 1.794 m/s², T1 = 133.9 N, T2 = T3 = 401.6 N; m2: 71.74 = 71.74
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

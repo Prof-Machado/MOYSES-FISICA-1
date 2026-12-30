@@ -28,6 +28,10 @@ w1 = 113.1 rad/s; v = 33.93 m/s; w2 = 169.6 rad/s = 1620 rpm
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

@@ -31,6 +31,10 @@ theta = 90: omega = 5.797 rad/s; theta = 0: alfa = 16.800 rad/s²; derivada: 11.
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

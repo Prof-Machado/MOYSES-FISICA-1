@@ -28,6 +28,10 @@ r = 4.0000: v1 = 1.0351 (fórmula 1.0351); v2 = 0.4140 (fórmula 0.4140)
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

@@ -30,6 +30,10 @@ $$\frac{M_g}{M_s} = \frac{4{,}7\times10^{20}\times(155)^2}{1{,}5\times10^{11}\ti
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

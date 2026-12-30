@@ -37,6 +37,10 @@ v1i' = 2.8571 = 2.8571; v1f' = -2.8571; v2i' = -1.1429; v2f' = 1.1429
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

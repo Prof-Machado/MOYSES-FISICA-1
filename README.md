@@ -7,13 +7,18 @@
 <img src="https://img.shields.io/badge/Moys%C3%A9s%20Nussenzveig-4%C2%AA%20ed.-004080?style=for-the-badge" />
 <img src="https://img.shields.io/badge/F%C3%ADsica%20B%C3%A1sica-Mec%C3%A2nica-0A66C2?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Python-Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/MATLAB-versão%20alternativa-E16737?style=for-the-badge&logo=mathworks&logoColor=white" />
+<img src="https://img.shields.io/badge/Wolfram%20Language-versão%20alternativa-DD1100?style=for-the-badge&logo=wolframmathematica&logoColor=white" />
 <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-green?style=for-the-badge" />
 </p>
 <p align="center">
 <a href="https://github.com/Prof-Machado/MOYSES-FISICA-1/actions/workflows/compile-latex.yml"><img src="https://github.com/Prof-Machado/MOYSES-FISICA-1/actions/workflows/compile-latex.yml/badge.svg" /></a>
+<img src="https://img.shields.io/badge/Problemas-241-0A66C2?style=flat-square" />
+<img src="https://img.shields.io/badge/Capítulos-13-0A66C2?style=flat-square" />
+<img src="https://img.shields.io/badge/Linguagens%20por%20problema-3-0A66C2?style=flat-square" />
 </p>
 
-Soluções dos problemas propostos no **Curso de Física Básica 1 — Mecânica** (H. Moysés Nussenzveig, 4ª ed., Blucher), organizadas por capítulo. Cada problema tem enunciado, solução, código em Python e o resultado em gráfico, tabela ou equação.
+Soluções dos problemas propostos no **Curso de Física Básica 1 — Mecânica** (H. Moysés Nussenzveig, 4ª ed., Blucher), organizadas por capítulo. Cada problema tem enunciado, solução, código em Python e o resultado em gráfico, tabela ou equação — e, dentro de `versoes/`, a mesma solução adaptada para MATLAB e Wolfram Language.
 
 Os enunciados estão resumidos; o texto original está no livro.
 
@@ -29,12 +34,19 @@ MOYSES-FISICA-1/
     ├── README.md             ← Índice do capítulo: tema, resposta e imagem de cada problema
     └── problema-NN/          ← Um problema por pasta
         ├── README.md         ← Enunciado, hipóteses, solução passo a passo e resultado
-        ├── solucao.py        ← Código que faz as contas e gera a imagem
+        ├── solucao.py        ← Código em Python que faz as contas e gera a imagem
         ├── resultado.png     ← Gráfico, tabela ou equação final
-        └── SOLUÇÃO/          ← Dossiê da solução em LaTeX
-            ├── solucao.tex
-            └── solucao.pdf
+        ├── SOLUÇÃO/          ← Dossiê da solução em LaTeX
+        │   ├── solucao.tex
+        │   └── solucao.pdf
+        └── versoes/          ← A mesma solução em outras linguagens
+            ├── solucao.m     ← Versão em MATLAB
+            └── solucao.wl    ← Versão em Wolfram Language (Mathematica)
 ```
+
+## Versões em MATLAB e Wolfram Language
+
+Todos os 241 problemas têm, em `versoes/`, a mesma solução adaptada — não traduzida literalmente — para a sintaxe e as convenções de cada ambiente: `solucao.m` usa só funções nativas do MATLAB, seções em `%% Nome`; `solucao.wl` usa só funções nativas do Wolfram Language, seções em `(* Nome *)`. As duas reproduzem o resultado numérico do `solucao.py` da mesma pasta, sem a parte de geração de gráfico/imagem (essa fica só na versão Python, que já gera `resultado.png`).
 
 ## Como rodar
 

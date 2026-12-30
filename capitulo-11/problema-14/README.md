@@ -32,6 +32,10 @@ omega' = 2.160 rad/s; K1 = 0.1620 J; K2 = 0.0583 J; W = -0.1037 J
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

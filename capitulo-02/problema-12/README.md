@@ -30,6 +30,10 @@ t1 = 0.5324 s, t2 = 1.9166 s  ->  2z/(t1 t2) = 9.8000 = g
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

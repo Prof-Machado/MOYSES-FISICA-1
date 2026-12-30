@@ -24,6 +24,10 @@ Se $\mu_e\tan\theta \geq 1$, o bloco nunca sobe.
 theta = 30, mu = 0,2: A = 8.61 m/s²
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

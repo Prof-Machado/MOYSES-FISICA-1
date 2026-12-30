@@ -24,6 +24,10 @@ L = [-2.631464 -2.974731 -0.008631] ; mu r x v = [-2.631464 -2.974731 -0.008631]
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

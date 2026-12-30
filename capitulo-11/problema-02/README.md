@@ -32,6 +32,10 @@ torque em theta = 90 graus: p E sin = 1; U(0) = -1 (mínimo), U(pi) = +1 (máxim
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

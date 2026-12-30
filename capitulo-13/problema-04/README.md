@@ -22,6 +22,10 @@ O elevador está subindo e **freando**.
 a = -1.47 m/s²
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

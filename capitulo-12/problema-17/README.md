@@ -31,6 +31,10 @@ t = 2.332 s; v = 5.714 m/s; d = 15.993 m = 12/49 v0²/mu g = 15.993
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

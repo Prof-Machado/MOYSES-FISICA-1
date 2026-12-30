@@ -26,6 +26,10 @@ $$\Delta x = 2{,}55\ \text{m}$$
 (a) v = 0.50 m/s; (b) Δx = 2.55 m
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

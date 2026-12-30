@@ -27,6 +27,10 @@ omega = 157.08 rad/s; Omega = 2.496 rad/s = 23.8 rpm
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

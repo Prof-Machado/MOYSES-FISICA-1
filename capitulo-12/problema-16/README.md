@@ -37,6 +37,10 @@ phi0 = 70.53 graus; alfa(0) = -37.04; alfa(80) = 8.87 rad/s²
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

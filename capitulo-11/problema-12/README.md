@@ -32,6 +32,10 @@ L2 = 0.4003 m; puxado = 0.600 m; omega2/omega1 = 2.080; v2/v1 = 1.442; l conserv
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

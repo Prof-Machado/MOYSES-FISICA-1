@@ -32,6 +32,10 @@ exemplo: l_eq = 0.3849 m; U(l0) = -0.50922, U(lmax) = -0.50922 (iguais); l entre
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

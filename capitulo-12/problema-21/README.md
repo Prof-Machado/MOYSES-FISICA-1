@@ -29,6 +29,10 @@ mu = 0.4: theta máximo = 38.7 graus com a parede
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

@@ -24,6 +24,10 @@ com $l$ a distância inicial entre o cano e o macaco.
 t = l/v0 = 0.750 s; distância final bala-macaco = 3.55e-15 m
 ```
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

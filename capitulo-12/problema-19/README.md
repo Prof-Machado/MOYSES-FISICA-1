@@ -37,6 +37,10 @@ $$\Omega = \frac{5\times9{,}8\times0{,}12}{2\times300\times0{,}04^2} = 6{,}1\ \t
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

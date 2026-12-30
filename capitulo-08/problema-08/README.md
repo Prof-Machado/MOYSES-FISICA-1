@@ -32,6 +32,10 @@ vx = 22.14; T = 2.259 s; v1 = 17.71; v2 = 30.99; (a) x2 = 120.0 m; (b) -4.43 e 8
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

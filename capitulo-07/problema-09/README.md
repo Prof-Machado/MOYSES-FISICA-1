@@ -24,6 +24,10 @@ F = [-0.6  2.2 -1.6]; F x r = [0. 0. 0.] (paralela a r); |F| = 2.7857 = k|r| = 2
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

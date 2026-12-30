@@ -30,6 +30,10 @@ b = 2.01: r0 = 3.2421; V_ef(r0) = 0.5000 = mv0²/2 = 0.5
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

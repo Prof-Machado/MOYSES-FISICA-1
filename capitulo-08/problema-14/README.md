@@ -32,6 +32,10 @@ dm/dt = 221.1 kg/s; (a) ve = 3990 m/s; (b) dv = 5709 m/s = 20551 km/h
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

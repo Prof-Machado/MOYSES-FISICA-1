@@ -32,6 +32,10 @@ b = a: chi = 120.0 graus; theta1 = 60, theta2 = 30; v1 = 0,5 v; v2 = 0.866 v
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

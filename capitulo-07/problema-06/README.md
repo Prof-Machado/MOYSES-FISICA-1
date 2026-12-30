@@ -28,6 +28,10 @@ CA = 1.7321 m, compressão = 0.2679 m; Uel = 7.180 J, Ug = 1.470 J; v = 7.59 m/s
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

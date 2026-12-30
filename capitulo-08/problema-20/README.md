@@ -38,6 +38,10 @@ V = -4.00e-03 m/s; dX = -1.00e-04 m; dx = 1.00e-04 m; soma = 0.0e+00
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

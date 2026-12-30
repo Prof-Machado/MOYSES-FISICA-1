@@ -26,6 +26,10 @@ $$\frac{A}{H} = \frac{v_0^2\sin2\theta/g}{v_0^2\sin^2\theta/2g} = \frac{4}{\tan\
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

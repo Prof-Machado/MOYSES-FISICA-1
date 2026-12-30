@@ -31,6 +31,10 @@ a = 2.8000 (fórmula 2.8000); T = 5.6000; T' = 7.0000 (fórmula 7.0000)
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

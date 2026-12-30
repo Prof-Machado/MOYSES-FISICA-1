@@ -30,6 +30,10 @@ $$1\ \text{pc} = \frac{3{,}086\times10^{16}}{9{,}46\times10^{15}} = 3{,}26\ \tex
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

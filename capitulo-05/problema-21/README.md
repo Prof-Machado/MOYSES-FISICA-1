@@ -26,6 +26,10 @@ omega = 8.794e+06 rad/s, f = 1.400e+06 Hz, v = 9.377e+06 m/s, r = 1.066 m
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

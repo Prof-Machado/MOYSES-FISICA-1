@@ -29,6 +29,10 @@ $$s = \tfrac12(10)(12) + \tfrac12(2)(12) = 60 + 12 = 72\ \text{m}$$
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

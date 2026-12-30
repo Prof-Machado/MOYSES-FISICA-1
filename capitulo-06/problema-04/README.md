@@ -33,6 +33,10 @@ energia, x2 = 1 m: v2 = 3.615 m/s, v1 = 1.807 m/s; v2²/(2 x2) = 6.533
 
 [Solução completa em PDF](SOLUÇÃO/solucao.pdf) · [fonte .tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash

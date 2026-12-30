@@ -29,6 +29,10 @@ a = 6.533; T = 0.980 N; v² = 10.4533; 3/4 m v² = 2.3520 = mgs = 2.3520
 - [solucao.pdf](SOLUÇÃO/solucao.pdf)
 - [solucao.tex](SOLUÇÃO/solucao.tex)
 
+## Versões em MATLAB e Wolfram
+
+[`solucao.m`](versoes/solucao.m) · [`solucao.wl`](versoes/solucao.wl)
+
 ## Como rodar
 
 ```bash
